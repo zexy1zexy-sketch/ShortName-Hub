@@ -4285,6 +4285,12 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
  end, Color3.fromRGB(100, 65, 160))
 
  end
+
+    local HubExtras = GUI.HubExtras or {}
+HouseAutoEnabled = false
+HouseLoopToken = HouseLoopToken + 1
+HouseFarmEnabled = false
+HouseFarmToken = HouseFarmToken + 1
   ScreenGui.Destroying:Connect(function()
  if GUI.StopSlapDetector then pcall(GUI.StopSlapDetector) end
  end)
