@@ -4534,6 +4534,7 @@ end
 end)
 end, Color3.fromRGB(45, 115, 75))
 
+    end
         ScreenGui.Destroying:Connect(function()
             HouseAutoEnabled = false
             HouseLoopToken = HouseLoopToken + 1
