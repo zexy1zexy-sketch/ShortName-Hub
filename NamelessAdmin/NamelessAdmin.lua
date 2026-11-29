@@ -9,7 +9,7 @@ local UserInputService = game:GetService("UserInputService")
 local LocalPlayer = Players.LocalPlayer
 local PlayerGui = LocalPlayer:WaitForChild("PlayerGui")
 
-local old = PlayerGui:FindFirstChild("NamelessAdmin")
+local old = PlayerGui:FindFirstChild("ShortAdmin")
 if old then old:Destroy() end
 
 local State = {speed=16, jump=50, gravity=workspace.Gravity, flying=false, noclip=false, fullbright=false, flySpeed=55}
@@ -52,7 +52,7 @@ local function notify(message)
 end
 
 local gui = Instance.new("ScreenGui")
-gui.Name = "NamelessAdmin"
+gui.Name = "ShortAdmin"
 gui.ResetOnSpawn = false
 gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 gui.Parent = PlayerGui
