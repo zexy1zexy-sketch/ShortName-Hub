@@ -102,8 +102,8 @@ tabs.Position = UDim2.fromOffset(10,48)
 tabs.Size = UDim2.new(1,-20,0,46)
 tabs.Parent = panel
 local tabLayout = Instance.new("UIGridLayout",tabs)
-tabLayout.CellSize = UDim2.new(0,66,0,42)
-tabLayout.CellPadding = UDim2.fromOffset(7,5)
+tabLayout.CellSize = UDim2.new(0,60,0,42)
+tabLayout.CellPadding = UDim2.fromOffset(5,5)
 tabLayout.SortOrder = Enum.SortOrder.LayoutOrder
 
 local contentFrame = Instance.new("Frame")
