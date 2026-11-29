@@ -1,4 +1,4 @@
--- Nameless Admin - standalone client utility panel
+-- ShortAdmin - standalone client utility panel
 -- Clean-room UI inspired by the supplied dark/purple icon-grid reference.
 -- Local-player utilities only. No remote firing, server permission bypasses, or control of other players.
 
@@ -46,7 +46,7 @@ end
 local function notify(message)
     pcall(function()
         game:GetService("StarterGui"):SetCore("SendNotification", {
-            Title="Nameless Admin", Text=tostring(message), Duration=3
+            Title="ShortAdmin", Text=tostring(message), Duration=3
         })
     end)
 end
