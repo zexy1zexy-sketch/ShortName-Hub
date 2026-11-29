@@ -1,4 +1,4 @@
-# Nameless Admin
+# ShortAdmin
 
 Standalone client utility panel, kept on the `nameless-admin` branch so it does not alter the ShortName Hub main branch.
 
