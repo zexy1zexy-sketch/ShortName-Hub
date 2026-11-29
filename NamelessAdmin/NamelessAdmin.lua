@@ -171,7 +171,7 @@ local function showHome()
         {"Fly toggle",function() State.flying=not State.flying; notify("Fly "..(State.flying and "enabled" or "disabled")) end},
         {"Noclip toggle",function() setNoclip(not State.noclip); notify("Noclip "..(State.noclip and "enabled" or "disabled")) end},
         {"Fullbright",function() State.fullbright=not State.fullbright; if State.fullbright then Lighting.Brightness=3; Lighting.ClockTime=14; Lighting.FogEnd=100000; Lighting.GlobalShadows=false else Lighting.Brightness=1; Lighting.ClockTime=14; Lighting.FogEnd=100000; Lighting.GlobalShadows=true end; notify("Fullbright "..tostring(State.fullbright)) end},
-        {"Reset movement",function() State.flying=false; State.noclip=false; State.speed=16; State.jump=50; workspace.Gravity=State.gravity; local h=humanoid(); if h then h.WalkSpeed=16; h.JumpPower=50 end; notify("Movement reset") end},
+        {"Reset movement",function() State.flying=false; setNoclip(false); State.speed=16; State.jump=50; workspace.Gravity=State.gravity; local h=humanoid(); if h then h.WalkSpeed=16; h.JumpPower=50 end; notify("Movement reset") end},
     }
     for i,item in ipairs(actions) do
         local col=(i-1)%2
@@ -260,7 +260,7 @@ local function runCommand(raw)
     elseif cmd=="fullbright" then State.fullbright=not State.fullbright; Lighting.Brightness=State.fullbright and 3 or 1; Lighting.GlobalShadows=not State.fullbright; notify("Fullbright "..tostring(State.fullbright))
     elseif cmd=="fov" and n then workspace.CurrentCamera.FieldOfView=math.clamp(n,40,120); notify("FOV: "..workspace.CurrentCamera.FieldOfView)
     elseif cmd=="info" then showInfo()
-    elseif cmd=="reset" then State.flying=false; State.noclip=false; State.speed=16; State.jump=50; workspace.Gravity=State.gravity; if h then h.WalkSpeed=16; h.JumpPower=50 end; notify("Reset complete")
+    elseif cmd=="reset" then State.flying=false; setNoclip(false); State.speed=16; State.jump=50; workspace.Gravity=State.gravity; if h then h.WalkSpeed=16; h.JumpPower=50 end; notify("Reset complete")
     elseif cmd=="hidegui" then panel.Visible=false
     elseif cmd=="showgui" then panel.Visible=true
     elseif cmd=="rejoin" then game:GetService("TeleportService"):Teleport(game.PlaceId,LocalPlayer)
