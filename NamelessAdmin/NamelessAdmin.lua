@@ -274,9 +274,14 @@ connections.fly=RunService.RenderStepped:Connect(function()
     r.AssemblyLinearVelocity=dir.Magnitude>0 and dir.Unit*State.flySpeed or Vector3.zero
 end)
 connections.noclip=RunService.Stepped:Connect(function()
-    if not State.noclip then return end
     local c=LocalPlayer.Character
-    if c then for _,v in ipairs(c:GetDescendants()) do if v:IsA("BasePart") then v.CanCollide=false end end end
+    if c then
+        for _,v in ipairs(c:GetDescendants()) do
+            if v:IsA("BasePart") then
+                v.CanCollide = not State.noclip
+            end
+        end
+    end
 end)
 LocalPlayer.CharacterAdded:Connect(function()
     task.wait(0.5)
