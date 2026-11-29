@@ -1,134 +1,52 @@
 SHORTNAME HUB — OBSERVER CONSOLE
 
-Captured: 2026-11-28 09:44:08 UTC
+Captured: 2026-11-29 01:19:16 UTC
 
-Game: Ugc | PlaceId: 130960021905304 | UniverseId: 10372466625
+Game: Ugc | PlaceId: 76911729991355 | UniverseId: 9965411707
 
 Player: shortname_zen
 
 ========== REMOTE CALLS ==========
 SHORTNAME HUB REMOTE OBSERVATION
-Place: 130960021905304 | Ugc
+Place: 76911729991355 | Ugc
 Scope: outgoing calls made by this client only
-Total captured: 55 | Stored: 55 | Dropped: 0
+Total captured: 14 | Stored: 14 | Dropped: 0
 
-[03:44:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.4731274968037841"}
-[03:44:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.4731274968037841"}
-[03:44:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:08] CLIENT RemoteFunction.InvokeServer | Players.shortname_zen.ClanRemote
-Args: {"1":"ListVerifiedClanIds"}
-[03:44:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0797405807813862"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.07973686603943056"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.07973281495388677"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.07972034778372449"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.11139618578267041"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.14946260720435556"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.16404539581925232"}
-[03:44:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.23302469676667684"}
-[03:44:06] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.2530456582799108"}
-[03:44:06] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.2945184730364894"}
-[03:44:06] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.34557004438659766"}
-[03:44:06] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.37197397461145"}
-[03:44:06] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.419768882193887"}
-[03:44:06] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.4514199147201305"}
-[03:44:06] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.461175351053647"}
-[03:44:06] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.46148486931944815"}
-[03:44:06] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.43010636407790115"}
-[03:44:06] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.4302651981742593"}
-[03:44:06] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.4303265838995277"}
-[03:44:06] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.4303441276804691"}
-[03:44:06] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.430301465386217"}
-[03:44:06] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.43023663734994055"}
-[03:44:06] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.43005623078063865"}
-[03:44:06] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.4299167882405004"}
-[03:44:06] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.429653796266073"}
-[03:44:06] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.4293679898903829"}
-[03:44:05] CLIENT RemoteFunction.InvokeServer | Players.shortname_zen.ClanRemote
-Args: {"1":"GetClan","2":"vx0 2"}
-[03:44:05] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.42915212745056863"}
-[03:44:05] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.4289896711047034"}
-[03:44:05] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.4288265714404208"}
-[03:44:05] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.42873920981534774"}
-[03:44:05] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.42869612012599967"}
-[03:44:05] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.428764998499264"}
-[03:44:05] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.4289558835366717"}
+[19:19:16] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
+Args: {"1":"UpgradeUpgradeMax","3":"MoreSpookyOof","2":"Sweets"}
+[19:19:16] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
+Args: {"1":"UpgradeUpgradeMax","3":"MoreGhost","2":"Sweets"}
+[19:19:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
+Args: {"1":"UpgradeUpgradeMax","3":"MorePumpkin","2":"Sweets"}
+[19:19:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
+Args: {"1":"UpgradeUpgradeMax","3":"MoreSweets","2":"Sweets"}
+[19:19:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
+Args: {"1":"TouchTrickOrTreatHouse","2":"3"}
+[19:19:14] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
+Args: {"1":"TouchTrickOrTreatHouse","2":"2"}
+[19:19:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
+Args: {"1":"ReaperRankUp","2":"15"}
+[19:19:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
+Args: {"1":"SpookyOofMilestoneUp"}
+[19:19:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
+Args: {"1":"PumpkinMachineRankUp"}
+[19:19:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
+Args: {"1":"UpgradeUpgradeMax","3":"MoreSpookyOof","2":"Sweets"}
+[19:19:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
+Args: {"1":"UpgradeUpgradeMax","3":"MoreGhost","2":"Sweets"}
+[19:19:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
+Args: {"1":"UpgradeUpgradeMax","3":"MorePumpkin","2":"Sweets"}
+[19:19:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
+Args: {"1":"UpgradeUpgradeMax","3":"MoreSweets","2":"Sweets"}
+[19:19:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
+Args: {"1":"TouchTrickOrTreatHouse","2":"3"}
 
 ========== LIVE CHANGES ==========
 SHORTNAME HUB - UNIVERSAL LIVE CHANGE OBSERVATION
 Mode: PASSIVE / READ-ONLY
 Game: Ugc
-PlaceId: 130960021905304
-UniverseId: 10372466625
+PlaceId: 76911729991355
+UniverseId: 9965411707
 Player: shortname_zen
 Watched properties: 350
 Recorded changes: 0
@@ -143,572 +61,592 @@ This observer does not inspect server-only objects, script source, remote traffi
 ========== OBJECT SCAN ==========
 SHORTNAME HUB - UNIVERSAL GAME OBJECT SCAN REPORT
 Results: 500
-Objects inspected: 21250
-Remote objects found: 0
-Script/module objects found: 1
+Objects inspected: 31500
+Remote objects found: 4
+Script/module objects found: 38
 Scan limit: 50000
 ----------------------------------------
-1. [ragdoll] (SCRIPT) Workspace.Live.R6_Animations.Ragdoll
-2. [map] (Folder) Workspace.Map
-3. [map] (Part) Workspace.Map.Gradient Part
-4. [safezone] (Decal) Workspace.Map.Gradient Part.SAFEZONEGRADIENT
-5. [map] (Weld) Workspace.Map.Gradient Part.Weld
-6. [map] (Part) Workspace.Map.Baseplate
-7. [map] (Texture) Workspace.Map.Baseplate.Texture
-8. [spawn] (SpawnLocation) Workspace.Map.SpawnLocation
-9. [spawn] (Decal) Workspace.Map.SpawnLocation.Decal
-10. [spawn] (Weld) Workspace.Map.SpawnLocation.Weld
-11. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle_Idle
-12. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe
-13. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart
-14. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Null
-15. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso
-16. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso.Null
-17. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm
-18. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-19. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso.Left Arm
-20. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle_Shoot
-21. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe
-22. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart
-23. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Null
-24. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso
-25. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Null
-26. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm
-27. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-28. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Left Arm
-29. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Head
-30. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle_Hold
-31. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe
-32. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart
-33. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Null
-34. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso
-35. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso.Null
-36. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm
-37. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-38. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso.Left Arm
-39. [gun] (KeyframeSequence) Workspace.Rig1.AnimSaves.Shotgun_Shoot
-40. [gun] (Keyframe) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe
-41. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart
-42. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Null
-43. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso
-44. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Left Arm
-45. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm
-46. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-47. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Head
-48. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Null
-49. [gun] (KeyframeSequence) Workspace.Rig1.AnimSaves.Shotgun_Hold
-50. [gun] (Keyframe) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe
-51. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart
-52. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Null
-53. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso
-54. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso.Null
-55. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso.Left Arm
-56. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm
-57. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-58. [gun] (KeyframeSequence) Workspace.Rig1.AnimSaves.Shotgun_Reload
-59. [gun] (Keyframe) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe
-60. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart
-61. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Null
-62. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso
-63. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Left Arm
-64. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm
-65. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-66. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand.Forestock
-67. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Null
-68. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand.Null
-69. [gun] (KeyframeMarker) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.Reload
-70. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm.Null
-71. [gun] (KeyframeSequence) Workspace.Rig1.AnimSaves.Shotgun_Idle
-72. [gun] (Keyframe) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe
-73. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart
-74. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Null
-75. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Torso
-76. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Torso.Null
-77. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Torso.Left Arm
-78. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm
-79. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle2_Idle
-80. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe
-81. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart
-82. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Null
-83. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Torso
-84. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Torso.Null
-85. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Torso.Left Arm
-86. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm
-87. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle2_Shoot
-88. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe
-89. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart
-90. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Null
-91. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso
-92. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Null
-93. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Left Arm
-94. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm
-95. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-96. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Head
-97. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle2_Hold
-98. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe
-99. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart
-100. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Null
-101. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso
-102. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso.Null
-103. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso.Left Arm
-104. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm
-105. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-106. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle3_Hold
-107. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle3_Hold.Keyframe
-108. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Hold.Keyframe.HumanoidRootPart
-109. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle3_Hold.Keyframe.HumanoidRootPart.Null
-110. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Hold.Keyframe.HumanoidRootPart.Torso
-111. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle3_Hold.Keyframe.HumanoidRootPart.Torso.Null
-112. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Hold.Keyframe.HumanoidRootPart.Torso.Left Arm
-113. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm
-114. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-115. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle3_Idle
-116. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle3_Idle.Keyframe
-117. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Idle.Keyframe.HumanoidRootPart
-118. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle3_Idle.Keyframe.HumanoidRootPart.Null
-119. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Idle.Keyframe.HumanoidRootPart.Torso
-120. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle3_Idle.Keyframe.HumanoidRootPart.Torso.Null
-121. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Idle.Keyframe.HumanoidRootPart.Torso.Left Arm
-122. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm
-123. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-124. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle3_Shoot
-125. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle3_Shoot.Keyframe
-126. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Shoot.Keyframe.HumanoidRootPart
-127. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle3_Shoot.Keyframe.HumanoidRootPart.Null
-128. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Shoot.Keyframe.HumanoidRootPart.Torso
-129. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle3_Shoot.Keyframe.HumanoidRootPart.Torso.Null
-130. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Shoot.Keyframe.HumanoidRootPart.Torso.Left Arm
-131. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm
-132. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-133. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Shoot.Keyframe.HumanoidRootPart.Torso.Head
-134. [bomb] (KeyframeSequence) Workspace.Rig1.AnimSaves.NeckPowerbombGrab
-135. [bomb] (Keyframe) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe
-136. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.HumanoidRootPart
-137. [bomb] (IntValue) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.HumanoidRootPart.Null
-138. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.HumanoidRootPart.Torso
-139. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.HumanoidRootPart.Torso.Left Arm
-140. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.HumanoidRootPart.Torso.Left Leg
-141. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.HumanoidRootPart.Torso.Head
-142. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.HumanoidRootPart.Torso.Right Arm
-143. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.HumanoidRootPart.Torso.Right Leg
-144. [bomb] (IntValue) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.HumanoidRootPart.Torso.Null
-145. [bomb] (KeyframeMarker) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.Start
-146. [bomb] (KeyframeMarker) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.End
-147. [bomb] (KeyframeSequence) Workspace.Rig1.AnimSaves.NeckPowerbomb
-148. [bomb] (Keyframe) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe
-149. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart
-150. [bomb] (IntValue) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Null
-151. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso
-152. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso.Left Arm
-153. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso.Left Leg
-154. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso.Head
-155. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso.Right Arm
-156. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso.Right Leg
-157. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.HumanoidRootPart
-158. [bomb] (IntValue) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso.Null
-159. [combo] (KeyframeSequence) Workspace.Rig1.AnimSaves.BlindEyeCombo
-160. [combo] (Keyframe) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe
-161. [combo] (Pose) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart
-162. [combo] (IntValue) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Null
-163. [combo] (Pose) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Torso
-164. [combo] (Pose) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Torso.Head
-165. [combo] (Pose) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Torso.Right Arm
-166. [combo] (Pose) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-167. [combo] (Pose) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Torso.Left Leg
-168. [combo] (Pose) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Torso.Left Arm
-169. [combo] (Pose) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Torso.Right Leg
-170. [combo] (Pose) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.HumanoidRootPart
-171. [combo] (IntValue) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Torso.Null
-172. [combo] (IntValue) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Torso.Right Arm.Null
-173. [combo] (KeyframeMarker) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.Stab
-174. [block] (KeyframeSequence) Workspace.Rig1.AnimSaves.BlindmanBlock
-175. [block] (Keyframe) Workspace.Rig1.AnimSaves.BlindmanBlock.Keyframe
-176. [block] (Pose) Workspace.Rig1.AnimSaves.BlindmanBlock.Keyframe.HumanoidRootPart
-177. [block] (IntValue) Workspace.Rig1.AnimSaves.BlindmanBlock.Keyframe.HumanoidRootPart.Null
-178. [block] (Pose) Workspace.Rig1.AnimSaves.BlindmanBlock.Keyframe.HumanoidRootPart.Torso
-179. [block] (Pose) Workspace.Rig1.AnimSaves.BlindmanBlock.Keyframe.HumanoidRootPart.Torso.Head
-180. [block] (Pose) Workspace.Rig1.AnimSaves.BlindmanBlock.Keyframe.HumanoidRootPart.Torso.Right Arm
-181. [dodge] (KeyframeSequence) Workspace.Rig1.AnimSaves.Dodge
-182. [dodge] (Keyframe) Workspace.Rig1.AnimSaves.Dodge.Keyframe
-183. [dodge] (Pose) Workspace.Rig1.AnimSaves.Dodge.Keyframe.HumanoidRootPart
-184. [dodge] (IntValue) Workspace.Rig1.AnimSaves.Dodge.Keyframe.HumanoidRootPart.Null
-185. [dodge] (Pose) Workspace.Rig1.AnimSaves.Dodge.Keyframe.HumanoidRootPart.Torso
-186. [dodge] (Pose) Workspace.Rig1.AnimSaves.Dodge.Keyframe.HumanoidRootPart.Torso.Head
-187. [dodge] (Pose) Workspace.Rig1.AnimSaves.Dodge.Keyframe.HumanoidRootPart.Torso.Left Leg
-188. [dodge] (Pose) Workspace.Rig1.AnimSaves.Dodge.Keyframe.HumanoidRootPart.Torso.Right Arm
-189. [dodge] (Pose) Workspace.Rig1.AnimSaves.Dodge.Keyframe.HumanoidRootPart.Torso.Left Arm
-190. [dodge] (Pose) Workspace.Rig1.AnimSaves.Dodge.Keyframe.HumanoidRootPart.Torso.Right Leg
-191. [dodge] (IntValue) Workspace.Rig1.AnimSaves.Dodge.Keyframe.HumanoidRootPart.Torso.Null
-192. [hit] (KeyframeSequence) Workspace.Rig1.AnimSaves.Hit1
-193. [hit] (Keyframe) Workspace.Rig1.AnimSaves.Hit1.Keyframe
-194. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart
-195. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Null
-196. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso
-197. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Head
-198. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Head.Ease
-199. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Head.Ease.Type
-200. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Head.Ease.Params
-201. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Head.Ease.Params.Direction
-202. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Ease
-203. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Ease.Type
-204. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Ease.Params
-205. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Ease.Params.Direction
-206. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit1.Keyframe.Null
-207. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Null
-208. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Head.Null
-209. [hit] (KeyframeSequence) Workspace.Rig1.AnimSaves.Hit2
-210. [hit] (Keyframe) Workspace.Rig1.AnimSaves.Hit2.Keyframe
-211. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart
-212. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Null
-213. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso
-214. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Head
-215. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Head.Ease
-216. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Head.Ease.Type
-217. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Head.Ease.Params
-218. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Head.Ease.Params.Direction
-219. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Ease
-220. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Ease.Type
-221. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Ease.Params
-222. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Ease.Params.Direction
-223. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit2.Keyframe.Null
-224. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Null
-225. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Head.Null
-226. [hit] (KeyframeSequence) Workspace.Rig1.AnimSaves.Hit3
-227. [hit] (Keyframe) Workspace.Rig1.AnimSaves.Hit3.Keyframe
-228. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit3.Keyframe.HumanoidRootPart
-229. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit3.Keyframe.HumanoidRootPart.Null
-230. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit3.Keyframe.HumanoidRootPart.Torso
-231. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit3.Keyframe.HumanoidRootPart.Torso.Head
-232. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit3.Keyframe.HumanoidRootPart.Torso.Right Arm
-233. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit3.Keyframe.HumanoidRootPart.Torso.Left Arm
-234. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit3.Keyframe.HumanoidRootPart.Torso.Null
-235. [hit] (KeyframeSequence) Workspace.Rig1.AnimSaves.Hit4
-236. [hit] (Keyframe) Workspace.Rig1.AnimSaves.Hit4.Keyframe
-237. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart
-238. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Null
-239. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso
-240. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Head
-241. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Head.Ease
-242. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Head.Ease.Type
-243. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Head.Ease.Params
-244. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Head.Ease.Params.Direction
-245. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Ease
-246. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Ease.Type
-247. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Ease.Params
-248. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Ease.Params.Direction
-249. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit4.Keyframe.Null
-250. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Null
-251. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Head.Null
-252. [block] (KeyframeSequence) Workspace.Rig1.AnimSaves.HunterBlock
-253. [block] (Keyframe) Workspace.Rig1.AnimSaves.HunterBlock.Keyframe
-254. [block] (Pose) Workspace.Rig1.AnimSaves.HunterBlock.Keyframe.HumanoidRootPart
-255. [block] (IntValue) Workspace.Rig1.AnimSaves.HunterBlock.Keyframe.HumanoidRootPart.Null
-256. [block] (Pose) Workspace.Rig1.AnimSaves.HunterBlock.Keyframe.HumanoidRootPart.Torso
-257. [block] (Pose) Workspace.Rig1.AnimSaves.HunterBlock.Keyframe.HumanoidRootPart.Torso.Right Arm
-258. [block] (Pose) Workspace.Rig1.AnimSaves.HunterBlock.Keyframe.HumanoidRootPart.Torso.Left Arm
-259. [dodge] (KeyframeSequence) Workspace.Rig1.AnimSaves.LeftBlindmanDodge
-260. [dodge] (Keyframe) Workspace.Rig1.AnimSaves.LeftBlindmanDodge.Keyframe
-261. [dodge] (Pose) Workspace.Rig1.AnimSaves.LeftBlindmanDodge.Keyframe.HumanoidRootPart
-262. [dodge] (IntValue) Workspace.Rig1.AnimSaves.LeftBlindmanDodge.Keyframe.HumanoidRootPart.Null
-263. [dodge] (Pose) Workspace.Rig1.AnimSaves.LeftBlindmanDodge.Keyframe.HumanoidRootPart.Torso
-264. [dodge] (Pose) Workspace.Rig1.AnimSaves.LeftBlindmanDodge.Keyframe.HumanoidRootPart.Torso.Head
-265. [dodge] (Pose) Workspace.Rig1.AnimSaves.LeftBlindmanDodge.Keyframe.HumanoidRootPart.Torso.Left Leg
-266. [dodge] (Pose) Workspace.Rig1.AnimSaves.LeftBlindmanDodge.Keyframe.HumanoidRootPart.Torso.Right Leg
-267. [dodge] (KeyframeSequence) Workspace.Rig1.AnimSaves.LeftDodge
-268. [dodge] (Keyframe) Workspace.Rig1.AnimSaves.LeftDodge.Keyframe
-269. [dodge] (Pose) Workspace.Rig1.AnimSaves.LeftDodge.Keyframe.HumanoidRootPart
-270. [dodge] (IntValue) Workspace.Rig1.AnimSaves.LeftDodge.Keyframe.HumanoidRootPart.Null
-271. [dodge] (Pose) Workspace.Rig1.AnimSaves.LeftDodge.Keyframe.HumanoidRootPart.Torso
-272. [dodge] (Pose) Workspace.Rig1.AnimSaves.LeftDodge.Keyframe.HumanoidRootPart.Torso.Head
-273. [dodge] (Pose) Workspace.Rig1.AnimSaves.LeftDodge.Keyframe.HumanoidRootPart.Torso.Left Leg
-274. [dodge] (Pose) Workspace.Rig1.AnimSaves.LeftDodge.Keyframe.HumanoidRootPart.Torso.Right Arm
-275. [dodge] (Pose) Workspace.Rig1.AnimSaves.LeftDodge.Keyframe.HumanoidRootPart.Torso.Left Arm
-276. [dodge] (Pose) Workspace.Rig1.AnimSaves.LeftDodge.Keyframe.HumanoidRootPart.Torso.Right Leg
-277. [dodge] (IntValue) Workspace.Rig1.AnimSaves.LeftDodge.Keyframe.HumanoidRootPart.Torso.Null
-278. [hit] (KeyframeSequence) Workspace.Rig1.AnimSaves.LeftSlashHit
-279. [hit] (Keyframe) Workspace.Rig1.AnimSaves.LeftSlashHit.Keyframe
-280. [hit] (Pose) Workspace.Rig1.AnimSaves.LeftSlashHit.Keyframe.HumanoidRootPart
-281. [hit] (IntValue) Workspace.Rig1.AnimSaves.LeftSlashHit.Keyframe.HumanoidRootPart.Null
-282. [hit] (Pose) Workspace.Rig1.AnimSaves.LeftSlashHit.Keyframe.HumanoidRootPart.Torso
-283. [hit] (Pose) Workspace.Rig1.AnimSaves.LeftSlashHit.Keyframe.HumanoidRootPart.Torso.Head
-284. [hit] (Pose) Workspace.Rig1.AnimSaves.LeftSlashHit.Keyframe.HumanoidRootPart.Torso.Right Arm
-285. [hit] (Pose) Workspace.Rig1.AnimSaves.LeftSlashHit.Keyframe.HumanoidRootPart.Torso.Left Arm
-286. [dodge] (KeyframeSequence) Workspace.Rig1.AnimSaves.RightBlindmanDodge
-287. [dodge] (Keyframe) Workspace.Rig1.AnimSaves.RightBlindmanDodge.Keyframe
-288. [dodge] (Pose) Workspace.Rig1.AnimSaves.RightBlindmanDodge.Keyframe.HumanoidRootPart
-289. [dodge] (IntValue) Workspace.Rig1.AnimSaves.RightBlindmanDodge.Keyframe.HumanoidRootPart.Null
-290. [dodge] (Pose) Workspace.Rig1.AnimSaves.RightBlindmanDodge.Keyframe.HumanoidRootPart.Torso
-291. [dodge] (Pose) Workspace.Rig1.AnimSaves.RightBlindmanDodge.Keyframe.HumanoidRootPart.Torso.Head
-292. [dodge] (Pose) Workspace.Rig1.AnimSaves.RightBlindmanDodge.Keyframe.HumanoidRootPart.Torso.Left Leg
-293. [dodge] (Pose) Workspace.Rig1.AnimSaves.RightBlindmanDodge.Keyframe.HumanoidRootPart.Torso.Right Leg
-294. [dodge] (KeyframeSequence) Workspace.Rig1.AnimSaves.RightDodge
-295. [dodge] (Keyframe) Workspace.Rig1.AnimSaves.RightDodge.Keyframe
-296. [dodge] (Pose) Workspace.Rig1.AnimSaves.RightDodge.Keyframe.HumanoidRootPart
-297. [dodge] (IntValue) Workspace.Rig1.AnimSaves.RightDodge.Keyframe.HumanoidRootPart.Null
-298. [dodge] (Pose) Workspace.Rig1.AnimSaves.RightDodge.Keyframe.HumanoidRootPart.Torso
-299. [dodge] (Pose) Workspace.Rig1.AnimSaves.RightDodge.Keyframe.HumanoidRootPart.Torso.Head
-300. [dodge] (Pose) Workspace.Rig1.AnimSaves.RightDodge.Keyframe.HumanoidRootPart.Torso.Left Leg
-301. [dodge] (Pose) Workspace.Rig1.AnimSaves.RightDodge.Keyframe.HumanoidRootPart.Torso.Right Arm
-302. [dodge] (Pose) Workspace.Rig1.AnimSaves.RightDodge.Keyframe.HumanoidRootPart.Torso.Left Arm
-303. [dodge] (Pose) Workspace.Rig1.AnimSaves.RightDodge.Keyframe.HumanoidRootPart.Torso.Right Leg
-304. [dodge] (IntValue) Workspace.Rig1.AnimSaves.RightDodge.Keyframe.HumanoidRootPart.Torso.Null
-305. [hit] (KeyframeSequence) Workspace.Rig1.AnimSaves.RightSlashHit
-306. [hit] (Keyframe) Workspace.Rig1.AnimSaves.RightSlashHit.Keyframe
-307. [hit] (Pose) Workspace.Rig1.AnimSaves.RightSlashHit.Keyframe.HumanoidRootPart
-308. [hit] (IntValue) Workspace.Rig1.AnimSaves.RightSlashHit.Keyframe.HumanoidRootPart.Null
-309. [hit] (Pose) Workspace.Rig1.AnimSaves.RightSlashHit.Keyframe.HumanoidRootPart.Torso
-310. [hit] (Pose) Workspace.Rig1.AnimSaves.RightSlashHit.Keyframe.HumanoidRootPart.Torso.Head
-311. [hit] (Pose) Workspace.Rig1.AnimSaves.RightSlashHit.Keyframe.HumanoidRootPart.Torso.Right Arm
-312. [hit] (Pose) Workspace.Rig1.AnimSaves.RightSlashHit.Keyframe.HumanoidRootPart.Torso.Left Arm
-313. [combo] (KeyframeSequence) Workspace.Rig1.AnimSaves.SlamComboGrab
-314. [combo] (Keyframe) Workspace.Rig1.AnimSaves.SlamComboGrab.Keyframe
-315. [combo] (Pose) Workspace.Rig1.AnimSaves.SlamComboGrab.Keyframe.HumanoidRootPart
-316. [combo] (IntValue) Workspace.Rig1.AnimSaves.SlamComboGrab.Keyframe.HumanoidRootPart.Null
-317. [combo] (Pose) Workspace.Rig1.AnimSaves.SlamComboGrab.Keyframe.HumanoidRootPart.Torso
-318. [combo] (Pose) Workspace.Rig1.AnimSaves.SlamComboGrab.Keyframe.HumanoidRootPart.Torso.Head
-319. [combo] (Pose) Workspace.Rig1.AnimSaves.SlamComboGrab.Keyframe.HumanoidRootPart.Torso.Right Arm
-320. [combo] (Pose) Workspace.Rig1.AnimSaves.SlamComboGrab.Keyframe.HumanoidRootPart.Torso.Left Arm
-321. [combo] (IntValue) Workspace.Rig1.AnimSaves.SlamComboGrab.Keyframe.HumanoidRootPart.Torso.Null
-322. [combo] (KeyframeMarker) Workspace.Rig1.AnimSaves.SlamComboGrab.Keyframe.Start
-323. [combo] (KeyframeMarker) Workspace.Rig1.AnimSaves.SlamComboGrab.Keyframe.End
-324. [hit] (KeyframeSequence) Workspace.Rig1.AnimSaves.UppercutHit
-325. [hit] (Keyframe) Workspace.Rig1.AnimSaves.UppercutHit.Keyframe
-326. [hit] (Pose) Workspace.Rig1.AnimSaves.UppercutHit.Keyframe.HumanoidRootPart
-327. [hit] (IntValue) Workspace.Rig1.AnimSaves.UppercutHit.Keyframe.HumanoidRootPart.Null
-328. [hit] (Pose) Workspace.Rig1.AnimSaves.UppercutHit.Keyframe.HumanoidRootPart.Torso
-329. [hit] (Pose) Workspace.Rig1.AnimSaves.UppercutHit.Keyframe.HumanoidRootPart.Torso.Head
-330. [hit] (Pose) Workspace.Rig1.AnimSaves.UppercutHit.Keyframe.HumanoidRootPart.Torso.Right Arm
-331. [hit] (Pose) Workspace.Rig1.AnimSaves.UppercutHit.Keyframe.HumanoidRootPart.Torso.Left Arm
-332. [hit] (IntValue) Workspace.Rig1.AnimSaves.UppercutHit.Keyframe.HumanoidRootPart.Torso.Null
-333. [combo] (KeyframeSequence) Workspace.Rig1.AnimSaves.SlamCombo
-334. [combo] (Keyframe) Workspace.Rig1.AnimSaves.SlamCombo.Keyframe
-335. [combo] (Pose) Workspace.Rig1.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart
-336. [combo] (IntValue) Workspace.Rig1.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart.Null
-337. [combo] (Pose) Workspace.Rig1.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart.Torso
-338. [combo] (Pose) Workspace.Rig1.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart.Torso.Head
-339. [combo] (Pose) Workspace.Rig1.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart.Torso.Left Leg
-340. [combo] (Pose) Workspace.Rig1.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart.Torso.Right Arm
-341. [combo] (Pose) Workspace.Rig1.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart.Torso.Left Arm
-342. [combo] (Pose) Workspace.Rig1.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart.Torso.Right Leg
-343. [combo] (Pose) Workspace.Rig1.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart.HumanoidRootPart
-344. [combo] (IntValue) Workspace.Rig1.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart.Torso.Null
-345. [combo] (KeyframeMarker) Workspace.Rig1.AnimSaves.SlamCombo.Keyframe.Punch
-346. [combo] (KeyframeMarker) Workspace.Rig1.AnimSaves.SlamCombo.Keyframe.End
-347. [combo] (KeyframeMarker) Workspace.Rig1.AnimSaves.SlamCombo.Keyframe.FakeSlam
-348. [bomb] (KeyframeSequence) Workspace.R6_2.AnimSaves.NeckPowerbomb
-349. [bomb] (Keyframe) Workspace.R6_2.AnimSaves.NeckPowerbomb.Keyframe
-350. [bomb] (Pose) Workspace.R6_2.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart
-351. [bomb] (IntValue) Workspace.R6_2.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Null
-352. [bomb] (Pose) Workspace.R6_2.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso
-353. [bomb] (IntValue) Workspace.R6_2.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso.Null
-354. [bomb] (Pose) Workspace.R6_2.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso.Head
-355. [bomb] (Pose) Workspace.R6_2.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso.Left Leg
-356. [bomb] (Pose) Workspace.R6_2.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso.Right Arm
-357. [bomb] (Pose) Workspace.R6_2.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso.Right Leg
-358. [bomb] (Pose) Workspace.R6_2.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso.Left Arm
-359. [bomb] (KeyframeMarker) Workspace.R6_2.AnimSaves.NeckPowerbomb.Keyframe.Slam
-360. [bomb] (KeyframeMarker) Workspace.R6_2.AnimSaves.NeckPowerbomb.Keyframe.End
-361. [combo] (KeyframeSequence) Workspace.R6_2.AnimSaves.SlamCombo
-362. [combo] (Keyframe) Workspace.R6_2.AnimSaves.SlamCombo.Keyframe
-363. [combo] (Pose) Workspace.R6_2.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart
-364. [combo] (IntValue) Workspace.R6_2.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart.Null
-365. [combo] (Pose) Workspace.R6_2.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart.Torso
-366. [combo] (IntValue) Workspace.R6_2.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart.Torso.Null
-367. [combo] (Pose) Workspace.R6_2.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart.Torso.Head
-368. [combo] (Pose) Workspace.R6_2.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart.Torso.Left Leg
-369. [combo] (Pose) Workspace.R6_2.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart.Torso.Right Arm
-370. [combo] (Pose) Workspace.R6_2.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart.Torso.Right Leg
-371. [combo] (Pose) Workspace.R6_2.AnimSaves.SlamCombo.Keyframe.HumanoidRootPart.Torso.Left Arm
-372. [combo] (KeyframeMarker) Workspace.R6_2.AnimSaves.SlamCombo.Keyframe.Slam
-373. [leaderboard] (Folder) Workspace.Leaderboards
-374. [leaderboard] (Part) Workspace.Leaderboards.Clans
-375. [leaderboard] (SurfaceGui) Workspace.Leaderboards.Clans.Core
-376. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main
-377. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Type
-   Text: TOP CLANS
-378. [leaderboard] (ScrollingFrame) Workspace.Leaderboards.Clans.Core.Main.Top3
-379. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Top3.Streamer University
-380. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Top3.Streamer University.Rank
-   Text: #1
-381. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Top3.Streamer University.Username
-   Text: Streamer University
-382. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Top3.Streamer University.PFP
-383. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Top3.Streamer University.Amount
-   Text: LEVEL 125
-384. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Top3.Streamer University.Verified
-385. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Top3.Demons
-386. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Top3.Demons.Rank
-   Text: #2
-387. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Top3.Demons.Username
-   Text: Demons
-388. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Top3.Demons.PFP
-389. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Top3.Demons.Amount
-   Text: LEVEL 120
-390. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Top3.Demons.Verified
-391. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Top3.prefix
-392. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Top3.prefix.Rank
-   Text: #3
-393. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Top3.prefix.Username
-   Text: prefix
-394. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Top3.prefix.PFP
-395. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Top3.prefix.Amount
-   Text: LEVEL 87
-396. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Top3.prefix.Verified
-397. [leaderboard] (ScrollingFrame) Workspace.Leaderboards.Clans.Core.Main.Others
-398. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Others.just belt
-399. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.just belt.Rank
-   Text: #4
-400. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.just belt.Username
-   Text: just belt
-401. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.just belt.PFP
-402. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.just belt.Amount
-   Text: LEVEL 67
-403. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.just belt.Verified
-404. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Others.ELITES
-405. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.ELITES.Rank
-   Text: #5
-406. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.ELITES.Username
-   Text: ELITES
-407. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.ELITES.PFP
-408. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.ELITES.Amount
-   Text: LEVEL 64
-409. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.ELITES.Verified
-410. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Others.1 of 1
-411. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.1 of 1.Rank
-   Text: #6
-412. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.1 of 1.Username
-   Text: 1 of 1
-413. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.1 of 1.PFP
-414. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.1 of 1.Amount
-   Text: LEVEL 60
-415. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.1 of 1.Verified
-416. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Others.paraNoid
-417. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.paraNoid.Rank
-   Text: #7
-418. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.paraNoid.Username
-   Text: paraNoid
-419. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.paraNoid.PFP
-420. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.paraNoid.Amount
-   Text: LEVEL 60
-421. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.paraNoid.Verified
-422. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Others.Blacklist
-423. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Blacklist.Rank
-   Text: #8
-424. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Blacklist.Username
-   Text: Blacklist
-425. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Blacklist.PFP
-426. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Blacklist.Amount
-   Text: LEVEL 59
-427. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Blacklist.Verified
-428. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Others.The one above all
-429. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.The one above all.Rank
-   Text: #9
-430. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.The one above all.Username
-   Text: The one above all
-431. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.The one above all.PFP
-432. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.The one above all.Amount
-   Text: LEVEL 58
-433. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.The one above all.Verified
-434. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Others.Chrome hearts 
-435. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Chrome hearts .Rank
-   Text: #10
-436. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Chrome hearts .Username
-   Text: Chrome hearts 
-437. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Chrome hearts .PFP
-438. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Chrome hearts .Amount
-   Text: LEVEL 57
-439. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Chrome hearts .Verified
-440. [fight] (Frame) Workspace.Leaderboards.Clans.Core.Main.Others.Fight
-441. [fight] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Fight.Rank
-   Text: #11
-442. [fight] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Fight.Username
-   Text: Fight
-443. [fight] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Fight.PFP
-444. [fight] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Fight.Amount
-   Text: LEVEL 54
-445. [fight] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Fight.Verified
-446. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Others.Reality
-447. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Reality.Rank
-   Text: #12
-448. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Reality.Username
-   Text: Reality
-449. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Reality.PFP
-450. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Reality.Amount
-   Text: LEVEL 51
-451. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Reality.Verified
-452. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Others.OWAYY
-453. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.OWAYY.Rank
-   Text: #13
-454. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.OWAYY.Username
-   Text: OWAYY
-455. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.OWAYY.PFP
-456. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.OWAYY.Amount
-   Text: LEVEL 50
-457. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.OWAYY.Verified
-458. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Others.StreamerUniversity 2
-459. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.StreamerUniversity 2.Rank
-   Text: #14
-460. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.StreamerUniversity 2.Username
-   Text: StreamerUniversity 2
-461. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.StreamerUniversity 2.PFP
-462. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.StreamerUniversity 2.Amount
-   Text: LEVEL 49
-463. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.StreamerUniversity 2.Verified
-464. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Others.#####
-465. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.#####.Rank
-   Text: #15
-466. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.#####.Username
-   Text: #####
-467. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.#####.PFP
-468. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.#####.Amount
-   Text: LEVEL 47
-469. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.#####.Verified
-470. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Others.La Bachi Deidad
-471. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.La Bachi Deidad.Rank
-   Text: #16
-472. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.La Bachi Deidad.Username
-   Text: La Bachi Deidad
-473. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.La Bachi Deidad.PFP
-474. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.La Bachi Deidad.Amount
-   Text: LEVEL 47
-475. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.La Bachi Deidad.Verified
-476. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Others.HOODRATZ
-477. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.HOODRATZ.Rank
-   Text: #17
-478. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.HOODRATZ.Username
-   Text: HOODRATZ
-479. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.HOODRATZ.PFP
-480. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.HOODRATZ.Amount
-   Text: LEVEL 45
-481. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.HOODRATZ.Verified
-482. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Others.RampantSimon
-483. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.RampantSimon.Rank
-   Text: #18
-484. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.RampantSimon.Username
-   Text: RampantSimon
-485. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.RampantSimon.PFP
-486. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.RampantSimon.Amount
-   Text: LEVEL 44
-487. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.RampantSimon.Verified
-488. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Others. XP
-489. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others. XP.Rank
-   Text: #19
-490. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others. XP.Username
-   Text:  XP
-491. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others. XP.PFP
-492. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others. XP.Amount
-   Text: LEVEL 44
-493. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others. XP.Verified
-494. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Others.Easy e
-495. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Easy e.Rank
-   Text: #20
-496. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Easy e.Username
-   Text: Easy e
-497. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Easy e.PFP
-498. [leaderboard] (TextLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Easy e.Amount
-   Text: LEVEL 43
-499. [leaderboard] (ImageLabel) Workspace.Leaderboards.Clans.Core.Main.Others.Easy e.Verified
-500. [leaderboard] (Frame) Workspace.Leaderboards.Clans.Core.Main.Others.Thes VIPs UFC
+1. [remote] (REMOTE EVENT) ReplicatedStorage.Assets.NoobModels.Poseidon.PoseidonsQuakeTrident.Remote
+2. [remote] (REMOTE EVENT) ReplicatedStorage.CmdrClient.CmdrEvent
+3. [remote] (REMOTE FUNCTION) ReplicatedStorage.CmdrClient.CmdrFunction
+4. [remote] (BINDABLE FUNCTION) Workspace.shortname_zen.Animate.PlayEmote
+5. [hit] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Types.WitchItemName
+6. [sword] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Types.SwordEvolution
+7. [car] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Types.CardName
+8. [target] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Types.EquipmentGiveTarget
+9. [sword] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Types.SwordName
+10. [sword] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Types.SwordEnchantName
+11. [upgrade] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Types.UpgradeTreeName
+12. [currency] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Types.CurrencyName
+13. [team] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Types.Team
+14. [store] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Types.StoredKey
+15. [boss] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.SetTurkeyBossLevel
+16. [hit] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.AddWitchItem
+17. [teleport] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.SimulateTeleport
+18. [kill] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.SetColosseumKills
+19. [upgrade] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.MaxUpgradeTree
+20. [car] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.AddCardPity
+21. [roll] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.SimulateAuraRoll
+22. [upgrade] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.ResetUpgradeType
+23. [ult] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.SetGuildVault
+24. [upgrade] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.MaxAllUpgrades
+25. [car] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.SimulateCardsFeatured
+26. [reward] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.SimulateFootballRewards
+27. [inventory] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.ClearCardsInventory
+28. [car] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.GiveCard
+29. [zone] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.TestZonePause
+30. [kill] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.SetMobKill
+31. [inventory] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.ClearMinionInventory
+32. [sword] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.ClearSwordInventory
+33. [teleport] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.TeleportToRealm
+34. [sword] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.SetSwordEnchant
+35. [sword] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.GiveSword
+36. [upgrade] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.ResetUpgradeTree
+37. [roll] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.RollRunesForTime
+38. [currency] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.ResetCurrency
+39. [currency] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.AddCurrency
+40. [currency] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.Commands.SetCurrency
+41. [ult] (MODULE SCRIPT) ReplicatedStorage.CmdrClient.DefaultEventHandlers
+42. [health] (SCRIPT) Workspace.shortname_zen.Health
+43. [upgrade] (Folder) Workspace.__GAME_CONTENT.Upgrades
+44. [upgrade] (Model) Workspace.__GAME_CONTENT.Upgrades.Spells
+45. [upgrade] (Model) Workspace.__GAME_CONTENT.Upgrades.DarkMagic
+46. [upgrade] (Model) Workspace.__GAME_CONTENT.Upgrades.Sweets
+47. [upgrade] (Part) Workspace.__GAME_CONTENT.Upgrades.Sweets.Upgrades
+48. [upgrade] (ParticleEmitter) Workspace.__GAME_CONTENT.Upgrades.Sweets.Upgrades.shards
+49. [upgrade] (Part) Workspace.__GAME_CONTENT.Upgrades.Sweets.Display
+50. [upgrade] (SurfaceGui) Workspace.__GAME_CONTENT.Upgrades.Sweets.Display.Display
+51. [upgrade] (Frame) Workspace.__GAME_CONTENT.Upgrades.Sweets.Display.Display.Amount
+52. [upgrade] (ImageLabel) Workspace.__GAME_CONTENT.Upgrades.Sweets.Display.Display.Amount.Icon
+53. [upgrade] (TextLabel) Workspace.__GAME_CONTENT.Upgrades.Sweets.Display.Display.Amount.Text
+   Text: 7.2e130
+54. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Upgrades.Sweets.Display.Design
+55. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Upgrades.Sweets.Design
+56. [upgrade] (ParticleEmitter) Workspace.__GAME_CONTENT.Upgrades.Sweets.Design.Spcs2
+57. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree
+58. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.StarterTree
+59. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.TycoonTree
+60. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.FarmTree
+61. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.PrismTree
+62. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.IceTree
+63. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.MiningTree
+64. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.PyramidTree
+65. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.DesertTree
+66. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.GalaxyTree
+67. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.SpaceTree
+68. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.YinTree
+69. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.YangTree
+70. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.AbyssTree
+71. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.ReefTree
+72. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.Sisyphus
+73. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.Ares
+74. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.Apollo
+75. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.ZeusTree
+76. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.HalloweenTree
+77. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.SecondHalloweenTree
+78. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.HackerTree
+79. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.ThanksgivingTree
+80. [upgrade] (Folder) Workspace.__GAME_CONTENT.UpgradeTree.ToriiSealsTree
+81. [upgrade] (Model) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2
+82. [upgrade] (Model) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Colours
+83. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Colours.Meshes/untitled_Cube.046
+84. [upgrade] (ParticleEmitter) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Colours.Meshes/untitled_Cube.046.Aura2
+85. [upgrade] (ParticleEmitter) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Colours.Meshes/untitled_Cube.046.Blurred Star
+86. [upgrade] (ParticleEmitter) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Colours.Meshes/untitled_Cube.046.Glow
+87. [upgrade] (ParticleEmitter) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Colours.Meshes/untitled_Cube.046.Aura
+88. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Colours.Meshes/untitled_Cube.048
+89. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.UpgraderTouchPart
+90. [upgrade] (Model) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets
+91. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.013
+92. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.007
+93. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.021
+94. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.018
+95. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.011
+96. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.010
+97. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.012
+98. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.006
+99. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.016
+100. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.028
+101. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.022
+102. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.020
+103. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.026
+104. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.025
+105. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.014
+106. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.008
+107. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.009
+108. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.024
+109. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.023
+110. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.027
+111. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.015
+112. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.019
+113. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_2.Assets.Meshes/untitled_Cylinder.017
+114. [upgrade] (Model) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1
+115. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.UpgraderTouchPart
+116. [upgrade] (Model) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.Assets
+117. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.Assets.Meshes/untitled_Cube.033
+118. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.Assets.Meshes/untitled_Cube.030
+119. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.Assets.Meshes/untitled_Cube.027
+120. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.Assets.Meshes/untitled_Cube.031
+121. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.Assets.Meshes/untitled_Cube.021
+122. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.Assets.Meshes/untitled_Cube.022
+123. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.Assets.Meshes/untitled_Cube.029
+124. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.Assets.Meshes/untitled_Cube.023
+125. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.Assets.Meshes/untitled_Cube.024
+126. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.Assets.Meshes/untitled_Cube.025
+127. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.Assets.Meshes/untitled_Cube.028
+128. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.Assets.Meshes/untitled_Cube.026
+129. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.Assets.Meshes/untitled_Cube.034
+130. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.Assets.Meshes/untitled_Cube.032
+131. [upgrade] (Model) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.Colors
+132. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.Colors.Meshes/untitled_Cube.012
+133. [upgrade] (ParticleEmitter) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_1.Colors.Meshes/untitled_Cube.012.ELECTRIC
+134. [upgrade] (Model) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3
+135. [upgrade] (Model) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Colors
+136. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Colors.Meshes/untitled_Cylinder.038 (1)
+137. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Colors.Meshes/untitled_Cylinder.037 (1)
+138. [upgrade] (ParticleEmitter) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Colors.Meshes/untitled_Cylinder.037 (1).Specs
+139. [upgrade] (ParticleEmitter) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Colors.Meshes/untitled_Cylinder.037 (1).Flash
+140. [upgrade] (ParticleEmitter) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Colors.Meshes/untitled_Cylinder.037 (1).Shockwave
+141. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.UpgraderTouchPart
+142. [upgrade] (Model) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets
+143. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Cylinder.044 (1)
+144. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Cylinder.034 (1)
+145. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Sphere.006 (1)
+146. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Cylinder.046 (1)
+147. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Cylinder.030 (1)
+148. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Cylinder.039 (1)
+149. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Cylinder.041 (1)
+150. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Cylinder.035 (1)
+151. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Cylinder.033 (1)
+152. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Cylinder.047 (1)
+153. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Torus (1)
+154. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Torus.007 (1)
+155. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Torus.001 (1)
+156. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Cylinder.048
+157. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Torus.006 (1)
+158. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Torus.002 (1)
+159. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Cylinder.031 (1)
+160. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Torus.004 (1)
+161. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Cylinder.049
+162. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Cylinder.042 (1)
+163. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Cylinder.036 (1)
+164. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Cylinder.040 (1)
+165. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Sphere (1)
+166. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Cylinder.045 (1)
+167. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Torus.003 (1)
+168. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Cylinder.043 (1)
+169. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Torus.005 (1)
+170. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_3.Assets.Meshes/untitled_Cylinder.032 (1)
+171. [hit] (Part) Workspace.__GAME_CONTENT.Tycoon.Objects.Dropper_3.Hitbox1
+172. [hit] (ManualWeld) Workspace.__GAME_CONTENT.Tycoon.Objects.Dropper_3.Hitbox1.Weld
+173. [hit] (Part) Workspace.__GAME_CONTENT.Tycoon.Objects.Dropper_3.Hitbox2
+174. [upgrade] (Model) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4
+175. [upgrade] (Model) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets
+176. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.006 (3)
+177. [upgrade] (ManualWeld) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.006 (3).Weld
+178. [upgrade] (Part) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.FloatingPart
+179. [upgrade] (ManualWeld) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.FloatingPart.Weld
+180. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.004 (9)
+181. [upgrade] (ManualWeld) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.004 (9).Weld
+182. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Sphere (6)
+183. [upgrade] (ManualWeld) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Sphere (6).Weld
+184. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.005 (8)
+185. [upgrade] (ManualWeld) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.005 (8).Weld
+186. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Sphere.003 (5)
+187. [upgrade] (ManualWeld) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Sphere.003 (5).Weld
+188. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.002 (10)
+189. [upgrade] (ManualWeld) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.002 (10).Weld
+190. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Sphere.002 (6)
+191. [upgrade] (ManualWeld) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Sphere.002 (6).Weld
+192. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.001 (11)
+193. [upgrade] (ManualWeld) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.001 (11).Weld
+194. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.007 (2)
+195. [upgrade] (ManualWeld) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.007 (2).Weld
+196. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Sphere.007 (2)
+197. [upgrade] (ManualWeld) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Sphere.007 (2).Weld
+198. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder (10)
+199. [upgrade] (Attachment) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder (10).Main
+200. [upgrade] (ParticleEmitter) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder (10).Main.ForceField1
+201. [upgrade] (ParticleEmitter) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder (10).Main.ForceField3
+202. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Sphere.001 (5)
+203. [upgrade] (ManualWeld) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Sphere.001 (5).Weld
+204. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.008 (3)
+205. [upgrade] (ParticleEmitter) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.008 (3).Specs
+206. [hit] (ParticleEmitter) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.008 (3).Animated Hits
+207. [upgrade] (ParticleEmitter) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.008 (3).Flames
+208. [upgrade] (ParticleEmitter) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.008 (3).Fire
+209. [upgrade] (ManualWeld) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.008 (3).Weld
+210. [upgrade] (ParticleEmitter) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.008 (3).Sparkles
+211. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.003 (9)
+212. [upgrade] (ManualWeld) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Cylinder.003 (9).Weld
+213. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Sphere.005 (3)
+214. [upgrade] (ManualWeld) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Sphere.005 (3).Weld
+215. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Sphere.004 (3)
+216. [upgrade] (ManualWeld) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Sphere.004 (3).Weld
+217. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Sphere.006 (4)
+218. [upgrade] (ManualWeld) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.Assets.Meshes/untitled_Sphere.006 (4).Weld
+219. [upgrade] (MeshPart) Workspace.__GAME_CONTENT.Tycoon.Objects.Upgrader_4.UpgraderTouchPart
+220. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.14.Main.WheatUITemplate.Text
+   Text: Cash
+221. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.3.Main.WheatUITemplate.Text
+   Text: Cash
+222. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.10.Main.WheatUITemplate.Text
+   Text: Cash
+223. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.5.Main.WheatUITemplate.Text
+   Text: Cash
+224. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.16.Main.WheatUITemplate.Text
+   Text: Cash
+225. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.18.Main.WheatUITemplate.Text
+   Text: Cash
+226. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.1.Main.WheatUITemplate.Text
+   Text: Cash
+227. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.9.Main.WheatUITemplate.Text
+   Text: Cash
+228. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.20.Main.WheatUITemplate.Text
+   Text: Cash
+229. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.25.Main.WheatUITemplate.Text
+   Text: Cash
+230. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.19.Main.WheatUITemplate.Text
+   Text: Cash
+231. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.17.Main.WheatUITemplate.Text
+   Text: Cash
+232. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.23.Main.WheatUITemplate.Text
+   Text: Cash
+233. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.12.Main.WheatUITemplate.Text
+   Text: Cash
+234. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.8.Main.WheatUITemplate.Text
+   Text: Cash
+235. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.21.Main.WheatUITemplate.Text
+   Text: Cash
+236. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.4.Main.WheatUITemplate.Text
+   Text: Cash
+237. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.13.Main.WheatUITemplate.Text
+   Text: Cash
+238. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.15.Main.WheatUITemplate.Text
+   Text: Cash
+239. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.7.Main.WheatUITemplate.Text
+   Text: Cash
+240. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.22.Main.WheatUITemplate.Text
+   Text: Cash
+241. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.6.Main.WheatUITemplate.Text
+   Text: Cash
+242. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.11.Main.WheatUITemplate.Text
+   Text: Cash
+243. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.24.Main.WheatUITemplate.Text
+   Text: Cash
+244. [cash] (TextLabel) Workspace.__GAME_CONTENT.Farm.2.Main.WheatUITemplate.Text
+   Text: Cash
+245. [upgrade] (Model) Workspace.__GAME_CONTENT.Contents.WORLD - 1.AutoWheatUpgrades
+246. [upgrade] (Model) Workspace.__GAME_CONTENT.Contents.EXTRA.Halloween.AutoSweetsUpgrades
+247. [upgrade] (Model) Workspace.__GAME_CONTENT.Contents.EXTRA.Halloween.AutoSpellsUpgrades
+248. [upgrade] (Model) Workspace.__GAME_CONTENT.Contents.EXTRA.Halloween.AutoDarkMagicUpgrades
+249. [zone] (Folder) Workspace.__GAME_CONTENT.RuneZones
+250. [leaderboard] (Model) HalloweenLeaderboard
+251. [kill] (TextLabel) MainPart.Total Spooky Oof.Container.7.Username
+   Text: @XxXLuckNskillXxX
+252. [ult] (TextLabel) MainPart.Total Spooky Oof.Container.21.Username
+   Text: @sultantoper222
+253. [rocket] (TextLabel) MainPart.Total Spooky Oof.Container.33.Username
+   Text: @XB_Rockets
+254. [zone] (TextLabel) MainPart.Total Spooky Oof.Container.43.Username
+   Text: @mycomfortzonee
+255. [ult] (TextLabel) MainPart.Total Spooky Oof.Container.55.Username
+   Text: @SultanasNayef
+256. [spawn] (Folder) Workspace.__GAME_CONTENT.TrashCollection.SpawnPoints
+257. [projectile] (Folder) Workspace.__GAME_CONTENT.Trident.Projectiles
+258. [zone] (Part) Workspace.__GAME_CONTENT.Pillars.Pillar5._Zone_Buy_Pillar
+259. [upgrade] (Part) Workspace.__GAME_CONTENT.Pillars.Pillar5.UpgradeUIPart
+260. [upgrade] (Part) Workspace.__GAME_CONTENT.Pillars.Pillar2.UpgradeUIPart
+261. [zone] (Part) Workspace.__GAME_CONTENT.Pillars.Pillar2._Zone_Buy_Pillar
+262. [zone] (Part) Workspace.__GAME_CONTENT.Pillars.Pillar._Zone_Buy_Pillar
+263. [upgrade] (Part) Workspace.__GAME_CONTENT.Pillars.Pillar.UpgradeUIPart
+264. [zone] (Part) Workspace.__GAME_CONTENT.Pillars.Pillar3._Zone_Buy_Pillar
+265. [upgrade] (Part) Workspace.__GAME_CONTENT.Pillars.Pillar3.UpgradeUIPart
+266. [upgrade] (Part) Workspace.__GAME_CONTENT.Pillars.Pillar4.UpgradeUIPart
+267. [zone] (Part) Workspace.__GAME_CONTENT.Pillars.Pillar4._Zone_Buy_Pillar
+268. [zone] (Folder) Workspace.__GAME_CONTENT.UIZones
+269. [zone] (Model) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants
+270. [zone] (Part) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Circle
+271. [zone] (Attachment) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Circle.Attachment
+272. [zone] (ParticleEmitter) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Circle.Attachment.Thin FX
+273. [zone] (ParticleEmitter) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Circle.Drawn Star
+274. [zone] (Beam) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Circle.Beam109
+275. [zone] (Beam) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Circle.Beam1
+276. [zone] (Attachment) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Circle.AttachmentA1
+277. [zone] (Attachment) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Circle.AttachmentB1
+278. [zone] (Beam) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Circle.Beam2
+279. [zone] (Attachment) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Circle.AttachmentA2
+280. [zone] (Attachment) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Circle.AttachmentCenter
+281. [zone] (PointLight) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Circle.AttachmentCenter.PointLight
+282. [zone] (BillboardGui) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Circle.BillboardGui
+283. [zone] (TextLabel) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Circle.BillboardGui.Description
+   Text: Enchant your H.Scythe with OP enchants for extra boosts!!
+284. [zone] (TextLabel) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Circle.BillboardGui.Title
+   Text: Scythe Enchants
+285. [zone] (ParticleEmitter) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Circle.LightBeams
+286. [zone] (Attachment) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Circle.AttachmentB2
+287. [zone] (Part) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.TouchPart
+288. [zone] (Model) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Assets
+289. [zone] (Model) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Assets.PointPath
+290. [zone] (Part) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.Assets.PointPath.Part
+291. [zone] (ObjectValue) Workspace.__GAME_CONTENT.UIZones.__ScytheEnchants.UNLOCK
+292. [upgrade] (TextLabel) Workspace.__DONT_TOUCH.Random LockedParts.LOCKED_Part.LOCKED.Text.Text
+   Text: UI Upgrade Tree
+293. [ult] (Folder) Workspace._MultiPhotoboothExports
+294. [reward] (Sound) Workspace.__GAME_SOUNDS.Sounds.Reward
+295. [roll] (Sound) Workspace.__GAME_SOUNDS.Sounds.RarityRoll
+296. [roll] (Sound) Workspace.__GAME_SOUNDS.Sounds.MEGARAGERareRoll
+297. [reward] (Sound) Workspace.__GAME_SOUNDS.Sounds.CapsuleReward
+298. [roll] (Sound) Workspace.__GAME_SOUNDS.Sounds.PassiveRolling
+299. [roll] (Sound) Workspace.__GAME_SOUNDS.Sounds.TierRolling
+300. [hit] (Sound) Workspace.__GAME_SOUNDS.Sounds.TreeHit
+301. [upgrade] (Sound) Workspace.__GAME_SOUNDS.Sounds.UpgradeUpgrade
+302. [hit] (Sound) Workspace.__GAME_SOUNDS.Sounds.PickaxeHit2
+303. [hit] (Sound) Workspace.__GAME_SOUNDS.Sounds.PickaxeHit3
+304. [hit] (Sound) Workspace.__GAME_SOUNDS.Sounds.PickaxeHit1
+305. [hit] (Sound) Workspace.__GAME_SOUNDS.Sounds.DigHit
+306. [hit] (Sound) Workspace.__GAME_SOUNDS.Sounds.MobHitting
+307. [zone] (Part) Workspace.OlympusCouncil.CouncilSeat_Apollo._Zone_Buy_Seat
+308. [upgrade] (Part) Workspace.OlympusCouncil.CouncilSeat_Apollo.UpgradeUIPart
+309. [zone] (Part) Workspace.OlympusCouncil.CouncilSeat_Ares._Zone_Buy_Seat
+310. [upgrade] (Part) Workspace.OlympusCouncil.CouncilSeat_Ares.UpgradeUIPart
+311. [zone] (Part) Workspace.OlympusCouncil.CouncilSeat_Sisyphus._Zone_Buy_Seat
+312. [upgrade] (Part) Workspace.OlympusCouncil.CouncilSeat_Sisyphus.UpgradeUIPart
+313. [zone] (Part) Workspace.OlympusCouncil.CouncilSeat_Zeus._Zone_Buy_Seat
+314. [upgrade] (Part) Workspace.OlympusCouncil.CouncilSeat_Zeus.UpgradeUIPart
+315. [reward] (BillboardGui) Workspace.HALOWEEN.ItemGenerators.SpiderLegs.UIPart.ItemGeneratorRewards
+316. [reward] (Frame) Workspace.HALOWEEN.ItemGenerators.SpiderLegs.UIPart.ItemGeneratorRewards.Drops
+317. [reward] (Frame) Workspace.HALOWEEN.ItemGenerators.SpiderLegs.UIPart.ItemGeneratorRewards.Drops.SpiderLegs
+318. [reward] (ImageLabel) Workspace.HALOWEEN.ItemGenerators.SpiderLegs.UIPart.ItemGeneratorRewards.Drops.SpiderLegs.Icon
+319. [reward] (TextLabel) Workspace.HALOWEEN.ItemGenerators.SpiderLegs.UIPart.ItemGeneratorRewards.Drops.SpiderLegs.Title
+   Text: Spider Legs
+320. [reward] (TextLabel) Workspace.HALOWEEN.ItemGenerators.SpiderLegs.UIPart.ItemGeneratorRewards.Drops.SpiderLegs.Chance
+   Text: Every 60s
+321. [reward] (TextLabel) Workspace.HALOWEEN.ItemGenerators.SpiderLegs.UIPart.ItemGeneratorRewards.Drops.SpiderLegs.Amount
+   Text: +1
+322. [reward] (BillboardGui) Workspace.HALOWEEN.ItemGenerators.Eyeballs.UIPart.ItemGeneratorRewards
+323. [reward] (Frame) Workspace.HALOWEEN.ItemGenerators.Eyeballs.UIPart.ItemGeneratorRewards.Drops
+324. [reward] (Frame) Workspace.HALOWEEN.ItemGenerators.Eyeballs.UIPart.ItemGeneratorRewards.Drops.Eyeballs
+325. [reward] (ImageLabel) Workspace.HALOWEEN.ItemGenerators.Eyeballs.UIPart.ItemGeneratorRewards.Drops.Eyeballs.Icon
+326. [reward] (TextLabel) Workspace.HALOWEEN.ItemGenerators.Eyeballs.UIPart.ItemGeneratorRewards.Drops.Eyeballs.Title
+   Text: Eyeballs
+327. [reward] (TextLabel) Workspace.HALOWEEN.ItemGenerators.Eyeballs.UIPart.ItemGeneratorRewards.Drops.Eyeballs.Chance
+   Text: Every 60s
+328. [reward] (TextLabel) Workspace.HALOWEEN.ItemGenerators.Eyeballs.UIPart.ItemGeneratorRewards.Drops.Eyeballs.Amount
+   Text: +1
+329. [reward] (BillboardGui) Workspace.HALOWEEN.ItemGenerators.WerewolfHair.UIPart.ItemGeneratorRewards
+330. [reward] (Frame) Workspace.HALOWEEN.ItemGenerators.WerewolfHair.UIPart.ItemGeneratorRewards.Drops
+331. [reward] (Frame) Workspace.HALOWEEN.ItemGenerators.WerewolfHair.UIPart.ItemGeneratorRewards.Drops.WerewolfHair
+332. [reward] (ImageLabel) Workspace.HALOWEEN.ItemGenerators.WerewolfHair.UIPart.ItemGeneratorRewards.Drops.WerewolfHair.Icon
+333. [reward] (TextLabel) Workspace.HALOWEEN.ItemGenerators.WerewolfHair.UIPart.ItemGeneratorRewards.Drops.WerewolfHair.Title
+   Text: Werewolf Hair
+334. [reward] (TextLabel) Workspace.HALOWEEN.ItemGenerators.WerewolfHair.UIPart.ItemGeneratorRewards.Drops.WerewolfHair.Chance
+   Text: Every 60s
+335. [reward] (TextLabel) Workspace.HALOWEEN.ItemGenerators.WerewolfHair.UIPart.ItemGeneratorRewards.Drops.WerewolfHair.Amount
+   Text: +1
+336. [reward] (BillboardGui) Workspace.HALOWEEN.ItemGenerators.VampireFangs.UIPart.ItemGeneratorRewards
+337. [reward] (Frame) Workspace.HALOWEEN.ItemGenerators.VampireFangs.UIPart.ItemGeneratorRewards.Drops
+338. [reward] (Frame) Workspace.HALOWEEN.ItemGenerators.VampireFangs.UIPart.ItemGeneratorRewards.Drops.VampireFangs
+339. [reward] (ImageLabel) Workspace.HALOWEEN.ItemGenerators.VampireFangs.UIPart.ItemGeneratorRewards.Drops.VampireFangs.Icon
+340. [reward] (TextLabel) Workspace.HALOWEEN.ItemGenerators.VampireFangs.UIPart.ItemGeneratorRewards.Drops.VampireFangs.Title
+   Text: Vampire Fangs
+341. [reward] (TextLabel) Workspace.HALOWEEN.ItemGenerators.VampireFangs.UIPart.ItemGeneratorRewards.Drops.VampireFangs.Chance
+   Text: Every 60s
+342. [reward] (TextLabel) Workspace.HALOWEEN.ItemGenerators.VampireFangs.UIPart.ItemGeneratorRewards.Drops.VampireFangs.Amount
+   Text: +1
+343. [roll] (Model) Workspace.HALOWEEN.SpellRollButton
+344. [reward] (BillboardGui) Workspace.HALOWEEN.halloweenHouse3.TrickOrTreatButton.TrickOrTreatRewards
+345. [reward] (TextLabel) Workspace.HALOWEEN.halloweenHouse3.TrickOrTreatButton.TrickOrTreatRewards.Title
+   Text: H.House #3 Rewards
+346. [reward] (Frame) Workspace.HALOWEEN.halloweenHouse3.TrickOrTreatButton.TrickOrTreatRewards.Drops
+347. [reward] (Frame) Workspace.HALOWEEN.halloweenHouse3.TrickOrTreatButton.TrickOrTreatRewards.Drops.Sweets
+348. [reward] (ImageLabel) Workspace.HALOWEEN.halloweenHouse3.TrickOrTreatButton.TrickOrTreatRewards.Drops.Sweets.Icon
+349. [reward] (TextLabel) Workspace.HALOWEEN.halloweenHouse3.TrickOrTreatButton.TrickOrTreatRewards.Drops.Sweets.Title
+   Text: Sweets
+350. [reward] (TextLabel) Workspace.HALOWEEN.halloweenHouse3.TrickOrTreatButton.TrickOrTreatRewards.Drops.Sweets.Chance
+   Text: 100%
+351. [reward] (TextLabel) Workspace.HALOWEEN.halloweenHouse3.TrickOrTreatButton.TrickOrTreatRewards.Drops.Sweets.Amount
+   Text: +1.7e131
+352. [special] (Frame) Workspace.HALOWEEN.halloweenHouse3.TrickOrTreatButton.TrickOrTreatRewards.Drops.Special
+353. [special] (ImageLabel) Workspace.HALOWEEN.halloweenHouse3.TrickOrTreatButton.TrickOrTreatRewards.Drops.Special.Icon
+354. [special] (TextLabel) Workspace.HALOWEEN.halloweenHouse3.TrickOrTreatButton.TrickOrTreatRewards.Drops.Special.Title
+   Text: Chi
+355. [special] (TextLabel) Workspace.HALOWEEN.halloweenHouse3.TrickOrTreatButton.TrickOrTreatRewards.Drops.Special.Chance
+   Text: 30%
+356. [special] (TextLabel) Workspace.HALOWEEN.halloweenHouse3.TrickOrTreatButton.TrickOrTreatRewards.Drops.Special.Amount
+   Text: +25
+357. [daily] (Frame) Workspace.HALOWEEN.halloweenHouse3.TrickOrTreatButton.TrickOrTreatRewards.Drops.Daily
+358. [daily] (ImageLabel) Workspace.HALOWEEN.halloweenHouse3.TrickOrTreatButton.TrickOrTreatRewards.Drops.Daily.Icon
+359. [daily] (TextLabel) Workspace.HALOWEEN.halloweenHouse3.TrickOrTreatButton.TrickOrTreatRewards.Drops.Daily.Title
+   Text: Daily Max
+360. [daily] (TextLabel) Workspace.HALOWEEN.halloweenHouse3.TrickOrTreatButton.TrickOrTreatRewards.Drops.Daily.Chance
+   Text: Chi
+361. [daily] (TextLabel) Workspace.HALOWEEN.halloweenHouse3.TrickOrTreatButton.TrickOrTreatRewards.Drops.Daily.Amount
+   Text: 10/10
+362. [zone] (Part) Workspace.HALOWEEN.Model.NoobZoneVisible
+363. [spawn] (Part) Workspace.HALOWEEN.Model.NoobZoneSpawn
+364. [upgrade] (TextLabel) Workspace.HALOWEEN.ReaperRankModel.ReaperRankInfoBoard.MainPart.SurfaceGui.Desc.Text
+   Text: Spooky Oof Upgrades
+365. [reward] (BillboardGui) Workspace.HALOWEEN.halloweenHouse1.TrickOrTreatButton.TrickOrTreatRewards
+366. [reward] (TextLabel) Workspace.HALOWEEN.halloweenHouse1.TrickOrTreatButton.TrickOrTreatRewards.Title
+   Text: H.House #1 Rewards
+367. [reward] (Frame) Workspace.HALOWEEN.halloweenHouse1.TrickOrTreatButton.TrickOrTreatRewards.Drops
+368. [reward] (Frame) Workspace.HALOWEEN.halloweenHouse1.TrickOrTreatButton.TrickOrTreatRewards.Drops.Sweets
+369. [reward] (ImageLabel) Workspace.HALOWEEN.halloweenHouse1.TrickOrTreatButton.TrickOrTreatRewards.Drops.Sweets.Icon
+370. [reward] (TextLabel) Workspace.HALOWEEN.halloweenHouse1.TrickOrTreatButton.TrickOrTreatRewards.Drops.Sweets.Title
+   Text: Sweets
+371. [reward] (TextLabel) Workspace.HALOWEEN.halloweenHouse1.TrickOrTreatButton.TrickOrTreatRewards.Drops.Sweets.Chance
+   Text: 100%
+372. [reward] (TextLabel) Workspace.HALOWEEN.halloweenHouse1.TrickOrTreatButton.TrickOrTreatRewards.Drops.Sweets.Amount
+   Text: +8.7e130
+373. [special] (Frame) Workspace.HALOWEEN.halloweenHouse1.TrickOrTreatButton.TrickOrTreatRewards.Drops.Special
+374. [special] (ImageLabel) Workspace.HALOWEEN.halloweenHouse1.TrickOrTreatButton.TrickOrTreatRewards.Drops.Special.Icon
+375. [car] (TextLabel) Workspace.HALOWEEN.halloweenHouse1.TrickOrTreatButton.TrickOrTreatRewards.Drops.Special.Title
+   Text: Card Token
+376. [special] (TextLabel) Workspace.HALOWEEN.halloweenHouse1.TrickOrTreatButton.TrickOrTreatRewards.Drops.Special.Chance
+   Text: 30%
+377. [special] (TextLabel) Workspace.HALOWEEN.halloweenHouse1.TrickOrTreatButton.TrickOrTreatRewards.Drops.Special.Amount
+   Text: +5
+378. [daily] (Frame) Workspace.HALOWEEN.halloweenHouse1.TrickOrTreatButton.TrickOrTreatRewards.Drops.Daily
+379. [daily] (ImageLabel) Workspace.HALOWEEN.halloweenHouse1.TrickOrTreatButton.TrickOrTreatRewards.Drops.Daily.Icon
+380. [daily] (TextLabel) Workspace.HALOWEEN.halloweenHouse1.TrickOrTreatButton.TrickOrTreatRewards.Drops.Daily.Title
+   Text: Daily Max
+381. [car] (TextLabel) Workspace.HALOWEEN.halloweenHouse1.TrickOrTreatButton.TrickOrTreatRewards.Drops.Daily.Chance
+   Text: Card Token
+382. [daily] (TextLabel) Workspace.HALOWEEN.halloweenHouse1.TrickOrTreatButton.TrickOrTreatRewards.Drops.Daily.Amount
+   Text: 10/10
+383. [reward] (BillboardGui) Workspace.HALOWEEN.halloweenHouse2.TrickOrTreatButton.TrickOrTreatRewards
+384. [reward] (TextLabel) Workspace.HALOWEEN.halloweenHouse2.TrickOrTreatButton.TrickOrTreatRewards.Title
+   Text: H.House #2 Rewards
+385. [reward] (Frame) Workspace.HALOWEEN.halloweenHouse2.TrickOrTreatButton.TrickOrTreatRewards.Drops
+386. [reward] (Frame) Workspace.HALOWEEN.halloweenHouse2.TrickOrTreatButton.TrickOrTreatRewards.Drops.Sweets
+387. [reward] (ImageLabel) Workspace.HALOWEEN.halloweenHouse2.TrickOrTreatButton.TrickOrTreatRewards.Drops.Sweets.Icon
+388. [reward] (TextLabel) Workspace.HALOWEEN.halloweenHouse2.TrickOrTreatButton.TrickOrTreatRewards.Drops.Sweets.Title
+   Text: Sweets
+389. [reward] (TextLabel) Workspace.HALOWEEN.halloweenHouse2.TrickOrTreatButton.TrickOrTreatRewards.Drops.Sweets.Chance
+   Text: 100%
+390. [reward] (TextLabel) Workspace.HALOWEEN.halloweenHouse2.TrickOrTreatButton.TrickOrTreatRewards.Drops.Sweets.Amount
+   Text: +1.3e131
+391. [special] (Frame) Workspace.HALOWEEN.halloweenHouse2.TrickOrTreatButton.TrickOrTreatRewards.Drops.Special
+392. [special] (ImageLabel) Workspace.HALOWEEN.halloweenHouse2.TrickOrTreatButton.TrickOrTreatRewards.Drops.Special.Icon
+393. [special] (TextLabel) Workspace.HALOWEEN.halloweenHouse2.TrickOrTreatButton.TrickOrTreatRewards.Drops.Special.Title
+   Text: Nectar
+394. [special] (TextLabel) Workspace.HALOWEEN.halloweenHouse2.TrickOrTreatButton.TrickOrTreatRewards.Drops.Special.Chance
+   Text: 30%
+395. [special] (TextLabel) Workspace.HALOWEEN.halloweenHouse2.TrickOrTreatButton.TrickOrTreatRewards.Drops.Special.Amount
+   Text: +5
+396. [daily] (Frame) Workspace.HALOWEEN.halloweenHouse2.TrickOrTreatButton.TrickOrTreatRewards.Drops.Daily
+397. [daily] (ImageLabel) Workspace.HALOWEEN.halloweenHouse2.TrickOrTreatButton.TrickOrTreatRewards.Drops.Daily.Icon
+398. [daily] (TextLabel) Workspace.HALOWEEN.halloweenHouse2.TrickOrTreatButton.TrickOrTreatRewards.Drops.Daily.Title
+   Text: Daily Max
+399. [daily] (TextLabel) Workspace.HALOWEEN.halloweenHouse2.TrickOrTreatButton.TrickOrTreatRewards.Drops.Daily.Chance
+   Text: Nectar
+400. [daily] (TextLabel) Workspace.HALOWEEN.halloweenHouse2.TrickOrTreatButton.TrickOrTreatRewards.Drops.Daily.Amount
+   Text: 10/10
+401. [upgrade] (Part) Workspace.HALOWEEN.SpookyOof_Starter.UpgradeUIPart
+402. [zone] (Part) Workspace.HALOWEEN.SpookyOof_Starter._Zone_Buy_Noob
+403. [upgrade] (TextLabel) Workspace.HALOWEEN.PumpkinMachineRank.Model.InfoBoard.MainPart.SurfaceGui.Desc.Text
+   Text: Pumpkin Upgrades
+404. [zone] (Part) Workspace.HALOWEEN.SpookyOof_Fourth._Zone_Buy_Noob
+405. [zone] (Part) Workspace.HALOWEEN.SpookyOof_Second._Zone_Buy_Noob
+406. [upgrade] (Part) Workspace.HALOWEEN.SpookyOof_Second.UpgradeUIPart
+407. [target] (ObjectValue) Workspace.HALOWEEN.SpookyOof_Second.Model.Character.Accessory (graywere).ThumbnailConfiguration.ThumbnailCameraTarget
+408. [zone] (Part) Workspace.HALOWEEN.SpookyOof_Third._Zone_Buy_Noob
+409. [upgrade] (Part) Workspace.HALOWEEN.SpookyOof_Third.UpgradeUIPart
+410. [team] (Accessory) Workspace.HALOWEEN.SpookyOof_Third.Model.Character.Steampunkwitch
+411. [team] (MeshPart) Workspace.HALOWEEN.SpookyOof_Third.Model.Character.Steampunkwitch.Handle
+412. [team] (Vector3Value) Workspace.HALOWEEN.SpookyOof_Third.Model.Character.Steampunkwitch.Handle.OriginalSize
+413. [team] (Weld) Workspace.HALOWEEN.SpookyOof_Third.Model.Character.Steampunkwitch.Handle.AccessoryWeld
+414. [team] (Attachment) Workspace.HALOWEEN.SpookyOof_Third.Model.Character.Steampunkwitch.Handle.HatAttachment
+415. [upgrade] (TextLabel) Workspace.Thanksgiving.ThanksONoobRankBoard.ThanksONoobRankBoardInfoBoard.MainPart.SurfaceGui.Desc.Text
+   Text: Upgrades
+416. [zone] (Part) Workspace.Thanksgiving.TurkeyOof_Starter._Zone_Buy_Noob
+417. [upgrade] (Part) Workspace.Thanksgiving.TurkeyOof_Starter.UpgradeUIPart
+418. [health] (Frame) Workspace.Thanksgiving.TurkeyInfo.TurkeyTitle.BillboardGui.Health
+419. [health] (Frame) Workspace.Thanksgiving.TurkeyInfo.TurkeyTitle.BillboardGui.Health.Fill
+420. [health] (Frame) Workspace.Thanksgiving.TurkeyInfo.TurkeyTitle.BillboardGui.Health.Fill.ShimmerOverlay
+421. [health] (TextLabel) Workspace.Thanksgiving.TurkeyInfo.TurkeyTitle.BillboardGui.Health.HealthProgress
+   Text: 50/100
+422. [upgrade] (TextLabel) Workspace.Thanksgiving.HarvestRankBoard.HarvestRankBoardInfoBoard.MainPart.SurfaceGui.Desc.Text
+   Text: Turkey Oof Upgrades
+423. [zone] (Part) Workspace.Thanksgiving.TurkeyOof_Third._Zone_Buy_Noob
+424. [upgrade] (Part) Workspace.Thanksgiving.TurkeyOof_Third.UpgradeUIPart
+425. [zone] (Part) Workspace.Thanksgiving.TurkeyOof_Fourth._Zone_Buy_Noob
+426. [zone] (Part) Workspace.Thanksgiving.TurkeyOof_Second._Zone_Buy_Noob
+427. [upgrade] (Part) Workspace.Thanksgiving.TurkeyOof_Second.UpgradeUIPart
+428. [ult] (Accessory) Workspace.Thanksgiving.TurkeyOof_Second.Model.Character.Accessory (defaultAccessory)
+429. [ult] (MeshPart) Workspace.Thanksgiving.TurkeyOof_Second.Model.Character.Accessory (defaultAccessory).Handle
+430. [ult] (StringValue) Workspace.Thanksgiving.TurkeyOof_Second.Model.Character.Accessory (defaultAccessory).Handle.AvatarPartScaleType
+431. [ult] (Weld) Workspace.Thanksgiving.TurkeyOof_Second.Model.Character.Accessory (defaultAccessory).Handle.AccessoryWeld
+432. [ult] (Attachment) Workspace.Thanksgiving.TurkeyOof_Second.Model.Character.Accessory (defaultAccessory).Handle.BodyBackAttachment
+433. [ult] (Vector3Value) Workspace.Thanksgiving.TurkeyOof_Second.Model.Character.Accessory (defaultAccessory).Handle.OriginalSize
+434. [ult] (Configuration) Workspace.Thanksgiving.TurkeyOof_Second.Model.Character.Accessory (defaultAccessory).ThumbnailConfiguration
+435. [target] (ObjectValue) Workspace.Thanksgiving.TurkeyOof_Second.Model.Character.Accessory (defaultAccessory).ThumbnailConfiguration.ThumbnailCameraTarget
+436. [ult] (CFrameValue) Workspace.Thanksgiving.TurkeyOof_Second.Model.Character.Accessory (defaultAccessory).ThumbnailConfiguration.ThumbnailCameraValue
+437. [target] (ObjectValue) Workspace.Thanksgiving.TurkeyOof_Second.Model.Character.Farm hat.ThumbnailConfiguration.ThumbnailCameraTarget
+438. [wall] (Folder) Workspace.Thanks Giving.Inviswalls
+439. [map] (Folder) Workspace.MAPS
+440. [map] (Folder) Workspace.MAPS.Hacker Room
+441. [map] (Folder) Workspace.MAPS.Realm2
+442. [map] (Folder) Workspace.MAPS.Realm2.Borders
+443. [map] (Folder) Workspace.MAPS.Realm2.Rocks
+444. [map] (Folder) Workspace.MAPS.Realm2.Patches
+445. [map] (Folder) Workspace.MAPS.Realm2.Logs
+446. [map] (Folder) Workspace.MAPS.Realm2.Paths
+447. [map] (Folder) Workspace.MAPS.Realm2.Hills
+448. [map] (Folder) Workspace.MAPS.Realm2.Trees
+449. [map] (Folder) Workspace.MAPS.Realm2.Ice
+450. [map] (Folder) Workspace.MAPS.Realm2.Bushes
+451. [map] (Folder) Workspace.MAPS.Realm2.Grass
+452. [map] (Folder) Workspace.MAPS.Realm2.MINE
+453. [map] (Folder) Workspace.MAPS.Realm2.MINE.Crystals
+454. [map] (Folder) Workspace.MAPS.Realm2.MINE.Lanterns
+455. [map] (Folder) Workspace.MAPS.Realm2.MINE.Floor
+456. [map] (Folder) Workspace.MAPS.Realm2.MINE.Rails
+457. [wall] (Folder) Workspace.MAPS.Realm2.Inviswalls
+458. [map] (Folder) Workspace.MAPS.Realm3
+459. [map] (Folder) Workspace.MAPS.Realm3.Paths
+460. [map] (Model) Workspace.MAPS.Realm3.Paths.Model
+461. [map] (Folder) Workspace.MAPS.Realm3.Borders
+462. [map] (Folder) Workspace.MAPS.Realm3.Grass
+463. [map] (Folder) Workspace.MAPS.Realm3.Bones
+464. [map] (Folder) Workspace.MAPS.Realm3.Cactus
+465. [map] (Folder) Workspace.MAPS.Realm3.Sand
+466. [map] (Folder) Workspace.MAPS.Realm3.Trees
+467. [map] (Folder) Workspace.MAPS.Realm3.Hills
+468. [map] (Folder) Workspace.MAPS.Realm3.Base
+469. [map] (Folder) Workspace.MAPS.Realm3.Rocks
+470. [build] (Folder) Workspace.MAPS.Realm3.Buildings
+471. [wall] (Folder) Workspace.MAPS.Realm3.Inviswalls
+472. [map] (Folder) Workspace.MAPS.Realm4
+473. [map] (Folder) Workspace.MAPS.Realm4.Paths
+474. [map] (Folder) Workspace.MAPS.Realm4.Borders
+475. [map] (Folder) Workspace.MAPS.Realm4.Hills
+476. [map] (Folder) Workspace.MAPS.Realm4.Trees
+477. [map] (Folder) Workspace.MAPS.Realm4.Things idk
+478. [map] (Folder) Workspace.MAPS.Realm4.ASTROIDS
+479. [map] (Folder) Workspace.MAPS.Realm4.Ships
+480. [map] (Folder) Workspace.MAPS.Realm4.Bushes
+481. [map] (Folder) Workspace.MAPS.Realm4.Grass
+482. [map] (Folder) Workspace.MAPS.Realm4.Floors
+483. [map] (Folder) Workspace.MAPS.Realm4.Invis
+484. [map] (Folder) Workspace.MAPS.YinYang world
+485. [map] (Model) Workspace.MAPS.YinYang world.setgestg
+486. [map] (Folder) Workspace.MAPS.Realm5
+487. [npc] (Model) Workspace.MAPS.Realm5.SwimmingNpc
+488. [npc] (Part) Workspace.MAPS.Realm5.SwimmingNpc.Hire
+489. [map] (Folder) Workspace.MAPS.Realm6
+490. [map] (Model) Workspace.MAPS.Realm6.Colosseum
+491. [zone] (Part) Workspace.MAPS.Realm6.Colosseum.EntranceZone
+492. [spawn] (Part) Workspace.MAPS.Realm6.Colosseum.ColosseumSpawnZone
+493. [arena] (Part) Workspace.MAPS.Realm6.Colosseum.ArenaZone
+494. [map] (Folder) Workspace.MAPS.HALLOWEEN MAP GHOULAX NOOB
+495. [map] (Folder) Workspace.MAPS.HALLOWEEN MAP GHOULAX NOOB.Assets
+496. [map] (Folder) Workspace.MAPS.HALLOWEEN MAP GHOULAX NOOB.Assets.Borders
+497. [map] (Model) Workspace.MAPS.HALLOWEEN MAP GHOULAX NOOB.Assets.Borders.Model
+498. [map] (MeshPart) Workspace.MAPS.HALLOWEEN MAP GHOULAX NOOB.Assets.Borders.Model.Meshes/gdfsr_Cylinder.126 (9)
+499. [map] (Texture) Workspace.MAPS.HALLOWEEN MAP GHOULAX NOOB.Assets.Borders.Model.Meshes/gdfsr_Cylinder.126 (9).Left
+500. [map] (Texture) Workspace.MAPS.HALLOWEEN MAP GHOULAX NOOB.Assets.Borders.Model.Meshes/gdfsr_Cylinder.126 (9).Top
 ----------------------------------------
 Notes:
 - Remote objects are listed by name and path only; they are not called.
@@ -721,205 +659,420 @@ Mode: READ-ONLY / GAME-INDEPENDENT
 Roots: Workspace, ReplicatedStorage, ReplicatedFirst, StarterGui, StarterPlayer, Lighting, SoundService
 ----------------------------------------
 Objects inspected: 25000
-Unique instance classes: 31
+Unique instance classes: 78
 
 INSTANCE CLASS COUNTS
-KeyframeSequence: 119
-Humanoid: 2
-Decal: 21
-Part: 9
-UIGridLayout: 7
-ImageLabel: 500
-SurfaceGui: 6
-Folder: 251
-UIGradient: 756
-AudioListener: 1
-Animator: 2
+Vector3Value: 1608
+NoCollisionConstraint: 73
+Highlight: 48
+MeshPart: 2143
+SpecialMesh: 161
+WeldConstraint: 63
+Folder: 281
+BallSocketConstraint: 27
+Animator: 8
+Attachment: 4370
+ImageButton: 25
+ViewportCamera: 9
+Beam: 1521
+Frame: 304
+Decal: 199
+RemoteEvent: 2
+ParticleEmitter: 4044
+LocalScript: 5
+Smoke: 1
+Configuration: 106
+SurfaceGui: 68
+StringValue: 170
+Accessory: 221
+CharacterMesh: 17
 Wire: 1
-UIStroke: 1256
-Pose: 13638
-Texture: 1
-StringValue: 240
-Weld: 10
-Script: 1
+CFrameValue: 107
+ImageLabel: 342
 BodyPartDescription: 12
-UICorner: 765
-KeyframeMarker: 112
-SpawnLocation: 1
-BlurEffect: 1
-IntValue: 3657
-Camera: 1
-TextLabel: 756
-Model: 6
+UIListLayout: 147
+AnimationConstraint: 29
+BodyColors: 117
+PointLight: 8
+Model: 562
+Part: 1650
+FaceControls: 1
+SpotLight: 1
+Tool: 1
+Texture: 444
+Script: 3
+Terrain: 1
+TouchTransmitter: 227
+ShirtGraphic: 1
 HumanoidDescription: 2
-Frame: 262
-ScrollingFrame: 6
-Keyframe: 2598
+Fire: 2
+Pose: 4
+Pants: 101
+ManualWeld: 108
+RigidConstraint: 7
+UIPadding: 10
+Sparkles: 1
+SurfaceAppearance: 32
+NumberValue: 24
+UIAspectRatioConstraint: 17
+BillboardGui: 77
+Humanoid: 147
+ModuleScript: 247
+Weld: 212
+RemoteFunction: 1
+BoolValue: 3
+UIStroke: 1046
+Sound: 51
+BindableFunction: 1
+Shirt: 102
+Animation: 33
+ClickDetector: 28
+UnionOperation: 4
+UICorner: 2
+Status: 1
+WrapTarget: 29
+Camera: 1
+TextLabel: 760
+Motor6D: 1040
+UIGradient: 1641
+Trail: 24
+ObjectValue: 111
+AudioListener: 1
+ScrollingFrame: 1
+Keyframe: 1
 
 REMOTE / BINDABLE INVENTORY (NEVER INVOKED)
-No client-visible remote or bindable instances found.
+[BindableFunction] Workspace.shortname_zen.Animate.PlayEmote
+[RemoteFunction] ReplicatedStorage.CmdrClient.CmdrFunction
+[RemoteEvent] ReplicatedStorage.CmdrClient.CmdrEvent
+[RemoteEvent] ReplicatedStorage.Assets.NoobModels.Poseidon.PoseidonsQuakeTrident.Remote
 
 SCRIPT / MODULE INVENTORY (SOURCE NOT READ)
-[Script] Workspace.Live.R6_Animations.Ragdoll
+[Script] Workspace.shortname_zen.Health
+[LocalScript] Workspace.shortname_zen.Animate
+[ModuleScript] ReplicatedStorage.Framework
+[ModuleScript] ReplicatedStorage.Framework.Client
+[ModuleScript] ReplicatedStorage.Framework.Server
+[ModuleScript] ReplicatedStorage.CmdrClient
+[ModuleScript] ReplicatedStorage.CmdrClient.CmdrInterface
+[ModuleScript] ReplicatedStorage.CmdrClient.CmdrInterface.AutoComplete
+[ModuleScript] ReplicatedStorage.CmdrClient.CmdrInterface.Window
+[ModuleScript] ReplicatedStorage.CmdrClient.DefaultEventHandlers
+[ModuleScript] ReplicatedStorage.CmdrClient.Shared.Argument
+[ModuleScript] ReplicatedStorage.CmdrClient.Shared.Command
+[ModuleScript] ReplicatedStorage.CmdrClient.Shared.Dispatcher
+[ModuleScript] ReplicatedStorage.CmdrClient.Shared.Registry
+[ModuleScript] ReplicatedStorage.CmdrClient.Shared.Util
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.help
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.GlobalAnnouncements
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetCurrency
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddCurrency
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ResetCurrency
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ResetData
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetNoobEnchant
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetAnimalProduct
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddAnimalProduct
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetTier
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetMineral
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddMineral
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.GiveMinion
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.GiveEquipment
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetPrestige
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetRuneCount
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddRuneCount
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.GuildStatus
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.RollRunesForTime
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.TimeWarp
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddFactory
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetFactory
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.CopyData
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddMutation
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetMutation
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.GiveAura
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.MaxAllTree
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetLevelNoob
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetWoodRank
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetPickaxeOwned
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetAxeOwned
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetAura
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ResetUpgradeTree
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SaveTemplate
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ApplyTemplate
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ListTemplates
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetTrophy
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetFootballRank
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetWaterBucket
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.GiveSword
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetSwordEnchant
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetTreeLevel
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetSandLayer
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetExcavationRank
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetShovelLevel
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetOofMilestone
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetBoneMilestone
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.TeleportToRealm
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SummonSandstorm
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddTimeExpedition
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ClearSwordInventory
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ClearMinionInventory
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetMobKill
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.MaxAllRunes
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.TestAntiAfk
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.RuneDiagnostics
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.TestZonePause
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetRuneBulk
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetRuneLuck
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetSpaceLevel
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetSpaceshipRank
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetAlienMutation
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetStarMutation
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetTycoonReset
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetAlienTycoonReset
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetAlienDropperLevel
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetPlanetLevel
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.Shutdown
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.GiveCard
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ClearCardsInventory
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SimulateFootballRewards
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SimulateCardsFeatured
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.OofDiagnostics
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetMasteryLevel
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetUFOLevel
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetHighestTrialWave
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.MaxAllUpgrades
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.CompleteResearch
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.GiveTitle
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddPlayTime
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetGuildVault
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetGuildPoints
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.PrintData
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ResetUpgradeType
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ResetRealm5
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetTridentRank
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ResetAuraEvolution
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SimulateAuraRoll
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ResetSisyphus
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ResetColosseum
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddCardPity
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.GiveGamepass
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.RemoveGamepass
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.RemoveBundle
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetRuneOpened
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ResetChariot
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ResetSunTemple
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ResetConstellations
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ResetUITree
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.CompareRuneStats
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.MaxUpgradeTree
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetChariotRank
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetTierLuck
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.BoostDiagnostics
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddBlessing
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetCouncilSeatLevel
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetColosseumWave
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetColosseumKills
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetChariotDistance
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetChariotLaps
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetBoulderRank
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetBurdenMilestones
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetSunPillarRank
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetSunPillarLevel
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetConstellationRank
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetStarlightMilestones
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetCronusRank
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetCouncilRank
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetBlessing
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ResetBlessings
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.CompleteLaw
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ResetLaws
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SimulateTeleport
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetPumpkinLevel
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetPumpkinRank
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ResetPumpkins
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ResetTrickOrTreat
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetHalloweenMastery
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetSpookyNoobEnchant
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetScytheEnchant
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetWitchRank
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddWitchItem
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetSpell
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.NetworkDiagnostics
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetGeneratorLevel
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetReaperRank
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetSpellLuck
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetSpellBulk
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetHarvestRank
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetThanksONoobRank
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetThanksgivingNoob
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetThanksgivingNoobEnchant
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetTurkeyOofMilestone
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetHiddenTurkey
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetFastingChallenge
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetFeathersMilestone
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetTurkeyBossLevel
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetThanksgivingRuneLuck
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetThanksgivingRuneBulk
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetSakuraTree
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetToriiGate
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetToriiChallenge
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetToriiAscension
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetDojoBelt
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetBeltMilestone
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetOniLevel
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetCharm
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ResetRealm7
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetDojoXP
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddDojoXP
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddSakuraTree
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetSakuraGolden
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddSakuraGolden
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddToriiAscension
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddDojoBelt
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddBeltMilestone
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddOniLevel
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddCharm
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetJapaneseNoob
+[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddJapaneseNoob
+[ModuleScript] ReplicatedStorage.CmdrClient.Types.BindableResource
+[ModuleScript] ReplicatedStorage.CmdrClient.Types.BrickColor
+[ModuleScript] ReplicatedStorage.CmdrClient.Types.Color3
+[ModuleScript] ReplicatedStorage.CmdrClient.Types.Command
+[ModuleScript] ReplicatedStorage.CmdrClient.Types.ConditionFunction
+[ModuleScript] ReplicatedStorage.CmdrClient.Types.Duration
+[ModuleScript] ReplicatedStorage.CmdrClient.Types.JSON
+[ModuleScript] ReplicatedStorage.CmdrClient.Types.MathOperator
+[ModuleScript] ReplicatedStorage.CmdrClient.Types.Player
+[ModuleScript] ReplicatedStorage.CmdrClient.Types.PlayerId
+[ModuleScript] ReplicatedStorage.CmdrClient.Types.Primitives
+[ModuleScript] ReplicatedStorage.CmdrClient.Types.StoredKey
+[ModuleScript] ReplicatedStorage.CmdrClient.Types.Team
+[ModuleScript] ReplicatedStorage.CmdrClient.Types.Type
+[ModuleScript] ReplicatedStorage.CmdrClient.Types.URL
 
 VISIBLE UI INVENTORY
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Type | Text=TOP CLANS
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Top3.Streamer University.Rank | Text=#1
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Top3.Streamer University.Username | Text=Streamer University
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Top3.Streamer University.Amount | Text=LEVEL 125
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Top3.Demons.Rank | Text=#2
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Top3.Demons.Username | Text=Demons
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Top3.Demons.Amount | Text=LEVEL 120
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Top3.prefix.Rank | Text=#3
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Top3.prefix.Username | Text=prefix
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Top3.prefix.Amount | Text=LEVEL 87
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.just belt.Rank | Text=#4
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.just belt.Username | Text=just belt
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.just belt.Amount | Text=LEVEL 67
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.ELITES.Rank | Text=#5
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.ELITES.Username | Text=ELITES
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.ELITES.Amount | Text=LEVEL 64
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.1 of 1.Rank | Text=#6
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.1 of 1.Username | Text=1 of 1
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.1 of 1.Amount | Text=LEVEL 60
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.paraNoid.Rank | Text=#7
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.paraNoid.Username | Text=paraNoid
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.paraNoid.Amount | Text=LEVEL 60
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Blacklist.Rank | Text=#8
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Blacklist.Username | Text=Blacklist
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Blacklist.Amount | Text=LEVEL 59
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.The one above all.Rank | Text=#9
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.The one above all.Username | Text=The one above all
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.The one above all.Amount | Text=LEVEL 58
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Chrome hearts .Rank | Text=#10
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Chrome hearts .Username | Text=Chrome hearts 
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Chrome hearts .Amount | Text=LEVEL 57
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Fight.Rank | Text=#11
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Fight.Username | Text=Fight
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Fight.Amount | Text=LEVEL 54
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Reality.Rank | Text=#12
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Reality.Username | Text=Reality
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Reality.Amount | Text=LEVEL 51
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.OWAYY.Rank | Text=#13
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.OWAYY.Username | Text=OWAYY
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.OWAYY.Amount | Text=LEVEL 50
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.StreamerUniversity 2.Rank | Text=#14
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.StreamerUniversity 2.Username | Text=StreamerUniversity 2
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.StreamerUniversity 2.Amount | Text=LEVEL 49
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.#####.Rank | Text=#15
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.#####.Username | Text=#####
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.#####.Amount | Text=LEVEL 47
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.La Bachi Deidad.Rank | Text=#16
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.La Bachi Deidad.Username | Text=La Bachi Deidad
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.La Bachi Deidad.Amount | Text=LEVEL 47
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.HOODRATZ.Rank | Text=#17
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.HOODRATZ.Username | Text=HOODRATZ
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.HOODRATZ.Amount | Text=LEVEL 45
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.RampantSimon.Rank | Text=#18
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.RampantSimon.Username | Text=RampantSimon
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.RampantSimon.Amount | Text=LEVEL 44
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others. XP.Rank | Text=#19
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others. XP.Username | Text= XP
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others. XP.Amount | Text=LEVEL 44
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Easy e.Rank | Text=#20
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Easy e.Username | Text=Easy e
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Easy e.Amount | Text=LEVEL 43
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Thes VIPs UFC.Rank | Text=#21
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Thes VIPs UFC.Username | Text=Thes VIPs UFC
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Thes VIPs UFC.Amount | Text=LEVEL 41
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others. deathrow.Rank | Text=#22
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others. deathrow.Username | Text= deathrow
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others. deathrow.Amount | Text=LEVEL 41
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Death Valley.Rank | Text=#23
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Death Valley.Username | Text=Death Valley
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Death Valley.Amount | Text=LEVEL 41
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.veiledfangs.Rank | Text=#24
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.veiledfangs.Username | Text=veiledfangs
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.veiledfangs.Amount | Text=LEVEL 41
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.solo attack.Rank | Text=#25
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.solo attack.Username | Text=solo attack
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.solo attack.Amount | Text=LEVEL 40
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.005.Rank | Text=#26
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.005.Username | Text=005
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.005.Amount | Text=LEVEL 39
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Quick Fist.Rank | Text=#27
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Quick Fist.Username | Text=Quick Fist
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Quick Fist.Amount | Text=LEVEL 39
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Vampirez .Rank | Text=#28
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Vampirez .Username | Text=Vampirez 
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Vampirez .Amount | Text=LEVEL 38
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.67 CLAN OFFICIAL .Rank | Text=#29
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.67 CLAN OFFICIAL .Username | Text=67 CLAN OFFICIAL 
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.67 CLAN OFFICIAL .Amount | Text=LEVEL 37
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.project akatsuki.Rank | Text=#30
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.project akatsuki.Username | Text=project akatsuki
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.project akatsuki.Amount | Text=LEVEL 37
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Looks_maxer.Rank | Text=#31
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Looks_maxer.Username | Text=Looks_maxer
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Looks_maxer.Amount | Text=LEVEL 37
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Dark Hunters.Rank | Text=#32
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Dark Hunters.Username | Text=Dark Hunters
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Dark Hunters.Amount | Text=LEVEL 36
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Barcelona.Rank | Text=#33
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Barcelona.Username | Text=Barcelona
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Barcelona.Amount | Text=LEVEL 36
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.ewqe.Rank | Text=#34
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.ewqe.Username | Text=ewqe
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.ewqe.Amount | Text=LEVEL 36
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.9 9 9.Rank | Text=#35
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.9 9 9.Username | Text=9 9 9
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.9 9 9.Amount | Text=LEVEL 35
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.bloodlusted.Rank | Text=#36
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.bloodlusted.Username | Text=bloodlusted
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.bloodlusted.Amount | Text=LEVEL 35
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.VX0.Rank | Text=#37
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.VX0.Username | Text=VX0
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.VX0.Amount | Text=LEVEL 34
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.GK X TOP REAPERS.Rank | Text=#38
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.GK X TOP REAPERS.Username | Text=GK X TOP REAPERS
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.GK X TOP REAPERS.Amount | Text=LEVEL 34
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Hellbound Yamato.Rank | Text=#39
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Hellbound Yamato.Username | Text=Hellbound Yamato
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Hellbound Yamato.Amount | Text=LEVEL 33
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.melee.Rank | Text=#40
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.melee.Username | Text=melee
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.melee.Amount | Text=LEVEL 33
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.strongest of all.Rank | Text=#41
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.strongest of all.Username | Text=strongest of all
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.strongest of all.Amount | Text=LEVEL 33
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.The Shadow.Rank | Text=#42
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.The Shadow.Username | Text=The Shadow
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.The Shadow.Amount | Text=LEVEL 32
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.zxc.Rank | Text=#43
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.zxc.Username | Text=zxc
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.zxc.Amount | Text=LEVEL 32
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.time to sleep.Rank | Text=#44
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.time to sleep.Username | Text=time to sleep
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.time to sleep.Amount | Text=LEVEL 32
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.The fire nation.Rank | Text=#45
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.The fire nation.Username | Text=The fire nation
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.The fire nation.Amount | Text=LEVEL 32
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.INVICTUS.Rank | Text=#46
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.INVICTUS.Username | Text=INVICTUS
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.INVICTUS.Amount | Text=LEVEL 31
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.N0 MERCY.Rank | Text=#47
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.N0 MERCY.Username | Text=N0 MERCY
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.N0 MERCY.Amount | Text=LEVEL 31
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Shira1 Ryu.Rank | Text=#48
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Shira1 Ryu.Username | Text=Shira1 Ryu
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Shira1 Ryu.Amount | Text=LEVEL 31
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Great Romanians.Rank | Text=#49
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Great Romanians.Username | Text=Great Romanians
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.Great Romanians.Amount | Text=LEVEL 30
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.DARK.Rank | Text=#50
-[TextLabel] Workspace.Leaderboards.Clans.Core.Main.Others.DARK.Username | Text=DARK
+[TextLabel] Workspace.__GAME_CONTENT.Upgrades.Sweets.Display.Display.Amount.Text | Text=7.2e130
+[TextLabel] Workspace.__GAME_CONTENT.Farm.14.Main.WheatUITemplate.FieldName | Text=Field 14
+[TextLabel] Workspace.__GAME_CONTENT.Farm.14.Main.WheatUITemplate.CostAmount | Text=1.22SpDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.14.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.14.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.3.Main.WheatUITemplate.FieldName | Text=Field 3
+[TextLabel] Workspace.__GAME_CONTENT.Farm.3.Main.WheatUITemplate.CostAmount | Text=25QdDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.3.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.3.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.10.Main.WheatUITemplate.FieldName | Text=Field 10
+[TextLabel] Workspace.__GAME_CONTENT.Farm.10.Main.WheatUITemplate.CostAmount | Text=1.95SxDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.10.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.10.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.5.Main.WheatUITemplate.FieldName | Text=Field 5
+[TextLabel] Workspace.__GAME_CONTENT.Farm.5.Main.WheatUITemplate.CostAmount | Text=625QdDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.5.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.5.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.16.Main.WheatUITemplate.FieldName | Text=Field 16
+[TextLabel] Workspace.__GAME_CONTENT.Farm.16.Main.WheatUITemplate.CostAmount | Text=30.5SpDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.16.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.16.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.18.Main.WheatUITemplate.FieldName | Text=Field 18
+[TextLabel] Workspace.__GAME_CONTENT.Farm.18.Main.WheatUITemplate.CostAmount | Text=763SpDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.18.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.18.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.1.Main.WheatUITemplate.FieldName | Text=Field 1
+[TextLabel] Workspace.__GAME_CONTENT.Farm.1.Main.WheatUITemplate.CostAmount | Text=Free
+[TextLabel] Workspace.__GAME_CONTENT.Farm.1.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.1.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.9.Main.WheatUITemplate.FieldName | Text=Field 9
+[TextLabel] Workspace.__GAME_CONTENT.Farm.9.Main.WheatUITemplate.CostAmount | Text=391QnDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.9.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.9.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.20.Main.WheatUITemplate.FieldName | Text=Field 20
+[TextLabel] Workspace.__GAME_CONTENT.Farm.20.Main.WheatUITemplate.CostAmount | Text=19.09OcDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.20.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.20.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.25.Main.WheatUITemplate.FieldName | Text=Field 25
+[TextLabel] Workspace.__GAME_CONTENT.Farm.25.Main.WheatUITemplate.CostAmount | Text=59.6NoDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.25.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.25.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.19.Main.WheatUITemplate.FieldName | Text=Field 19
+[TextLabel] Workspace.__GAME_CONTENT.Farm.19.Main.WheatUITemplate.CostAmount | Text=3.81OcDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.19.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.19.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.17.Main.WheatUITemplate.FieldName | Text=Field 17
+[TextLabel] Workspace.__GAME_CONTENT.Farm.17.Main.WheatUITemplate.CostAmount | Text=153SpDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.17.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.17.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.23.Main.WheatUITemplate.FieldName | Text=Field 23
+[TextLabel] Workspace.__GAME_CONTENT.Farm.23.Main.WheatUITemplate.CostAmount | Text=2.38NoDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.23.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.23.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.12.Main.WheatUITemplate.FieldName | Text=Field 12
+[TextLabel] Workspace.__GAME_CONTENT.Farm.12.Main.WheatUITemplate.CostAmount | Text=48.8SxDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.12.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.12.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.8.Main.WheatUITemplate.FieldName | Text=Field 8
+[TextLabel] Workspace.__GAME_CONTENT.Farm.8.Main.WheatUITemplate.CostAmount | Text=78.09QnDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.8.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.8.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.21.Main.WheatUITemplate.FieldName | Text=Field 21
+[TextLabel] Workspace.__GAME_CONTENT.Farm.21.Main.WheatUITemplate.CostAmount | Text=95.4OcDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.21.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.21.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.4.Main.WheatUITemplate.FieldName | Text=Field 4
+[TextLabel] Workspace.__GAME_CONTENT.Farm.4.Main.WheatUITemplate.CostAmount | Text=125QdDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.4.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.4.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.13.Main.WheatUITemplate.FieldName | Text=Field 13
+[TextLabel] Workspace.__GAME_CONTENT.Farm.13.Main.WheatUITemplate.CostAmount | Text=244SxDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.13.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.13.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.15.Main.WheatUITemplate.FieldName | Text=Field 15
+[TextLabel] Workspace.__GAME_CONTENT.Farm.15.Main.WheatUITemplate.CostAmount | Text=6.1SpDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.15.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.15.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.7.Main.WheatUITemplate.FieldName | Text=Field 7
+[TextLabel] Workspace.__GAME_CONTENT.Farm.7.Main.WheatUITemplate.CostAmount | Text=15.6QnDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.7.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.7.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.22.Main.WheatUITemplate.FieldName | Text=Field 22
+[TextLabel] Workspace.__GAME_CONTENT.Farm.22.Main.WheatUITemplate.CostAmount | Text=476.99OcDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.22.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.22.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.6.Main.WheatUITemplate.FieldName | Text=Field 6
+[TextLabel] Workspace.__GAME_CONTENT.Farm.6.Main.WheatUITemplate.CostAmount | Text=3.13QnDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.6.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.6.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.11.Main.WheatUITemplate.FieldName | Text=Field 11
+[TextLabel] Workspace.__GAME_CONTENT.Farm.11.Main.WheatUITemplate.CostAmount | Text=9.77SxDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.11.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.11.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.24.Main.WheatUITemplate.FieldName | Text=Field 24
+[TextLabel] Workspace.__GAME_CONTENT.Farm.24.Main.WheatUITemplate.CostAmount | Text=11.89NoDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.24.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.24.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Farm.2.Main.WheatUITemplate.FieldName | Text=Field 2
+[TextLabel] Workspace.__GAME_CONTENT.Farm.2.Main.WheatUITemplate.CostAmount | Text=5QdDe
+[TextLabel] Workspace.__GAME_CONTENT.Farm.2.Main.WheatUITemplate.Text | Text=Cash
+[TextLabel] Workspace.__GAME_CONTENT.Farm.2.Main.WheatUITemplate.Text | Text=[Click To Buy]
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Title.Title | Text=Total Spooky Oof
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.1.Ranking | Text=#1
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.1.Username | Text=@kolomek
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.1.Value | Text=1.5e5.088k
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.2.Ranking | Text=#2
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.2.Username | Text=@asiankaratekid9
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.2.Value | Text=1.4e5.078k
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.3.Ranking | Text=#3
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.3.Username | Text=@Remwarrior12
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.3.Value | Text=2.6e5.065k
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.4.Ranking | Text=#4
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.4.Username | Text=@Cokinha_gelada17
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.4.Value | Text=2.0e5.062k
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.5.Ranking | Text=#5
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.5.Username | Text=@jspGpaDnom
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.5.Value | Text=2.4e5.061k
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.6.Ranking | Text=#6
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.6.Username | Text=@Ethankersey11
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.6.Value | Text=8.2e5.056k
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.7.Ranking | Text=#7
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.7.Username | Text=@XxXLuckNskillXxX
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.7.Value | Text=2.1e5.056k
+[TextLabel] Workspace.__GAME_CONTENT.Others.HalloweenLeaderboard.MainPart.Total Spooky Oof.Container.8.Ranking | Text=#8
 
-Safety / coverage:
-- No script source is read or executed.
-- No RemoteEvent, RemoteFunction, BindableEvent, or BindableFunction is invoked.
-- Only client-visible instances and selected metadata are inspected.
-- This is a general inventory, not proof of server behavior or exploitability.
-- Object cap: 25000
-
-========== STRUCTURE FINDER ==========
-No universal discovery scan run yet.
+[REPORT TRUNCATED — SIZE SAFETY LIMIT]
