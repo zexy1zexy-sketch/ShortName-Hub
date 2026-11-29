@@ -23,6 +23,26 @@ end
 local function root()
     return character():FindFirstChild("HumanoidRootPart")
 end
+local collisionCache = {}
+local function setNoclip(enabled)
+    State.noclip = enabled
+    local c = LocalPlayer.Character
+    if not c then return end
+    if enabled then
+        table.clear(collisionCache)
+        for _,v in ipairs(c:GetDescendants()) do
+            if v:IsA("BasePart") then
+                collisionCache[v] = v.CanCollide
+                v.CanCollide = false
+            end
+        end
+    else
+        for part,canCollide in pairs(collisionCache) do
+            if part and part.Parent then part.CanCollide = canCollide end
+        end
+        table.clear(collisionCache)
+    end
+end
 local function notify(message)
     pcall(function()
         game:GetService("StarterGui"):SetCore("SendNotification", {
@@ -149,7 +169,7 @@ local function showHome()
         {"Jump +",function() State.jump=math.clamp(State.jump+10,0,250); if humanoid() then humanoid().JumpPower=State.jump end; notify("Jump: "..State.jump) end},
         {"Jump reset",function() State.jump=50; if humanoid() then humanoid().JumpPower=50 end; notify("Jump reset") end},
         {"Fly toggle",function() State.flying=not State.flying; notify("Fly "..(State.flying and "enabled" or "disabled")) end},
-        {"Noclip toggle",function() State.noclip=not State.noclip; notify("Noclip "..(State.noclip and "enabled" or "disabled")) end},
+        {"Noclip toggle",function() setNoclip(not State.noclip); notify("Noclip "..(State.noclip and "enabled" or "disabled")) end},
         {"Fullbright",function() State.fullbright=not State.fullbright; if State.fullbright then Lighting.Brightness=3; Lighting.ClockTime=14; Lighting.FogEnd=100000; Lighting.GlobalShadows=false else Lighting.Brightness=1; Lighting.ClockTime=14; Lighting.FogEnd=100000; Lighting.GlobalShadows=true end; notify("Fullbright "..tostring(State.fullbright)) end},
         {"Reset movement",function() State.flying=false; State.noclip=false; State.speed=16; State.jump=50; workspace.Gravity=State.gravity; local h=humanoid(); if h then h.WalkSpeed=16; h.JumpPower=50 end; notify("Movement reset") end},
     }
@@ -236,7 +256,7 @@ local function runCommand(raw)
     elseif cmd=="jump" and n and h then State.jump=math.clamp(n,0,250); h.JumpPower=State.jump; notify("Jump set: "..State.jump)
     elseif cmd=="gravity" and n then workspace.Gravity=math.clamp(n,0,500); notify("Gravity set: "..workspace.Gravity)
     elseif cmd=="fly" then State.flying=not State.flying; notify("Fly "..tostring(State.flying))
-    elseif cmd=="noclip" then State.noclip=not State.noclip; notify("Noclip "..tostring(State.noclip))
+    elseif cmd=="noclip" then setNoclip(not State.noclip); notify("Noclip "..tostring(State.noclip))
     elseif cmd=="fullbright" then State.fullbright=not State.fullbright; Lighting.Brightness=State.fullbright and 3 or 1; Lighting.GlobalShadows=not State.fullbright; notify("Fullbright "..tostring(State.fullbright))
     elseif cmd=="fov" and n then workspace.CurrentCamera.FieldOfView=math.clamp(n,40,120); notify("FOV: "..workspace.CurrentCamera.FieldOfView)
     elseif cmd=="info" then showInfo()
@@ -273,14 +293,10 @@ connections.fly=RunService.RenderStepped:Connect(function()
     if UserInputService:IsKeyDown(Enum.KeyCode.LeftShift) then dir-=Vector3.yAxis end
     r.AssemblyLinearVelocity=dir.Magnitude>0 and dir.Unit*State.flySpeed or Vector3.zero
 end)
-connections.noclip=RunService.Stepped:Connect(function()
-    local c=LocalPlayer.Character
-    if c then
-        for _,v in ipairs(c:GetDescendants()) do
-            if v:IsA("BasePart") then
-                v.CanCollide = not State.noclip
-            end
-        end
+connections.noclip=LocalPlayer.CharacterAdded:Connect(function(c)
+    if State.noclip then
+        task.wait(0.25)
+        setNoclip(true)
     end
 end)
 LocalPlayer.CharacterAdded:Connect(function()
