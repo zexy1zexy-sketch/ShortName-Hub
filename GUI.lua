@@ -1611,11 +1611,12 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
  return FolderContent
  end
 
- -- NOOB INCREMENTAL CODE REDEEMER (Place ID 76911729991355)
+
+ -- NOOB INCREMENTAL CODE CENTER (Place ID 76911729991355)
  if IsNoobIncrementalExperience then
- local CodeFolder = MakeFolder("CODE REDEEMER", GamePage)
- Label(CodeFolder, "Redeems the supplied codes through the game's own Shop UI.", 10, 30, Grey).TextWrapped = true
- local CodesToRedeem = {
+ local CodeFolder = MakeFolder("CODE CENTER", GamePage)
+ Label(CodeFolder, "Search, copy, submit, and manage the supplied Noob Incremental codes.", 10, 30, Grey).TextWrapped = true
+ local ActiveCodes = {
  "THANKS4JOINING", "RELEASE", "LABUPDATE", "FOOTBALLEVENT",
  "500KGROUPMEMBERS!!!", "SPACEREALMISOUT!", "MASTERIESAREHERE!",
  "UNDERWATERISFINALLYHERE", "UPDATEFIX", "YINYANG",
@@ -1624,17 +1625,17 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
  "HAPPYHALLOWEEN2!", "MINIUPDATEAGAIN", "SHUTDOWNSORRY",
  "HAPPYTHANKSGIVING", "HAPPYSHUTDOWN"
  }
- local CodeStatus = Label(CodeFolder, "READY: " .. tostring(#CodesToRedeem) .. " codes queued", 10, 28, Color3.fromRGB(170, 210, 255))
+ local ExpiredCodes = {"HALLOWEENSOON", "sorryshutdown999", "50MVISITS!!!!"}
+ local CodeStatus = Label(CodeFolder, "READY: " .. #ActiveCodes .. " active codes | " .. #ExpiredCodes .. " expired", 10, 28, Color3.fromRGB(170, 210, 255))
  CodeStatus.TextWrapped = true
  local CodeRunning = false
+ local AutoRedeemNew = false
  local sharedEnv = _G
  if type(getgenv) == "function" then
  local envOk, env = pcall(getgenv)
  if envOk and type(env) == "table" then sharedEnv = env end
  end
- if type(sharedEnv.__SNH_NOOB_CODES_ATTEMPTED) ~= "table" then
- sharedEnv.__SNH_NOOB_CODES_ATTEMPTED = {}
- end
+ if type(sharedEnv.__SNH_NOOB_CODES_ATTEMPTED) ~= "table" then sharedEnv.__SNH_NOOB_CODES_ATTEMPTED = {} end
  local CodeAttempted = sharedEnv.__SNH_NOOB_CODES_ATTEMPTED
 
  local function FindCodeControls()
@@ -1652,125 +1653,184 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
  end
  local candidates = {}
  for _, descendant in ipairs(codesFrame:GetDescendants()) do
- if descendant:IsA("TextBox") and descendant.Visible then
- table.insert(candidates, descendant)
+ if descendant:IsA("TextBox") and descendant.Visible then table.insert(candidates, descendant) end
  end
- end
- table.sort(candidates, function(a, b)
- return a.AbsolutePosition.Y < b.AbsolutePosition.Y
- end)
+ table.sort(candidates, function(a, b) return a.AbsolutePosition.Y < b.AbsolutePosition.Y end)
  local codeBox = candidates[1]
- if not codeBox then
- return nil, nil, "Couldn't find the normal code input field."
- end
+ if not codeBox then return nil, nil, "Couldn't find the normal code input field." end
  return codeBox, redeemButton
  end
 
  local function RedeemOne(code)
  local codeBox, redeemButton, reason = FindCodeControls()
  if not codeBox then return false, reason end
-
  codeBox.Text = code
  task.wait(0.15)
-
- -- GuiButton has an Activated event, not an :Activate() method.
- -- Use the executor's signal firing API to invoke the game's own
- -- connected redemption handler without guessing its remote.
  local fired, fireError = false, nil
  if type(firesignal) == "function" then
- local ok, err = pcall(function()
- firesignal(redeemButton.Activated)
- end)
- fired = ok
- fireError = err
+ local ok, err = pcall(function() firesignal(redeemButton.Activated) end)
+ fired, fireError = ok, err
  if not fired then
- local clickOk, clickErr = pcall(function()
- firesignal(redeemButton.MouseButton1Click)
- end)
+ local clickOk, clickErr = pcall(function() firesignal(redeemButton.MouseButton1Click) end)
  fired = clickOk
  if not fired then fireError = clickErr or fireError end
  end
  end
-
  if not fired then
- return false, "This executor doesn't expose firesignal (needed to press the game's Redeem button)."
+ return false, "Executor firesignal unavailable; couldn't press the game's Redeem button."
  .. (fireError and (" Details: " .. tostring(fireError)) or "")
  end
-
  CodeAttempted[code] = true
  return true
  end
- local function MakeCodeAction(text)
+
+ local function MakeCodeAction(text, color)
  local button = Instance.new("TextButton")
- button.Size = UDim2.new(1, 0, 0, 40)
- button.BackgroundColor3 = Color3.fromRGB(75, 55, 115)
+ button.Size = UDim2.new(1, 0, 0, 38)
+ button.BackgroundColor3 = color or Color3.fromRGB(75, 55, 115)
  button.TextColor3 = White
  button.Text = text
- button.TextSize = 11
+ button.TextSize = 10
  button.Font = Enum.Font.GothamBold
  button.Parent = CodeFolder
- Corner(button, 9)
- Stroke(button, Border, 1)
+ Corner(button, 9); Stroke(button, Border, 1)
  return button
  end
 
- local RedeemAllButton = MakeCodeAction("REDEEM ALL 21 CODES")
- local RetryButton = MakeCodeAction("RETRY CODES NOT ATTEMPTED THIS SESSION")
- RetryButton.BackgroundColor3 = ButtonDark
+ local SearchBox = Instance.new("TextBox")
+ SearchBox.Size = UDim2.new(1, 0, 0, 36)
+ SearchBox.BackgroundColor3 = ButtonDark
+ SearchBox.TextColor3 = White
+ SearchBox.PlaceholderColor3 = Grey
+ SearchBox.PlaceholderText = "Search active codes..."
+ SearchBox.Text = ""
+ SearchBox.ClearTextOnFocus = false
+ SearchBox.TextSize = 11
+ SearchBox.Font = Enum.Font.Gotham
+ SearchBox.Parent = CodeFolder
+ Corner(SearchBox, 8); Stroke(SearchBox, Border, 1)
+
+ local CopyAllButton = MakeCodeAction("COPY ALL ACTIVE CODES")
+ local RedeemAllButton = MakeCodeAction("REDEEM ALL " .. #ActiveCodes .. " ACTIVE CODES")
+ local RetryButton = MakeCodeAction("RETRY CODES NOT ATTEMPTED THIS SESSION", ButtonDark)
+ local AutoButton = MakeCodeAction("AUTO-REDEEM NEWLY ADDED CODES: OFF", ButtonDark)
+ local ManualBox = Instance.new("TextBox")
+ ManualBox.Size = UDim2.new(1, 0, 0, 36)
+ ManualBox.BackgroundColor3 = ButtonDark
+ ManualBox.TextColor3 = White
+ ManualBox.PlaceholderColor3 = Grey
+ ManualBox.PlaceholderText = "Enter another code to add..."
+ ManualBox.Text = ""
+ ManualBox.ClearTextOnFocus = false
+ ManualBox.TextSize = 11
+ ManualBox.Font = Enum.Font.Gotham
+ ManualBox.Parent = CodeFolder
+ Corner(ManualBox, 8); Stroke(ManualBox, Border, 1)
+ local AddCodeButton = MakeCodeAction("ADD CODE TO THIS SESSION", ButtonDark)
+ local CodeListTitle = Label(CodeFolder, "ACTIVE CODE LIST — tap a code to submit it", 10, 24, PurpleLight)
+ CodeListTitle.Font = Enum.Font.GothamBold
+ local CodeRows = {}
+ local function UpdateCodeStatus()
+ local attempted = 0
+ for _, code in ipairs(ActiveCodes) do if CodeAttempted[code] then attempted = attempted + 1 end end
+ CodeStatus.Text = "ACTIVE: " .. #ActiveCodes .. " | ATTEMPTED THIS SESSION: " .. attempted .. " | EXPIRED ARCHIVE: " .. #ExpiredCodes
+ end
+ local function SubmitSingle(code, button)
+ if CodeRunning then return end
+ CodeRunning = true
+ if button then button.Active = false; button.Text = "SUBMITTING..." end
+ local ok, reason = RedeemOne(code)
+ if ok then
+ CodeStatus.Text = "SUBMITTED TO GAME: " .. code .. " (game decides validity)"
+ else
+ CodeStatus.Text = "NOT SUBMITTED: " .. tostring(reason):sub(1, 150)
+ end
+ if button and button.Parent then button.Active = true; button.Text = code .. (CodeAttempted[code] and "  ✓" or "  •") end
+ CodeRunning = false
+ UpdateCodeStatus()
+ end
+ local function RefreshCodeRows()
+ for _, row in ipairs(CodeRows) do if row and row.Parent then row:Destroy() end end
+ CodeRows = {}
+ local query = string.lower(SearchBox.Text or "")
+ for _, code in ipairs(ActiveCodes) do
+ if query == "" or string.find(string.lower(code), query, 1, true) then
+ local button = MakeCodeAction(code .. (CodeAttempted[code] and "  ✓ ATTEMPTED" or "  • TAP TO SUBMIT"), ButtonDark)
+ table.insert(CodeRows, button)
+ button.Activated:Connect(function() task.spawn(function() SubmitSingle(code, button) end) end)
+ end
+ end
+ if #CodeRows == 0 then
+ local empty = Label(CodeFolder, "No active codes match that search.", 10, 24, Grey)
+ table.insert(CodeRows, empty)
+ end
+ end
+ SearchBox:GetPropertyChangedSignal("Text"):Connect(RefreshCodeRows)
+ RefreshCodeRows()
+
+ CopyAllButton.Activated:Connect(function()
+ local copyFn = setclipboard or toclipboard
+ if type(copyFn) ~= "function" then
+ CodeStatus.Text = "Clipboard API unavailable in this executor."
+ return
+ end
+ local ok, err = pcall(function() copyFn(table.concat(ActiveCodes, "\\n")) end)
+ CodeStatus.Text = ok and ("COPIED " .. #ActiveCodes .. " ACTIVE CODES") or ("COPY FAILED: " .. tostring(err):sub(1, 120))
+ end)
 
  local function RunCodeBatch(retryOnly)
  if CodeRunning then return end
  CodeRunning = true
- RedeemAllButton.Active = false
- RetryButton.Active = false
- local attemptedNow, skipped, failed = 0, 0, 0
- local lastError = nil
-
- local batchOk, batchError = xpcall(function()
- for index, code in ipairs(CodesToRedeem) do
+ RedeemAllButton.Active = false; RetryButton.Active = false
+ local submitted, skipped, failed = 0, 0, 0
+ local lastError
+ for index, code in ipairs(ActiveCodes) do
  if retryOnly and CodeAttempted[code] then
  skipped = skipped + 1
  else
- CodeStatus.Text = "CHECKING SHOP UI — " .. code
+ CodeStatus.Text = "SUBMITTING " .. index .. "/" .. #ActiveCodes .. ": " .. code
  local ok, reason = RedeemOne(code)
- if ok then
- attemptedNow = attemptedNow + 1
- CodeStatus.Text = "SUBMITTED " .. tostring(index) .. "/" .. tostring(#CodesToRedeem) .. ": " .. code
- else
- failed = failed + 1
- lastError = tostring(reason or "Unknown redemption error")
- CodeStatus.Text = "FAILED: " .. code .. " | " .. lastError
- if lastError:find("Shop", 1, true) then break end
- end
+ if ok then submitted = submitted + 1 else failed = failed + 1; lastError = tostring(reason) end
+ if lastError and lastError:find("Shop", 1, true) then break end
  task.wait(1.25)
  end
  end
- end, function(err)
- return debug.traceback(tostring(err), 2)
- end)
-
- if not batchOk then
- lastError = tostring(batchError)
- end
-
- if not batchOk then
- CodeStatus.Text = "SCRIPT ERROR: " .. tostring(lastError):sub(1, 220)
- elseif failed > 0 then
- CodeStatus.Text = "DONE — submitted: " .. attemptedNow .. " | failed: " .. failed .. " | last: " .. tostring(lastError):sub(1, 160)
+ if failed > 0 then
+ CodeStatus.Text = "BATCH FINISHED — submitted " .. submitted .. " | failed " .. failed .. " | " .. tostring(lastError):sub(1, 120)
  else
- CodeStatus.Text = "DONE — submitted: " .. attemptedNow .. " | skipped: " .. skipped .. " | errors: 0"
+ CodeStatus.Text = "BATCH FINISHED — submitted " .. submitted .. " | skipped " .. skipped .. ". Game confirms validity."
  end
-
- RedeemAllButton.Active = true
- RetryButton.Active = true
+ RedeemAllButton.Active = true; RetryButton.Active = true
  CodeRunning = false
+ UpdateCodeStatus(); RefreshCodeRows()
  end
- RedeemAllButton.Activated:Connect(function()
- task.spawn(function() RunCodeBatch(false) end)
+ RedeemAllButton.Activated:Connect(function() task.spawn(function() RunCodeBatch(false) end) end)
+ RetryButton.Activated:Connect(function() task.spawn(function() RunCodeBatch(true) end) end)
+ AutoButton.Activated:Connect(function()
+ AutoRedeemNew = not AutoRedeemNew
+ AutoButton.Text = "AUTO-REDEEM NEWLY ADDED CODES: " .. (AutoRedeemNew and "ON" or "OFF")
+ AutoButton.BackgroundColor3 = AutoRedeemNew and Color3.fromRGB(45, 115, 75) or ButtonDark
  end)
- RetryButton.Activated:Connect(function()
- task.spawn(function() RunCodeBatch(true) end)
+ AddCodeButton.Activated:Connect(function()
+ local code = string.gsub(tostring(ManualBox.Text or ""), "^%s*(.-)%s*$", "%1")
+ if code == "" then CodeStatus.Text = "Enter a code first."; return end
+ for _, existing in ipairs(ActiveCodes) do
+ if string.lower(existing) == string.lower(code) then CodeStatus.Text = "CODE ALREADY IN THE LIST: " .. existing; return end
+ end
+ table.insert(ActiveCodes, code)
+ ManualBox.Text = ""
+ RefreshCodeRows(); UpdateCodeStatus()
+ CodeStatus.Text = "ADDED SESSION CODE: " .. code
+ if AutoRedeemNew then task.spawn(function() SubmitSingle(code) end) end
  end)
+
+ local ArchiveTitle = Label(CodeFolder, "EXPIRED CODE ARCHIVE", 10, 24, PurpleLight)
+ ArchiveTitle.Font = Enum.Font.GothamBold
+ local ArchiveText = Label(CodeFolder, table.concat(ExpiredCodes, "  •  "), 10, 34, Grey)
+ ArchiveText.TextWrapped = true
+ local LastChecked = Label(CodeFolder, "SOURCE LIST LAST CHECKED: NOV 26, 2026 (USER-SUPPLIED)", 9, 22, Grey)
+ LastChecked.TextWrapped = true
+ UpdateCodeStatus()
  end
 
  if OwnerViewButton then
