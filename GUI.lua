@@ -1774,7 +1774,7 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
  CodeStatus.Text = "Clipboard API unavailable in this executor."
  return
  end
- local ok, err = pcall(function() copyFn(table.concat(ActiveCodes, "\\n")) end)
+ local ok, err = pcall(function() copyFn(table.concat(ActiveCodes, "\n")) end)
  CodeStatus.Text = ok and ("COPIED " .. #ActiveCodes .. " ACTIVE CODES") or ("COPY FAILED: " .. tostring(err):sub(1, 120))
  end)
 
