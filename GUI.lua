@@ -37,6 +37,10 @@ local function BuildUpdatesPage(page, config, accent, buttonDark, border, white,
  label(page, "CHANGELOG - v" .. currentVersion, 12, 25, accent.Light).Font = Enum.Font.GothamBold
  local updateItems = {
  {
+ "v1.4.4 - Noob Incremental event and capsule tools | Dec 3",
+ "Added a read-only capsule odds viewer using the game's Capsules data, event navigation for Halloween and Thanksgiving destinations, and corrected the third Halloween house teleport label and route.",
+ },
+ {
  "v1.4.3 - Standalone Observer console | Nov 28",
  "Promoted Observer to its own owner-only top-level tab. Consolidated remote logging, live changes, object scanning, instance inspection, and structure finding into one console with an ALL selector, unified logs, filtering, copy/clear controls, and one authenticated report upload. Removed the duplicate detector folders and upload interfaces.",
  },
@@ -2818,8 +2822,136 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
  end)
  end
 
+
+ -- CAPSULE ODDS VIEWER: read-only display from the game's own Capsules module.
+ if IsNoobIncrementalExperience then
+ local CapsuleFolder = MakeFolder("CAPSULE ODDS", GamePage)
+ Label(CapsuleFolder, "Live capsule costs, listed minion chances, and pity thresholds. This viewer does not roll capsules or call remotes.", 10, 38, Grey).TextWrapped = true
+ local CapsuleOddsOutput = Label(CapsuleFolder, "LOADING CAPSULE DATA...", 10, 170, Grey)
+ CapsuleOddsOutput.TextWrapped = true
+ CapsuleOddsOutput.TextYAlignment = Enum.TextYAlignment.Top
+ CapsuleOddsOutput.TextXAlignment = Enum.TextXAlignment.Left
+ local CapsuleList
+ local capsuleLoadOk, capsuleLoadResult = pcall(function()
+ local replicated = game:GetService("ReplicatedStorage")
+ local shared = replicated:FindFirstChild("Shared")
+ local modules = shared and shared:FindFirstChild("Modules")
+ local capsuleModule = modules and modules:FindFirstChild("Capsules")
+ if not capsuleModule or not capsuleModule:IsA("ModuleScript") then
+ error("ReplicatedStorage.Shared.Modules.Capsules is not available")
+ end
+ return require(capsuleModule)
+ end)
+ if capsuleLoadOk and type(capsuleLoadResult) == "table" and type(capsuleLoadResult.List) == "table" then
+ CapsuleList = capsuleLoadResult.List
+ local capsuleNames = {}
+ for capsuleName, capsuleData in pairs(CapsuleList) do
+ if type(capsuleData) == "table" and type(capsuleData.minions) == "table" then
+ table.insert(capsuleNames, tostring(capsuleName))
+ end
+ end
+ table.sort(capsuleNames, function(a, b)
+ return (tonumber(CapsuleList[a].order) or 0) < (tonumber(CapsuleList[b].order) or 0)
+ end)
+ local function ShowCapsuleOdds(capsuleName)
+ local data = CapsuleList[capsuleName]
+ if type(data) ~= "table" then return end
+ local lines = {string.upper(capsuleName) .. " CAPSULE"}
+ table.insert(lines, "COST: " .. tostring(data.cost or "Unknown") .. " " .. tostring(data.costCurrency or "Unknown"))
+ if data.requiredRealm then table.insert(lines, "REQUIRED REALM: " .. tostring(data.requiredRealm)) end
+ if data.requiredPrestige then table.insert(lines, "REQUIRED PRESTIGE: " .. tostring(data.requiredPrestige)) end
+ if data.requiredTree then table.insert(lines, "REQUIRED TREE: " .. tostring(data.requiredTree)) end
+ if data.requiredTreeNode then table.insert(lines, "REQUIRED NODE: " .. tostring(data.requiredTreeNode)) end
+ table.insert(lines, "")
+ table.insert(lines, "MINION CHANCES")
+ for _, minion in ipairs(data.minions or {}) do
+ local chance = tonumber(minion.chance) or 0
+ local line = tostring(minion.name or "Unknown") .. " — " .. string.format("%.8g%%", chance)
+ if minion.pity then line = line .. " | PITY: " .. tostring(minion.pity) end
+ table.insert(lines, line)
+ end
+ if data.luckCurrency then table.insert(lines, "LUCK UPGRADE: " .. tostring(data.luckCurrency)) end
+ if data.bulkCurrency then table.insert(lines, "BULK UPGRADE: " .. tostring(data.bulkCurrency)) end
+ CapsuleOddsOutput.Text = table.concat(lines, "\n")
+ end
+ if #capsuleNames > 0 then
+ CapsuleOddsOutput.Text = "SELECT A CAPSULE BELOW TO VIEW ITS CHANCES."
+ for _, capsuleName in ipairs(capsuleNames) do
+ local selectedName = capsuleName
+ MakeButton(CapsuleFolder, string.upper(selectedName) .. " CAPSULE", function()
+ ShowCapsuleOdds(selectedName)
+ end, Color3.fromRGB(65, 60, 85))
+ end
+ ShowCapsuleOdds(capsuleNames[1])
+ else
+ CapsuleOddsOutput.Text = "NO CAPSULE ENTRIES WERE FOUND IN THE GAME MODULE."
+ end
+ else
+ CapsuleOddsOutput.Text = "CAPSULE DATA UNAVAILABLE: " .. tostring(capsuleLoadResult)
+ end
+ end
+
  -- HALLOWEEN EVENT FOLDER
  local HalloweenFolder = MakeFolder("HALLOWEEN EVENT")
+
+ -- EVENT NAVIGATION: resolve live instances at click time so streamed areas can load later.
+ if IsNoobIncrementalExperience then
+ local EventNavigationFolder = MakeFolder("EVENT NAVIGATION", HalloweenFolder)
+ local EventNavigationStatus = Label(EventNavigationFolder, "EVENT NAVIGATION: READY", 10, 24, Color3.fromRGB(170, 210, 255))
+ local function FindEventPath(pathParts)
+ local current = workspace
+ for _, partName in ipairs(pathParts) do
+ current = current and current:FindFirstChild(partName)
+ if not current then return nil end
+ end
+ return current
+ end
+ local function TeleportToEventPath(pathParts, labelText)
+ local target = FindEventPath(pathParts)
+ if not target then
+ EventNavigationStatus.Text = "NOT STREAMED / NOT FOUND: " .. labelText
+ return
+ end
+ local character = LocalPlayer and LocalPlayer.Character
+ if not character then
+ EventNavigationStatus.Text = "CHARACTER NOT READY"
+ return
+ end
+ local targetCFrame
+ local ok, result = pcall(function()
+ if target:IsA("BasePart") then
+ return target.CFrame
+ elseif target:IsA("Model") then
+ return target:GetPivot()
+ end
+ local part = target:FindFirstChildWhichIsA("BasePart", true)
+ return part and part.CFrame or nil
+ end)
+ if ok then targetCFrame = result end
+ if not targetCFrame then
+ EventNavigationStatus.Text = "NO TELEPORT POSITION: " .. labelText
+ return
+ end
+ local moved, moveError = pcall(function()
+ character:PivotTo(targetCFrame + Vector3.new(0, 5, 0))
+ end)
+ EventNavigationStatus.Text = moved and ("TELEPORTED: " .. labelText) or ("TELEPORT FAILED: " .. tostring(moveError))
+ end
+ MakeButton(EventNavigationFolder, "HALLOWEEN EVENT SPAWN", function()
+ TeleportToEventPath({"HALOWEEN", "Model", "NoobZoneSpawn"}, "HALLOWEEN SPAWN")
+ end)
+ MakeButton(EventNavigationFolder, "HALLOWEEN SPELL ROLL", function()
+ TeleportToEventPath({"HALOWEEN", "SpellRollButton"}, "SPELL ROLL")
+ end)
+ MakeButton(EventNavigationFolder, "HALLOWEEN REALM", function()
+ TeleportToEventPath({"MAPS", "HALLOWEEN MAP GHOULAX NOOB", "Realm1TP"}, "HALLOWEEN REALM")
+ end)
+ MakeButton(EventNavigationFolder, "THANKSGIVING EVENT", function()
+ TeleportToEventPath({"MAPS", "HALLOWEEN MAP GHOULAX NOOB", "ThanksgivingTP"}, "THANKSGIVING EVENT")
+ end)
+ end
+
+
 
   do -- section scope: keeps Luau local-register usage below the 200-local limit
  do
@@ -4248,9 +4380,9 @@ HouseFolder = MakeFolder("HOUSE TELEPORT", HalloweenFolder)
 local HousePositions = {
 ["1"] = Vector3.new(-14131.423, 1.804, 8644.894),
 ["2"] = Vector3.new(-14126.336, 1.739, 8901.825),
-["4"] = Vector3.new(-14236.530, 1.687, 8784.609)
+["3"] = Vector3.new(-14236.530, 1.687, 8784.609)
 }
-HouseOrder = {"1", "2", "4"}; HouseFallHeight = 12; HouseTeleportDelay = 1
+HouseOrder = {"1", "2", "3"}; HouseFallHeight = 12; HouseTeleportDelay = 1
 HouseAutoEnabled = false; HouseLoopToken = 0
 HouseFarmEnabled = false; HouseFarmToken = 0
 
@@ -4363,7 +4495,7 @@ end)
 MakeButton(HouseFolder, "TELEPORT TO HOUSE 2", function()
 HubExtras.TeleportToHouse("2")
 end)
-MakeButton(HouseFolder, "TELEPORT TO HOUSE 4", function()
+MakeButton(HouseFolder, "TELEPORT TO HOUSE 3", function()
 HubExtras.TeleportToHouse("4")
 end)
 
