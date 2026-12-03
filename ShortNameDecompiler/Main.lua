@@ -374,10 +374,10 @@ Export.MouseButton1Click:Connect(function()
     local okPath, path = pcall(function() return Selected:GetFullName() end)
     if not okPath then path = Selected.Name end
 
-    local exportText = "-- ShortName Decompiler export for ChatGPT\\n"
-        .. "-- Instance: " .. tostring(path) .. "\\n"
-        .. "-- Class: " .. tostring(Selected.ClassName) .. "\\n"
-        .. "-- Exported: " .. os.date("!%Y-%m-%d %H:%M:%S UTC") .. "\\n\\n"
+    local exportText = "-- ShortName Decompiler export for ChatGPT\n"
+        .. "-- Instance: " .. tostring(path) .. "\n"
+        .. "-- Class: " .. tostring(Selected.ClassName) .. "\n"
+        .. "-- Exported: " .. os.date("!%Y-%m-%d %H:%M:%S UTC") .. "\n\n"
         .. (Viewer.Text or "")
 
     if #exportText <= 0 then
