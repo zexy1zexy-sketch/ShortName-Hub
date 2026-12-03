@@ -1,6 +1,6 @@
 --[[
     SHORTNAME DECOMPILER
-    Version: 1.0.0
+    Version: 1.1.0
     Target: Delta Android
     Standalone build; no ShortName-Hub dependencies.
 
@@ -160,7 +160,7 @@ local Search = make("TextBox", {
 }, Main)
 
 local Results = make("ScrollingFrame", {
-    Size = UDim2.new(0.43, -8, 1, -177),
+    Size = UDim2.new(0.43, -8, 1, -210),
     Position = UDim2.fromOffset(8, 124),
     BackgroundColor3 = Color3.fromRGB(25, 27, 36),
     BorderSizePixel = 0,
@@ -176,7 +176,7 @@ ResultLayout:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(function()
 end)
 
 local Viewer = make("TextBox", {
-    Size = UDim2.new(0.57, -12, 1, -177),
+    Size = UDim2.new(0.57, -12, 1, -210),
     Position = UDim2.new(0.43, 4, 0, 124),
     BackgroundColor3 = Color3.fromRGB(13, 15, 21),
     TextColor3 = Color3.fromRGB(180, 220, 190),
@@ -198,14 +198,17 @@ Copy.Position = UDim2.new(0, 8, 1, -38)
 local Inspect = button(Main, "DECOMPILE", 119, 95)
 Inspect.Position = UDim2.new(0, 119, 1, -38)
 local StatsLabel = make("TextLabel", {
-    Size = UDim2.new(1, -230, 0, 28),
-    Position = UDim2.new(0, 222, 1, -38),
+    Size = UDim2.new(1, -16, 0, 22),
+    Position = UDim2.new(0, 8, 1, -67),
     BackgroundTransparency = 1,
     Text = "Scripts: 0 | Remotes: 0",
     TextColor3 = Color3.fromRGB(150, 155, 175),
     TextSize = 10,
     Font = Enum.Font.Gotham
 }, Main)
+
+local Export = button(Main, "SAVE FOR CHATGPT", 0, 108)
+Export.Position = UDim2.new(1, -116, 1, -38)
 
 local function clearResults()
     for _, child in ipairs(Results:GetChildren()) do
@@ -360,6 +363,45 @@ Inspect.MouseButton1Click:Connect(function()
     else
         Status.Text = "Select a script first"
     end
+end)
+
+Export.MouseButton1Click:Connect(function()
+    if not Selected then
+        Status.Text = "Select a script first"
+        return
+    end
+
+    local okPath, path = pcall(function() return Selected:GetFullName() end)
+    if not okPath then path = Selected.Name end
+
+    local exportText = "-- ShortName Decompiler export for ChatGPT\\n"
+        .. "-- Instance: " .. tostring(path) .. "\\n"
+        .. "-- Class: " .. tostring(Selected.ClassName) .. "\\n"
+        .. "-- Exported: " .. os.date("!%Y-%m-%d %H:%M:%S UTC") .. "\\n\\n"
+        .. (Viewer.Text or "")
+
+    if #exportText <= 0 then
+        Status.Text = "Nothing to export"
+        return
+    end
+
+    if type(writefile) == "function" then
+        local saved, err = pcall(writefile, "ShortNameDecompiler_ChatGPT_Export.txt", exportText)
+        if saved then
+            Status.Text = "Saved export file - upload it here"
+            return
+        end
+    end
+
+    if type(setclipboard) == "function" then
+        local copied = pcall(setclipboard, exportText)
+        if copied then
+            Status.Text = "Copied export - paste into a .txt file"
+            return
+        end
+    end
+
+    Status.Text = "No file or clipboard API available"
 end)
 
 Gui.Parent = Parent
