@@ -1,6 +1,6 @@
 
 local Config = {
-    Version = "1.4.3",
+    Version = "1.4.4",
     TargetName = "noob",
 
     AutoEnabled = false,
