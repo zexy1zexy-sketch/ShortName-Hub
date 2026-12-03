@@ -1,6 +1,6 @@
 SHORTNAME HUB — OBSERVER CONSOLE
 
-Captured: 2026-12-03 18:37:15 UTC
+Captured: 2026-12-03 18:37:26 UTC
 
 Game: Ugc | PlaceId: 76911729991355 | UniverseId: 9965411707
 
@@ -21,7 +21,7 @@ PlaceId: 76911729991355
 UniverseId: 9965411707
 Player: shortname_zen
 Watched properties: 350
-Recorded changes: 46
+Recorded changes: 79
 Status: RUNNING
 ----------------------------------------
 RECENT CHANGES (OLDEST FIRST)
@@ -71,6 +71,39 @@ RECENT CHANGES (OLDEST FIRST)
 44. 12:37:15 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Robux Spent.Title.Title | Text: Robux Spent (refresh in 00:24) -> Robux Spent (refresh in 00:23)
 45. 12:37:15 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Oof.Title.Title | Text: Oof (refresh in 01:17) -> Oof (refresh in 01:16)
 46. 12:37:15 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Prism/min.Title.Title | Text: Prism/min (refresh in 01:43) -> Prism/min (refresh in 01:42)
+47. 12:37:16 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Robux Spent.Title.Title | Text: Robux Spent (refresh in 00:23) -> Robux Spent (refresh in 00:22)
+48. 12:37:16 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Oof.Title.Title | Text: Oof (refresh in 01:16) -> Oof (refresh in 01:15)
+49. 12:37:16 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Prism/min.Title.Title | Text: Prism/min (refresh in 01:42) -> Prism/min (refresh in 01:41)
+50. 12:37:17 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Robux Spent.Title.Title | Text: Robux Spent (refresh in 00:22) -> Robux Spent (refresh in 00:21)
+51. 12:37:17 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Oof.Title.Title | Text: Oof (refresh in 01:15) -> Oof (refresh in 01:14)
+52. 12:37:17 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Prism/min.Title.Title | Text: Prism/min (refresh in 01:41) -> Prism/min (refresh in 01:40)
+53. 12:37:18 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Robux Spent.Title.Title | Text: Robux Spent (refresh in 00:21) -> Robux Spent (refresh in 00:20)
+54. 12:37:18 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Oof.Title.Title | Text: Oof (refresh in 01:14) -> Oof (refresh in 01:13)
+55. 12:37:18 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Prism/min.Title.Title | Text: Prism/min (refresh in 01:40) -> Prism/min (refresh in 01:39)
+56. 12:37:19 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Robux Spent.Title.Title | Text: Robux Spent (refresh in 00:20) -> Robux Spent (refresh in 00:19)
+57. 12:37:19 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Oof.Title.Title | Text: Oof (refresh in 01:13) -> Oof (refresh in 01:12)
+58. 12:37:19 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Prism/min.Title.Title | Text: Prism/min (refresh in 01:39) -> Prism/min (refresh in 01:38)
+59. 12:37:20 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Robux Spent.Title.Title | Text: Robux Spent (refresh in 00:19) -> Robux Spent (refresh in 00:18)
+60. 12:37:20 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Oof.Title.Title | Text: Oof (refresh in 01:12) -> Oof (refresh in 01:11)
+61. 12:37:20 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Prism/min.Title.Title | Text: Prism/min (refresh in 01:38) -> Prism/min (refresh in 01:37)
+62. 12:37:21 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Robux Spent.Title.Title | Text: Robux Spent (refresh in 00:18) -> Robux Spent (refresh in 00:17)
+63. 12:37:21 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Oof.Title.Title | Text: Oof (refresh in 01:11) -> Oof (refresh in 01:10)
+64. 12:37:21 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Prism/min.Title.Title | Text: Prism/min (refresh in 01:37) -> Prism/min (refresh in 01:36)
+65. 12:37:22 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Robux Spent.Title.Title | Text: Robux Spent (refresh in 00:17) -> Robux Spent (refresh in 00:16)
+66. 12:37:22 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Oof.Title.Title | Text: Oof (refresh in 01:10) -> Oof (refresh in 01:09)
+67. 12:37:22 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Prism/min.Title.Title | Text: Prism/min (refresh in 01:36) -> Prism/min (refresh in 01:35)
+68. 12:37:23 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Robux Spent.Title.Title | Text: Robux Spent (refresh in 00:16) -> Robux Spent (refresh in 00:15)
+69. 12:37:23 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Oof.Title.Title | Text: Oof (refresh in 01:09) -> Oof (refresh in 01:08)
+70. 12:37:23 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Prism/min.Title.Title | Text: Prism/min (refresh in 01:35) -> Prism/min (refresh in 01:34)
+71. 12:37:24 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Robux Spent.Title.Title | Text: Robux Spent (refresh in 00:15) -> Robux Spent (refresh in 00:14)
+72. 12:37:24 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Oof.Title.Title | Text: Oof (refresh in 01:08) -> Oof (refresh in 01:07)
+73. 12:37:24 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Prism/min.Title.Title | Text: Prism/min (refresh in 01:34) -> Prism/min (refresh in 01:33)
+74. 12:37:25 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Robux Spent.Title.Title | Text: Robux Spent (refresh in 00:14) -> Robux Spent (refresh in 00:13)
+75. 12:37:25 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Oof.Title.Title | Text: Oof (refresh in 01:07) -> Oof (refresh in 01:06)
+76. 12:37:25 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Prism/min.Title.Title | Text: Prism/min (refresh in 01:33) -> Prism/min (refresh in 01:32)
+77. 12:37:26 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Robux Spent.Title.Title | Text: Robux Spent (refresh in 00:13) -> Robux Spent (refresh in 00:12)
+78. 12:37:26 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Oof.Title.Title | Text: Oof (refresh in 01:06) -> Oof (refresh in 01:05)
+79. 12:37:26 [TextLabel] Players.shortname_zen.PlayerGui.WorldUI.Prism/min.Title.Title | Text: Prism/min (refresh in 01:32) -> Prism/min (refresh in 01:31)
 
 Privacy/safety: TextBox, chat, message, input, password, token, secret, and email paths are excluded.
 This observer does not inspect server-only objects, script source, remote traffic, or remote arguments.
@@ -922,67 +955,5 @@ SCRIPT / MODULE INVENTORY (SOURCE NOT READ)
 [ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddSakuraTree
 [ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetSakuraGolden
 [ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddSakuraGolden
-[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddToriiAscension
-[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddDojoBelt
-[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddBeltMilestone
-[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddOniLevel
-[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddCharm
-[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetJapaneseNoob
-[ModuleScript] ReplicatedStorage.CmdrClient.Commands.AddJapaneseNoob
-[ModuleScript] ReplicatedStorage.CmdrClient.Commands.PrintYinYangSoftcap
-[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetXmasDay
-[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetXmasClaimed
-[ModuleScript] ReplicatedStorage.CmdrClient.Commands.SetNextMinion
-[ModuleScript] ReplicatedStorage.CmdrClient.Commands.ResetMinionObtained
-[ModuleScript] ReplicatedStorage.CmdrClient.Types.BindableResource
-[ModuleScript] ReplicatedStorage.CmdrClient.Types.BrickColor
-[ModuleScript] ReplicatedStorage.CmdrClient.Types.Color3
-[ModuleScript] ReplicatedStorage.CmdrClient.Types.Command
-[ModuleScript] ReplicatedStorage.CmdrClient.Types.ConditionFunction
-[ModuleScript] ReplicatedStorage.CmdrClient.Types.Duration
-[ModuleScript] ReplicatedStorage.CmdrClient.Types.JSON
-
-VISIBLE UI INVENTORY
-[TextLabel] Workspace.__GAME_CONTENT.Upgrades.Chips.LOCKED_Part.LOCKED.Text.. | Text=Unlock at
-[TextLabel] Workspace.__GAME_CONTENT.Upgrades.Chips.LOCKED_Part.LOCKED.Text.Text | Text=Prestige 18
-[TextLabel] Workspace.__GAME_CONTENT.Upgrades.Chips.LOCKED_Part.LOCKED_Part.LOCKED.Text.. | Text=Unlock at
-[TextLabel] Workspace.__GAME_CONTENT.Upgrades.Chips.LOCKED_Part.LOCKED_Part.LOCKED.Text.Text | Text=Prestige 18
-[TextLabel] Workspace.__GAME_CONTENT.Farm.22.Main.WheatUITemplate.FieldName | Text=Field 22
-[TextLabel] Workspace.__GAME_CONTENT.Farm.22.Main.WheatUITemplate.CostAmount | Text=476.99OcDe
-[TextLabel] Workspace.__GAME_CONTENT.Farm.22.Main.WheatUITemplate.Text | Text=Cash
-[TextLabel] Workspace.__GAME_CONTENT.Farm.22.Main.WheatUITemplate.Text | Text=[Click To Buy]
-[TextLabel] Workspace.__GAME_CONTENT.Farm.17.Main.WheatUITemplate.FieldName | Text=Field 17
-[TextLabel] Workspace.__GAME_CONTENT.Farm.17.Main.WheatUITemplate.CostAmount | Text=153SpDe
-[TextLabel] Workspace.__GAME_CONTENT.Farm.17.Main.WheatUITemplate.Text | Text=Cash
-[TextLabel] Workspace.__GAME_CONTENT.Farm.17.Main.WheatUITemplate.Text | Text=[Click To Buy]
-[TextLabel] Workspace.__GAME_CONTENT.Farm.2.Main.WheatUITemplate.FieldName | Text=Field 2
-[TextLabel] Workspace.__GAME_CONTENT.Farm.2.Main.WheatUITemplate.CostAmount | Text=5QdDe
-[TextLabel] Workspace.__GAME_CONTENT.Farm.2.Main.WheatUITemplate.Text | Text=Cash
-[TextLabel] Workspace.__GAME_CONTENT.Farm.2.Main.WheatUITemplate.Text | Text=[Click To Buy]
-[TextLabel] Workspace.__GAME_CONTENT.Farm.11.Main.WheatUITemplate.FieldName | Text=Field 11
-[TextLabel] Workspace.__GAME_CONTENT.Farm.11.Main.WheatUITemplate.CostAmount | Text=9.77SxDe
-[TextLabel] Workspace.__GAME_CONTENT.Farm.11.Main.WheatUITemplate.Text | Text=Cash
-[TextLabel] Workspace.__GAME_CONTENT.Farm.11.Main.WheatUITemplate.Text | Text=[Click To Buy]
-[TextLabel] Workspace.__GAME_CONTENT.Farm.16.Main.WheatUITemplate.FieldName | Text=Field 16
-[TextLabel] Workspace.__GAME_CONTENT.Farm.16.Main.WheatUITemplate.CostAmount | Text=30.5SpDe
-[TextLabel] Workspace.__GAME_CONTENT.Farm.16.Main.WheatUITemplate.Text | Text=Cash
-[TextLabel] Workspace.__GAME_CONTENT.Farm.16.Main.WheatUITemplate.Text | Text=[Click To Buy]
-[TextLabel] Workspace.__GAME_CONTENT.Farm.23.Main.WheatUITemplate.FieldName | Text=Field 23
-[TextLabel] Workspace.__GAME_CONTENT.Farm.23.Main.WheatUITemplate.CostAmount | Text=2.38NoDe
-[TextLabel] Workspace.__GAME_CONTENT.Farm.23.Main.WheatUITemplate.Text | Text=Cash
-[TextLabel] Workspace.__GAME_CONTENT.Farm.23.Main.WheatUITemplate.Text | Text=[Click To Buy]
-[TextLabel] Workspace.__GAME_CONTENT.Farm.8.Main.WheatUITemplate.FieldName | Text=Field 8
-[TextLabel] Workspace.__GAME_CONTENT.Farm.8.Main.WheatUITemplate.CostAmount | Text=78.09QnDe
-[TextLabel] Workspace.__GAME_CONTENT.Farm.8.Main.WheatUITemplate.Text | Text=Cash
-[TextLabel] Workspace.__GAME_CONTENT.Farm.8.Main.WheatUITemplate.Text | Text=[Click To Buy]
-[TextLabel] Workspace.__GAME_CONTENT.Farm.18.Main.WheatUITemplate.FieldName | Text=Field 18
-[TextLabel] Workspace.__GAME_CONTENT.Farm.18.Main.WheatUITemplate.CostAmount | Text=763SpDe
-[TextLabel] Workspace.__GAME_CONTENT.Farm.18.Main.WheatUITemplate.Text | Text=Cash
-[TextLabel] Workspace.__GAME_CONTENT.Farm.18.Main.WheatUITemplate.Text | Text=[Click To Buy]
-[TextLabel] Workspace.__GAME_CONTENT.Farm.20.Main.WheatUITemplate.FieldName | Text=Field 20
-[TextLabel] Workspace.__GAME_CONTENT.Farm.20.Main.WheatUITemplate.CostAmount | Text=19.09OcDe
-[TextLabel] Workspace.__GAME_CONTENT.Farm.20.Main.WheatUITemplate.Text | Text=Cash
-[TextLabel] Workspace.__GAME_CONTENT.Farm.20.Main.WheatUITemplate.Text | Text=[Click To Buy]
-[TextLabel] Workspace.__GAME_CONTENT.Farm.24.Main.WheatUITemplate.FieldName | Text=Field 24
-[TextLabel] Workspace.__GAME_CONTENT.Farm.24
+[ModuleScript] ReplicatedStorage.Cm
 [REPORT TRUNCATED — SIZE SAFETY LIMIT]
