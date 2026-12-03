@@ -2827,7 +2827,7 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
  if IsNoobIncrementalExperience then
  local CapsuleFolder = MakeFolder("CAPSULE ODDS", GamePage)
  Label(CapsuleFolder, "Live capsule costs, listed minion chances, and pity thresholds. This viewer does not roll capsules or call remotes.", 10, 38, Grey).TextWrapped = true
- local CapsuleOddsOutput = Label(CapsuleFolder, "LOADING CAPSULE DATA...", 10, 170, Grey)
+ local CapsuleOddsOutput = Label(CapsuleFolder, "LOADING CAPSULE DATA...", 10, 240, Grey)
  CapsuleOddsOutput.TextWrapped = true
  CapsuleOddsOutput.TextYAlignment = Enum.TextYAlignment.Top
  CapsuleOddsOutput.TextXAlignment = Enum.TextXAlignment.Left
@@ -2948,6 +2948,24 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
  end)
  MakeButton(EventNavigationFolder, "THANKSGIVING EVENT", function()
  TeleportToEventPath({"MAPS", "HALLOWEEN MAP GHOULAX NOOB", "ThanksgivingTP"}, "THANKSGIVING EVENT")
+ end)
+ MakeButton(EventNavigationFolder, "HALLOWEEN EYEBALLS UPGRADE", function()
+ TeleportToEventPath({"HALOWEEN", "ItemGenerators", "Eyeballs", "UpgradePart"}, "EYEBALLS UPGRADE")
+ end)
+ MakeButton(EventNavigationFolder, "HALLOWEEN SPIDER LEGS UPGRADE", function()
+ TeleportToEventPath({"HALOWEEN", "ItemGenerators", "SpiderLegs", "UpgradePart"}, "SPIDER LEGS UPGRADE")
+ end)
+ MakeButton(EventNavigationFolder, "SPOOKY OOF STARTER", function()
+ TeleportToEventPath({"HALOWEEN", "SpookyOof_Starter", "UpgradeUIPart"}, "SPOOKY OOF STARTER")
+ end)
+ MakeButton(EventNavigationFolder, "SPOOKY OOF FIFTH", function()
+ TeleportToEventPath({"HALOWEEN", "SpookyOof_Fifth", "BuyUIPart"}, "SPOOKY OOF FIFTH")
+ end)
+ MakeButton(EventNavigationFolder, "TURKEY OOF STARTER", function()
+ TeleportToEventPath({"Thanksgiving", "TurkeyOof_Starter", "UpgradeUIPart"}, "TURKEY OOF STARTER")
+ end)
+ MakeButton(EventNavigationFolder, "THANKSGIVING HARVEST BOARD", function()
+ TeleportToEventPath({"Thanksgiving", "HarvestRankBoard"}, "HARVEST RANK BOARD")
  end)
  end
 
