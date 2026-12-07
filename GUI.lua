@@ -1629,7 +1629,7 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
  "ZEUSAPPEARED", "HAPPYHALLOWEEN!", "CHANGESSHUTDOWN",
  "HAPPYHALLOWEEN2!", "MINIUPDATEAGAIN", "SHUTDOWNSORRY",
  "HAPPYTHANKSGIVING", "HAPPYSHUTDOWN", "ARIGATOGOZAIMASU",
- "BLESSINGSTONES"
+ "BLESSINGSTONES", "WINTERISCOMING"
  }
  local CodeStatus = Label(CodeFolder, "READY — " .. #CodesToRedeem .. " codes queued", 10, 28, Color3.fromRGB(170, 210, 255))
  CodeStatus.TextWrapped = true
