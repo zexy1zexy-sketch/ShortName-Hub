@@ -1,63 +1,294 @@
 SHORTNAME HUB — OBSERVER CONSOLE
 
-Captured: 2026-12-11 05:15:50 UTC
+Captured: 2026-12-11 20:54:22 UTC
 
-Game: Ugc | PlaceId: 80334177393114 | UniverseId: 10776973448
+Game: Ugc | PlaceId: 130960021905304 | UniverseId: 10372466625
 
 Player: shortname_zen
 
 ========== REMOTE CALLS ==========
 SHORTNAME HUB REMOTE OBSERVATION
-Place: 80334177393114 | Ugc
+Place: 130960021905304 | Ugc
 Scope: outgoing calls made by this client only
-Total captured: 0 | Stored: 0 | Dropped: 0
+Total captured: 494 | Stored: 120 | Dropped: 374
 
+[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.30677746009880286"}
+[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.30685411517689404"}
+[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.30690604285978473"}
+[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.2552062178629274"}
+[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.2551814856293124"}
+[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.25514825290414384"}
+[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.25505539375785286"}
+[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.2549317698459679"}
+[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.2547383036449168"}
+[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.25457006803790544"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.2543157115085839"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.2541869383816022"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.25400025271026927"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.25394526175732024"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.2538867616051508"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.2538708127703594"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.25388700791971913"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.2540192811175649"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.2541298201650184"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.25429147769039967"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.25456640345994813"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.2547868078655222"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3357625781869552"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.33581658629017996"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.33588521056213594"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.335948122850226"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560146045865"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3358677228960865"}
+[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.33564509592768205"}
+[14:54:20] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3354076525288331"}
+[14:54:20] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.33495652317153674"}
+[14:54:20] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3346264341518274"}
+[14:54:20] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.33436263629909313"}
+[14:54:20] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3342473565628161"}
+[14:54:20] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3341835666397916"}
+[14:54:20] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3341900969972587"}
+[14:54:20] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3343629833441301"}
+[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.33459892055606005"}
+[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.33471591826287184"}
+[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3349857757909949"}
+[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.33529999990161824"}
+[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3355009484277426"}
+[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3357030157841318"}
+[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.33582574030687984"}
+[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.33594038895205175"}
+[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359259629202489"}
+[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.33584673152457684"}
+[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3357491946881345"}
+[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.33553607720321105"}
+[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.335238837587048"}
+[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3350130090798729"}
+[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3347302435519282"}
+[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.33451104919439645"}
+[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3342691565093409"}
+[14:54:18] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3341724934587959"}
+[14:54:18] CLIENT RemoteFunction.InvokeServer | Players.shortname_zen.ClanRemote
+Args: {"1":"GetStatus"}
+[14:54:18] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.33425006971648835"}
+[14:54:18] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3344799083541514"}
+[14:54:18] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3346572610505741"}
+[14:54:18] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.33501736390551495"}
+[14:54:18] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3353301397053058"}
+[14:54:18] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.335450165540805"}
+[14:54:18] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3356525765190741"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.33582574030687984"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.33592466868462384"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:16] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:16] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:16] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:16] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:16] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:16] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3359560461716476"}
+[14:54:16] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.15066760194003612"}
+[14:54:16] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.15066760194003612"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.15066760194003612"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.15066760194003612"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.15066760194003612"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.15066760194003612"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.15066760194003612"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.15066760194003612"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.15066760194003612"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.15066760194003612"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.15066760194003612"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.15066760194003612"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.15066760194003612"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.16076923772139048"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.1805560434460666"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.2252058598923293"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.2556066989933468"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.27269848844195765"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.2860374399580182"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.29313908233048747"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.09096119985970771"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.09089832542954297"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.0908548656729143"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.09077580212583092"}
+[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.09067666675811036"}
+[14:54:14] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.0906267889361928"}
+[14:54:14] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.09055109358251866"}
+[14:54:14] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.0905218270464195"}
+[14:54:14] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.1593165403186379"}
+[14:54:14] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.1649876378665577"}
 
 ========== LIVE CHANGES ==========
 SHORTNAME HUB - UNIVERSAL LIVE CHANGE OBSERVATION
 Mode: PASSIVE / READ-ONLY
 Game: Ugc
-PlaceId: 80334177393114
-UniverseId: 10776973448
+PlaceId: 130960021905304
+UniverseId: 10372466625
 Player: shortname_zen
 Watched properties: 350
-Recorded changes: 33
-Status: STOPPED
+Recorded changes: 24
+Status: RUNNING
 ----------------------------------------
 RECENT CHANGES (OLDEST FIRST)
-1. 23:15:35 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Frame.TextLabel | Text: 3s LEFT -> 2s LEFT
-2. 23:15:36 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 24 -> 23
-3. 23:15:36 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 23 -> 22
-4. 23:15:36 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Frame.TextLabel | Text: 2s LEFT -> 1s LEFT
-5. 23:15:37 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 22 -> 21
-6. 23:15:37 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 21 -> 20
-7. 23:15:37 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Frame.TextLabel | Text: 1s LEFT -> 0s LEFT
-8. 23:15:38 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 20 -> 19
-9. 23:15:38 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 19 -> 18
-10. 23:15:39 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 18 -> 17
-11. 23:15:39 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 17 -> 16
-12. 23:15:40 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 16 -> 15
-13. 23:15:40 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 15 -> 14
-14. 23:15:40 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 14 -> 13
-15. 23:15:41 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 13 -> 12
-16. 23:15:41 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 12 -> 11
-17. 23:15:42 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 11 -> 10
-18. 23:15:42 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 10 -> 9
-19. 23:15:43 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 9 -> 8
-20. 23:15:43 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 8 -> 7
-21. 23:15:44 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 7 -> 6
-22. 23:15:44 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 6 -> 5
-23. 23:15:45 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 5 -> 4
-24. 23:15:45 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 4 -> 3
-25. 23:15:45 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 3 -> 2
-26. 23:15:46 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 2 -> 1
-27. 23:15:46 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 1 -> 0
-28. 23:15:47 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 0 -> 1
-29. 23:15:47 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 1 -> 14
-30. 23:15:47 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 14 -> 26
-31. 23:15:48 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 26 -> 39
-32. 23:15:48 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 39 -> 51
-33. 23:15:48 [TextLabel] Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Fuel.TextLabel | Text: 51 -> 50
+1. 14:53:57 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:47 -> 20:12:46
+2. 14:53:58 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:46 -> 20:12:45
+3. 14:53:59 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:45 -> 20:12:44
+4. 14:54:00 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:44 -> 20:12:43
+5. 14:54:01 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:43 -> 20:12:42
+6. 14:54:03 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:42 -> 20:12:40
+7. 14:54:04 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:40 -> 20:12:39
+8. 14:54:05 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:39 -> 20:12:38
+9. 14:54:06 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:38 -> 20:12:37
+10. 14:54:07 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:37 -> 20:12:36
+11. 14:54:08 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:36 -> 20:12:35
+12. 14:54:09 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:35 -> 20:12:34
+13. 14:54:10 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:34 -> 20:12:33
+14. 14:54:11 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:33 -> 20:12:32
+15. 14:54:12 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:32 -> 20:12:31
+16. 14:54:13 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:31 -> 20:12:30
+17. 14:54:14 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:30 -> 20:12:29
+18. 14:54:15 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:29 -> 20:12:28
+19. 14:54:16 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:28 -> 20:12:27
+20. 14:54:17 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:27 -> 20:12:26
+21. 14:54:18 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:26 -> 20:12:25
+22. 14:54:19 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:25 -> 20:12:24
+23. 14:54:21 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:24 -> 20:12:22
+24. 14:54:22 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:22 -> 20:12:21
 
 Privacy/safety: TextBox, chat, message, input, password, token, secret, and email paths are excluded.
 This observer does not inspect server-only objects, script source, remote traffic, or remote arguments.
@@ -65,592 +296,511 @@ This observer does not inspect server-only objects, script source, remote traffi
 ========== OBJECT SCAN ==========
 SHORTNAME HUB - UNIVERSAL GAME OBJECT SCAN REPORT
 Results: 500
-Objects inspected: 9621
-Remote objects found: 6
-Script/module objects found: 0
+Objects inspected: 41767
+Remote objects found: 121
+Script/module objects found: 279
 Scan limit: 50000
 ----------------------------------------
-1. [ability] (REMOTE EVENT) ReplicatedStorage.Overburn.Remotes.Ability
-2. [remote] (REMOTE EVENT) ReplicatedStorage.Overburn.Remotes.Push
-3. [remote] (REMOTE EVENT) ReplicatedStorage.Overburn.Remotes.Burned
-4. [coins] (REMOTE EVENT) ReplicatedStorage.Overburn.Remotes.Coins
-5. [remote] (REMOTE EVENT) ReplicatedStorage.Overburn.Remotes.Burn
-6. [remote] (REMOTE FUNCTION) ReplicatedStorage.Overburn.Remotes.Call
-7. [wall] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Loading.Wall
-8. [team] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Main.TextButton.TextLabel
-   Text: Burn alone, or team up with up to 3 friends.
-9. [daily] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Main.MenuIcon_gifts.TextLabel
-   Text: DAILY GIFTS
-10. [leaderboard] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Main.MenuIcon_leaderboard
-11. [leaderboard] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Main.MenuIcon_leaderboard.ImageLabel
-12. [leaderboard] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Main.MenuIcon_leaderboard.TextLabel
-   Text: LEADERBOARD
-13. [leaderboard] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Main.MenuIcon_leaderboard.TextButton
-14. [quest] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Main.MenuIcon_quests
-15. [quest] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Main.MenuIcon_quests.ImageLabel
-16. [quest] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Main.MenuIcon_quests.TextLabel
-   Text: DAILY QUESTS
-17. [quest] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Main.MenuIcon_quests.Frame
-18. [quest] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Main.MenuIcon_quests.Frame.TextLabel
-   Text: !
-19. [quest] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Main.MenuIcon_quests.Frame.UIScale
-20. [quest] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Main.MenuIcon_quests.TextButton
-21. [badge] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Main.MenuIcon_badges
-22. [badge] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Main.MenuIcon_badges.ImageLabel
-23. [badge] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Main.MenuIcon_badges.TextLabel
-   Text: BADGES
-24. [badge] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Main.MenuIcon_badges.TextButton
-25. [ult] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Play.Frame.TextButton.TextLabel
-   Text: MULTIPLAYER
-26. [coins] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Slots.Frame.TextLabel
-   Text: EACH SAVE HAS ITS OWN COINS, UPGRADES AND WORLD.
-27. [coins] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Slots.Frame.Frame.Frame.TextLabel
-   Text: 70,765 COINS
-28. [ult] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Multi
-29. [ult] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Multi.ShowPop
-30. [ult] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Multi.Dim
-31. [ult] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Multi.Frame
-32. [ult] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Multi.Frame.TextLabel
-   Text: MULTIPLAYER
-33. [ult] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Multi.Frame.TextButton
-34. [ult] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Multi.Frame.TextButton.Lip
-35. [ult] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Multi.Frame.TextButton.Shine
-36. [ult] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Multi.Frame.TextButton.UIScale
-37. [ult] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Multi.Frame.TextButton.Bracket
-38. [ult] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Multi.Frame.TextButton.Frame
-39. [ult] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Multi.Frame.TextButton.Frame.ImageLabel
-40. [obby] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Multi.Frame.TextButton.TextLabel
-   Text: HOST A LOBBY
-41. [ult] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Multi.Frame.TextButton.Frame.TextLabel
-   Text: SELECT
-42. [ult] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Multi.Frame.TextButton.Flash
-43. [obby] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Host.Frame.Frame.Frame.TextLabel
-   Text: HOST A LOBBY
-44. [obby] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Host.Frame.Frame.TextLabel
-   Text: LOBBY NAME
-45. [obby] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Join.Frame.Frame.Frame.TextLabel
-   Text: JOIN A LOBBY
-46. [roll] (ScrollingFrame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Join.Frame.Frame.ScrollingFrame
-47. [settings] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Options.Frame.Frame.TextLabel
-   Text: SETTINGS
-48. [store] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Pause.Frame.Frame.TextButton
-   Text: STORE
-49. [obby] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Pause.Frame.Lobby
-50. [obby] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Pause.Frame.Lobby.Inner
-51. [obby] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Pause.Frame.Lobby.Shine
-52. [obby] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Pause.Frame.Lobby.Shadow
-53. [obby] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Pause.Frame.Lobby.Bracket
-54. [obby] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Pause.Frame.Lobby.Frame
-55. [obby] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Pause.Frame.Lobby.Frame.Frame
-56. [obby] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Pause.Frame.Lobby.Frame.TextLabel
-   Text: LOBBY
-57. [obby] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Pause.Frame.Lobby.Rows
-58. [obby] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Pause.Frame.Lobby.TextLabel
-59. [coins] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Coins
-60. [coins] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Coins.Frame
-61. [coins] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Coins.Frame.UIScale
-62. [coins] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Coins.Frame.ImageLabel
-63. [coins] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Coins.Frame.TextLabel
-   Text: 141,182
-64. [coins] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Coins.Frame.Frame
-65. [wall] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Wallet
-66. [wall] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Wallet.Frame
-67. [wall] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Wallet.Frame.ImageLabel
-68. [wall] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Wallet.Frame.TextLabel
-   Text: 431
-69. [quest] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Frame.TextLabel
-   Text: DAILY QUESTS
-70. [quest] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.QuestToggle
-71. [quest] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.QuestToggle.ImageLabel
-72. [quest] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.QuestToggle.ImageLabel.UIScale
-73. [quest] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.QuestToggle.TextLabel
-   Text: QUESTS  0/3
-74. [quest] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.QuestToggle.TextButton
-75. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities
-76. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.laser
-77. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.laser.ImageLabel
-78. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.laser.TextButton
-79. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.laser.TextButton.Frame
-80. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.laser.TextButton.Frame.ImageLabel
-81. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.laser.TextButton.Frame.UIScale
-82. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.laser.TextButton.Frame.Frame
-83. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.laser.TextButton.TextLabel
-   Text: Q
-84. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.laser.Frame
-85. [explosion] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.explosion
-86. [explosion] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.explosion.ImageLabel
-87. [explosion] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.explosion.TextButton
-88. [explosion] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.explosion.TextButton.Frame
-89. [explosion] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.explosion.TextButton.Frame.ImageLabel
-90. [explosion] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.explosion.TextButton.Frame.UIScale
-91. [explosion] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.explosion.TextButton.Frame.Frame
-92. [explosion] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.explosion.TextButton.TextLabel
-   Text: E
-93. [explosion] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.explosion.Frame
-94. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.wave
-95. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.wave.ImageLabel
-96. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.wave.TextButton
-97. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.wave.TextButton.Frame
-98. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.wave.TextButton.Frame.ImageLabel
-99. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.wave.TextButton.Frame.UIScale
-100. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.wave.TextButton.Frame.Frame
-101. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.wave.TextButton.TextLabel
-   Text: R
-102. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.wave.Frame
-103. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.overheat
-104. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.overheat.ImageLabel
-105. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.overheat.TextButton
-106. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.overheat.TextButton.Frame
-107. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.overheat.TextButton.Frame.ImageLabel
-108. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.overheat.TextButton.Frame.UIScale
-109. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.overheat.TextButton.Frame.Frame
-110. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.overheat.TextButton.TextLabel
-   Text: F
-111. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.overheat.Frame
-112. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.vacuum
-113. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.vacuum.ImageLabel
-114. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.vacuum.TextButton
-115. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.vacuum.TextButton.Frame
-116. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.vacuum.TextButton.Frame.ImageLabel
-117. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.vacuum.TextButton.Frame.UIScale
-118. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.vacuum.TextButton.Frame.Frame
-119. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.vacuum.TextButton.TextLabel
-   Text: 1
-120. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.vacuum.Frame
-121. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.nova
-122. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.nova.ImageLabel
-123. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.nova.TextButton
-124. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.nova.TextButton.Frame
-125. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.nova.TextButton.Frame.ImageLabel
-126. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.nova.TextButton.Frame.UIScale
-127. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.nova.TextButton.Frame.Frame
-128. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.nova.TextButton.TextLabel
-   Text: N
-129. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.nova.Frame
-130. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.comet
-131. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.comet.ImageLabel
-132. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.comet.TextButton
-133. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.comet.TextButton.Frame
-134. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.comet.TextButton.Frame.ImageLabel
-135. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.comet.TextButton.Frame.UIScale
-136. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.comet.TextButton.Frame.Frame
-137. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.comet.TextButton.TextLabel
-   Text: K
-138. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.comet.Frame
-139. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.rain
-140. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.rain.ImageLabel
-141. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.rain.TextButton
-142. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.rain.TextButton.Frame
-143. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.rain.TextButton.Frame.ImageLabel
-144. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.rain.TextButton.Frame.UIScale
-145. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.rain.TextButton.Frame.Frame
-146. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.rain.TextButton.TextLabel
-   Text: U
-147. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.rain.Frame
-148. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.meteor
-149. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.meteor.ImageLabel
-150. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.meteor.TextButton
-151. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.meteor.TextButton.Frame
-152. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.meteor.TextButton.Frame.ImageLabel
-153. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.meteor.TextButton.Frame.UIScale
-154. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.meteor.TextButton.Frame.Frame
-155. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.meteor.TextButton.TextLabel
-   Text: G
-156. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.meteor.Frame
-157. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.tornado
-158. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.tornado.ImageLabel
-159. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.tornado.TextButton
-160. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.tornado.TextButton.Frame
-161. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.tornado.TextButton.Frame.ImageLabel
-162. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.tornado.TextButton.Frame.UIScale
-163. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.tornado.TextButton.Frame.Frame
-164. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.tornado.TextButton.TextLabel
-   Text: 2
-165. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.tornado.Frame
-166. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.chrono
-167. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.chrono.ImageLabel
-168. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.chrono.TextButton
-169. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.chrono.TextButton.Frame
-170. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.chrono.TextButton.Frame.ImageLabel
-171. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.chrono.TextButton.Frame.UIScale
-172. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.chrono.TextButton.Frame.Frame
-173. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.chrono.TextButton.TextLabel
-   Text: X
-174. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.chrono.Frame
-175. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.purple
-176. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.purple.ImageLabel
-177. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.purple.TextButton
-178. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.purple.TextButton.Frame
-179. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.purple.TextButton.Frame.ImageLabel
-180. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.purple.TextButton.Frame.UIScale
-181. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.purple.TextButton.Frame.Frame
-182. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.purple.TextButton.TextLabel
-   Text: Z
-183. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.purple.Frame
-184. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.virus
-185. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.virus.ImageLabel
-186. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.virus.TextButton
-187. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.virus.TextButton.Frame
-188. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.virus.TextButton.Frame.ImageLabel
-189. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.virus.TextButton.Frame.UIScale
-190. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.virus.TextButton.Frame.Frame
-191. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.virus.TextButton.TextLabel
-   Text: H
-192. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.virus.Frame
-193. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.satellite
-194. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.satellite.ImageLabel
-195. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.satellite.TextButton
-196. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.satellite.TextButton.Frame
-197. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.satellite.TextButton.Frame.ImageLabel
-198. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.satellite.TextButton.Frame.UIScale
-199. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.satellite.TextButton.Frame.Frame
-200. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.satellite.TextButton.TextLabel
-   Text: 3
-201. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.satellite.Frame
-202. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.army
-203. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.army.ImageLabel
-204. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.army.TextButton
-205. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.army.TextButton.Frame
-206. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.army.TextButton.Frame.ImageLabel
-207. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.army.TextButton.Frame.UIScale
-208. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.army.TextButton.Frame.Frame
-209. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.army.TextButton.TextLabel
-   Text: P
-210. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.army.Frame
-211. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.dragon
-212. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.dragon.ImageLabel
-213. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.dragon.TextButton
-214. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.dragon.TextButton.Frame
-215. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.dragon.TextButton.Frame.ImageLabel
-216. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.dragon.TextButton.Frame.UIScale
-217. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.dragon.TextButton.Frame.Frame
-218. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.dragon.TextButton.TextLabel
-   Text: J
-219. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.dragon.Frame
-220. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.thundercoin
-221. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.thundercoin.ImageLabel
-222. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.thundercoin.TextButton
-223. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.thundercoin.TextButton.Frame
-224. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.thundercoin.TextButton.Frame.ImageLabel
-225. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.thundercoin.TextButton.Frame.UIScale
-226. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.thundercoin.TextButton.Frame.Frame
-227. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.thundercoin.TextButton.TextLabel
-   Text: 4
-228. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.thundercoin.Frame
-229. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.firearrow
-230. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.firearrow.ImageLabel
-231. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.firearrow.TextButton
-232. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.firearrow.TextButton.Frame
-233. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.firearrow.TextButton.Frame.ImageLabel
-234. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.firearrow.TextButton.Frame.UIScale
-235. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.firearrow.TextButton.Frame.Frame
-236. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.firearrow.TextButton.TextLabel
-   Text: Y
-237. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.firearrow.Frame
-238. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.cuts
-239. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.cuts.ImageLabel
-240. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.cuts.TextButton
-241. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.cuts.TextButton.Frame
-242. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.cuts.TextButton.Frame.ImageLabel
-243. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.cuts.TextButton.Frame.UIScale
-244. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.cuts.TextButton.Frame.Frame
-245. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.cuts.TextButton.TextLabel
-   Text: B
-246. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.cuts.Frame
-247. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.punch
-248. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.punch.ImageLabel
-249. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.punch.TextButton
-250. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.punch.TextButton.Frame
-251. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.punch.TextButton.Frame.ImageLabel
-252. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.punch.TextButton.Frame.UIScale
-253. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.punch.TextButton.Frame.Frame
-254. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.punch.TextButton.TextLabel
-   Text: 5
-255. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.punch.Frame
-256. [rocket] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.rockets
-257. [rocket] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.rockets.ImageLabel
-258. [rocket] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.rockets.TextButton
-259. [rocket] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.rockets.TextButton.Frame
-260. [rocket] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.rockets.TextButton.Frame.ImageLabel
-261. [rocket] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.rockets.TextButton.Frame.UIScale
-262. [rocket] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.rockets.TextButton.Frame.Frame
-263. [rocket] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.rockets.TextButton.TextLabel
-   Text: O
-264. [rocket] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.rockets.Frame
-265. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.magnet
-266. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.magnet.ImageLabel
-267. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.magnet.TextButton
-268. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.magnet.TextButton.Frame
-269. [abilities] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.magnet.TextButton.Frame.ImageLabel
-270. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.magnet.TextButton.Frame.UIScale
-271. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.magnet.TextButton.Frame.Frame
-272. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.magnet.TextButton.TextLabel
-   Text: W
-273. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.magnet.Frame
-274. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.EditBar
-275. [abilities] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.EditBar.TextButton
-   Text: EDIT
-276. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.EditBar.TextButton.Lip
-277. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.EditBar.TextButton.Shine
-278. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.EditBar.TextButton.UIScale
-279. [abilities] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.EditBar.TextButton.Flash
-280. [abilities] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.EditBar.TextLabel
-   Text: +2
-281. [abilities] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Abilities.TouchScale
-282. [ult] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_multi
-283. [ult] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_multi.ImageLabel
-284. [ult] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_multi.Frame
-285. [ult] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_multi.Frame.TextLabel
-   Text: 0
-286. [ult] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_multi.TextLabel
-   Text: L
-287. [ult] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_multi.TextButton
-288. [kill] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_tree.TextLabel
-   Text: SKILL TREE
-289. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_store
-290. [store] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_store.ImageLabel
-291. [store] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_store.TextLabel
-   Text: B
-292. [store] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_store.TextButton
-293. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_inventory
-294. [inventory] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_inventory.ImageLabel
-295. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_inventory.Frame
-296. [inventory] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_inventory.Frame.TextLabel
-   Text: 22
-297. [inventory] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_inventory.TextLabel
-   Text: I
-298. [inventory] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_inventory.TextButton
-299. [settings] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_settings
-300. [settings] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_settings.ImageLabel
-301. [settings] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_settings.TextLabel
-   Text: M
-302. [settings] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Hud.Shortcut_settings.TextButton
-303. [kill] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Tree.Frame.Frame.TextLabel
-   Text: SKILL TREE
-304. [coins] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Tree.Frame.TextLabel
-   Text: SPEND COINS TO MAKE YOUR FLAMETHROWER STRONGER AND UNLOCK ABILITIES
-305. [upgrade] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Tree.Frame.RebirthUpsBtn
-   Text: REBIRTH UPGRADES
-306. [upgrade] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Tree.Frame.Frame.TextButton
-   Text: UPGRADE
-307. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store
-308. [store] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.ShowPop
-309. [store] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Dim
-310. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame
-311. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Inner
-312. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Shine
-313. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Shadow
-314. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Bracket
-315. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Frame
-316. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Frame.Frame
-317. [store] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Frame.TextLabel
-   Text: STORE
-318. [store] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.ImageLabel
-319. [store] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.TextLabel
-320. [store] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.TextButton
-   Text: +
-321. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.TextButton.Lip
-322. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.TextButton.Shine
-323. [store] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.TextButton.UIScale
-324. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.TextButton.Flash
-325. [store] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.TextButton.ImageLabel
-326. [roll] (ScrollingFrame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.ScrollingFrame
-327. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Frame.Inner
-328. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Frame.Shine
-329. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Frame.Shadow
-330. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Frame.Bracket
-331. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Frame.Frame.Fill
-332. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Frame.Frame.Fill.Frame
-333. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Frame.Frame.Frame
-334. [store] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Frame.ImageLabel
-335. [store] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Frame.TextButton
-   Text: BUY
-336. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Frame.TextButton.Lip
-337. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Frame.TextButton.Shine
-338. [store] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Frame.TextButton.UIScale
-339. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Frame.TextButton.Flash
-340. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests
-341. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests.Frame
-342. [store] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests.ImageLabel
-343. [store] (ImageButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests.ImageButton
-344. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests.ImageButton.ChestFx
-345. [store] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests.ImageButton.ChestFx.ImageLabel
-346. [store] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests.ImageButton.ChestFx.Chest
-347. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests.ImageButton.ChestFx.Frame
-348. [store] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests.TextLabel
-349. [store] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests.TextLabel.UIScale
-350. [ability] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests.AbilityShow
-351. [store] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests.Frame.TextLabel
-352. [store] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests.TextButton
-353. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests.TextButton.Lip
-354. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests.TextButton.Shine
-355. [store] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests.TextButton.UIScale
-356. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests.TextButton.Flash
-357. [store] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests.TextButton.ImageLabel
-358. [store] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Chests.PhoneFit
-359. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts
-360. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.Frame
-361. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.Frame.Frame
-362. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.Frame.Lip
-363. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.Frame.Shine
-364. [store] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.Frame.UIScale
-365. [store] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.Frame.ImageLabel
-366. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.Frame.ImageLabel.Frame
-367. [store] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.Frame.ImageLabel.UIScale
-368. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.Frame.Frame.Frame
-369. [store] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.Frame.Frame.UIScale
-370. [coins] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.Frame.TextLabel
-   Text: x2 COINS
-371. [store] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.Frame.Frame.TextLabel
-   Text: ACTIVE
-372. [store] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.Frame.TextButton
-   Text:    60
-373. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.Frame.TextButton.Lip
-374. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.Frame.TextButton.Shine
-375. [store] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.Frame.TextButton.UIScale
-376. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.Frame.TextButton.Flash
-377. [store] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.Frame.TextButton.ImageLabel
-378. [store] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Boosts.PhoneFit
-379. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Premium
-380. [roll] (ScrollingFrame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Premium.Scroll
-381. [store] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Premium.TextLabel
-   Text: JUMP TO
-382. [store] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Premium.TextButton
-   Text: GEAR 4
-383. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Premium.TextButton.Lip
-384. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Premium.TextButton.Shine
-385. [store] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Premium.TextButton.UIScale
-386. [store] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Store.Frame.Premium.TextButton.Flash
-387. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory
-388. [inventory] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.ShowPop
-389. [inventory] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Dim
-390. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame
-391. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.Inner
-392. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.Shine
-393. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.Shadow
-394. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.Bracket
-395. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.Frame
-396. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.Frame.Frame
-397. [inventory] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.Frame.TextLabel
-   Text: INVENTORY
-398. [inventory] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.TextButton
-399. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.TextButton.Lip
-400. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.TextButton.Shine
-401. [inventory] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.TextButton.UIScale
-402. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.TextButton.Flash
-403. [inventory] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.TextButton.ImageLabel
-404. [inventory] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.Frame.TextButton
-   Text: ALL
-405. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.Frame.TextButton.Lip
-406. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.Frame.TextButton.Shine
-407. [inventory] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.Frame.TextButton.UIScale
-408. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.Frame.TextButton.Flash
-409. [roll] (ScrollingFrame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.ScrollingFrame
-410. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.Frame.Inner
-411. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.Frame.Shine
-412. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.Frame.Shadow
-413. [inventory] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Inventory.Frame.Frame.Bracket
-414. [ult] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Together.Frame.Frame.TextLabel
-   Text: MULTIPLAYER
-415. [coins] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Together.Frame.TextLabel
-   Text: BURN ONE WORLD TOGETHER, UP TO 4 PLAYERS. EVERY FRIEND IN YOUR LOBBY GIVES +10% COINS.
-416. [roll] (ScrollingFrame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Together.Frame.Frame.ScrollingFrame
-417. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10
-418. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10.Lip
-419. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10.Shine
-420. [car] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10.UIScale
-421. [car] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10.TextLabel
-   Text: SPARK
-422. [car] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10.ImageLabel
-423. [car] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10.ImageLabel.UIScale
-424. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10.Frame
-425. [car] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10.TextButton
-   Text: R$ 10
-426. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10.TextButton.Lip
-427. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10.TextButton.Shine
-428. [car] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10.TextButton.UIScale
-429. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10.TextButton.Flash
-430. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10.TextButton.Frame
-431. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_100
-432. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_100.Lip
-433. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_100.Shine
-434. [car] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_100.UIScale
-435. [car] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_100.TextLabel
-   Text: FLAME
-436. [car] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_100.ImageLabel
-437. [car] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_100.ImageLabel.UIScale
-438. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_100.Frame
-439. [car] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_100.TextButton
-   Text: R$ 100
-440. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_100.TextButton.Lip
-441. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_100.TextButton.Shine
-442. [car] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_100.TextButton.UIScale
-443. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_100.TextButton.Flash
-444. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_100.TextButton.Frame
-445. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_1000
-446. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_1000.Lip
-447. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_1000.Shine
-448. [car] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_1000.UIScale
-449. [car] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_1000.TextLabel
-   Text: BLAZE
-450. [car] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_1000.ImageLabel
-451. [car] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_1000.ImageLabel.UIScale
-452. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_1000.Frame
-453. [car] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_1000.TextButton
-   Text: R$ 1,000
-454. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_1000.TextButton.Lip
-455. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_1000.TextButton.Shine
-456. [car] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_1000.TextButton.UIScale
-457. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_1000.TextButton.Flash
-458. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_1000.TextButton.Frame
-459. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10000
-460. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10000.Lip
-461. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10000.Shine
-462. [car] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10000.UIScale
-463. [car] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10000.TextLabel
-   Text: INFERNO
-464. [car] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10000.ImageLabel
-465. [car] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10000.ImageLabel.UIScale
-466. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10000.Frame
-467. [car] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10000.TextButton
-   Text: R$ 10,000
-468. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10000.TextButton.Lip
-469. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10000.TextButton.Shine
-470. [car] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10000.TextButton.UIScale
-471. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10000.TextButton.Flash
-472. [car] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Donate.Frame.Card_donate_10000.TextButton.Frame
-473. [daily] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Gifts.Frame.Frame.TextLabel
-   Text: DAILY GIFTS
-474. [coins] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Gifts.Frame.TextLabel
-   Text: COINS GO TO YOUR SAVE WILDFIRE. CHESTS GO TO YOUR INVENTORY.
-475. [leaderboard] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard
-476. [leaderboard] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.ShowPop
-477. [leaderboard] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Dim
-478. [leaderboard] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame
-479. [leaderboard] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.Inner
-480. [leaderboard] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.Shine
-481. [leaderboard] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.Shadow
-482. [leaderboard] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.Bracket
-483. [leaderboard] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.Frame
-484. [leaderboard] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.Frame.Frame
-485. [leaderboard] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.Frame.TextLabel
-   Text: LEADERBOARD
-486. [leaderboard] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.TextButton
-487. [leaderboard] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.TextButton.Lip
-488. [leaderboard] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.TextButton.Shine
-489. [leaderboard] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.TextButton.UIScale
-490. [leaderboard] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.TextButton.Flash
-491. [leaderboard] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.TextButton.ImageLabel
-492. [leaderboard] (UIScale) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.UIScale
-493. [roll] (ScrollingFrame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.ScrollingFrame
-494. [leaderboard] (TextLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.TextLabel
-495. [leaderboard] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.Frame.ImageLabel
-496. [leaderboard] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.Frame.Lip
-497. [leaderboard] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.Frame.Shine
-498. [leaderboard] (ImageLabel) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.DonateGlow
-499. [leaderboard] (TextButton) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.DonateButton
-   Text: DONATE
-500. [leaderboard] (Frame) Players.shortname_zen.PlayerGui.OverburnUI.Root.Leaderboard.Frame.DonateButton.Lip
+1. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.ViewPlayer
+2. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.UpdatePageBoostStatus
+3. [block] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.UpdateIceBlock
+4. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.UpdateBanland
+5. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.UndoCommand
+6. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.SystemMessage
+7. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.ShowWarning
+8. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.ShowPage
+9. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.ShowCommands
+10. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.ShowBannedUser
+11. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.SetResetButtonCallbackEnabled
+12. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.SetCoreGuiEnabled
+13. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.SetCameraSubject
+14. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.RetrieveServerRanks
+15. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.RetrieveRanksInfo
+16. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.RetrievePollData
+17. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.RetrieveOfferStartTime
+18. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.RetrieveGamepasses
+19. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.RetrieveData
+20. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.RetrieveBroadcastData
+21. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.RetrieveBanland
+22. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.RetrieveAlertData
+23. [store] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.RestoreDefaultSettings
+24. [quest] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.RequestCommandSilent
+25. [quest] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.RequestCommandModification
+26. [quest] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.RequestCommand
+27. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.ReplyToPrivateMessage
+28. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.ReplicationEffectClientCommand
+29. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.ReplicateEffect
+30. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.RemoveStat
+31. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.RemovePermRank
+32. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.RankChanged
+33. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.PurchaseAccessory
+34. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.PromptGamepass
+35. [admin] (BINDABLE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.PlayerChattedIgnoreCommands
+36. [admin] (BINDABLE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.PlayerChatted
+37. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.PlaySoundInstance
+38. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.Notice
+39. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.Message
+40. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.JoinGroup
+41. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.InsertStat
+42. [admin] (BINDABLE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.Initialized
+43. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.Hint
+44. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.GlobalAnnouncement
+45. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.GetPing
+46. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.GetLocalDate
+47. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.GetEmotes
+48. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.GetAnimationId
+49. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.ForceChat
+50. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.ForceBubbleChat
+51. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.FavoriteUGC
+52. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.FadeInIcon
+53. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.ExecutePoll
+54. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.ExecuteClientCommand
+55. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.ExecuteBroadcast
+56. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.ExecuteAlert
+57. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.Error
+58. [admin] (BINDABLE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.EndDisco
+59. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.DeactivateClientCommand
+60. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.CreatePollMenu
+61. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.CreateMenu
+62. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.CreateLog
+63. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.CreateEmotesMenu
+64. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.CreateCommandMenu
+65. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.CreateBanMenu
+66. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.CreateAlert
+67. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.Clear
+68. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.CheckOffer
+69. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.ChartsHttpNotice
+70. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.ChangeStat
+71. [admin] (REMOTE FUNCTION) ReplicatedStorage.HDAdminHDClient.Signals.ChangeSetting
+72. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.ChangeMainVariable
+73. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.BulkPurchaseFinished
+74. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.BindAudioEmitter
+75. [roll] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.BecomeControlled
+76. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.AddEmoteDetail
+77. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.ActivateClientCommand
+78. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.UpdateSavedVersion
+79. [remote] (REMOTE EVENT) ReplicatedStorage.UpdateClanInfo
+80. [remote] (REMOTE EVENT) ReplicatedStorage.Replicate
+81. [remote] (BINDABLE EVENT) ReplicatedStorage.Laser
+82. [remote] (REMOTE EVENT) ReplicatedStorage.FlyFX
+83. [remote] (REMOTE EVENT) ReplicatedStorage.BindFly
+84. [remote] (REMOTE EVENT) ReplicatedStorage.ArmAimRemote
+85. [remote] (BINDABLE FUNCTION) ReplicatedStorage.GetUI
+86. [remote] (REMOTE EVENT) ReplicatedStorage.Flying.Events.BindFly
+87. [remote] (REMOTE EVENT) ReplicatedStorage.Packet.RemoteEvent
+88. [remote] (BINDABLE FUNCTION) Workspace.Live.Natality_day2015.Animate.PlayEmote
+89. [remote] (REMOTE FUNCTION) Workspace.Live.Natality_day2015.AimScript.RemoteFunction
+90. [remote] (BINDABLE FUNCTION) DHprO102.Animate.PlayEmote
+91. [remote] (REMOTE FUNCTION) DHprO102.AimScript.RemoteFunction
+92. [remote] (BINDABLE FUNCTION) Workspace.Live.Finniehartlboy126.Animate.PlayEmote
+93. [remote] (REMOTE FUNCTION) Workspace.Live.Finniehartlboy126.AimScript.RemoteFunction
+94. [remote] (BINDABLE FUNCTION) Workspace.Live.samw5555ssss.Animate.PlayEmote
+95. [remote] (REMOTE FUNCTION) Workspace.Live.samw5555ssss.AimScript.RemoteFunction
+96. [remote] (BINDABLE FUNCTION) Workspace.Live.Foodisgood1717.Animate.PlayEmote
+97. [remote] (REMOTE FUNCTION) Workspace.Live.Foodisgood1717.AimScript.RemoteFunction
+98. [remote] (BINDABLE FUNCTION) Workspace.Live.hacker191839.Animate.PlayEmote
+99. [remote] (REMOTE FUNCTION) Workspace.Live.hacker191839.AimScript.RemoteFunction
+100. [money] (BINDABLE FUNCTION) Workspace.Live.bigboymoney662.Animate.PlayEmote
+101. [money] (REMOTE FUNCTION) Workspace.Live.bigboymoney662.AimScript.RemoteFunction
+102. [remote] (BINDABLE FUNCTION) Workspace.Live.Nikinecole.Animate.PlayEmote
+103. [remote] (REMOTE FUNCTION) Workspace.Live.Nikinecole.AimScript.RemoteFunction
+104. [remote] (BINDABLE FUNCTION) Dante_13y.Animate.PlayEmote
+105. [remote] (REMOTE FUNCTION) Dante_13y.AimScript.RemoteFunction
+106. [remote] (BINDABLE FUNCTION) Workspace.Live.eliaslopez10.Animate.PlayEmote
+107. [remote] (REMOTE FUNCTION) Workspace.Live.eliaslopez10.AimScript.RemoteFunction
+108. [remote] (BINDABLE FUNCTION) Workspace.Live.shortname_zen.Animate.PlayEmote
+109. [remote] (REMOTE FUNCTION) Workspace.Live.shortname_zen.AimScript.RemoteFunction
+110. [remote] (BINDABLE FUNCTION) Workspace.Live.la_potaxie088.Animate.PlayEmote
+111. [remote] (REMOTE FUNCTION) Workspace.Live.la_potaxie088.AimScript.RemoteFunction
+112. [roll] (BINDABLE FUNCTION) Workspace.Live.Eggroll830.Animate.PlayEmote
+113. [roll] (REMOTE FUNCTION) Workspace.Live.Eggroll830.AimScript.RemoteFunction
+114. [remote] (BINDABLE FUNCTION) Workspace.Live.TECHNOBLANDNEVERDIES.Animate.PlayEmote
+115. [remote] (REMOTE FUNCTION) Workspace.Live.TECHNOBLANDNEVERDIES.AimScript.RemoteFunction
+116. [remote] (BINDABLE FUNCTION) Workspace.Live.Maeryyaaa3.Animate.PlayEmote
+117. [remote] (REMOTE FUNCTION) Workspace.Live.Maeryyaaa3.AimScript.RemoteFunction
+118. [remote] (BINDABLE FUNCTION) Workspace.Live.D3ltA811.Animate.PlayEmote
+119. [remote] (REMOTE FUNCTION) Workspace.Live.D3ltA811.AimScript.RemoteFunction
+120. [remote] (BINDABLE FUNCTION) Workspace.Live.Gggggggugugigig.Animate.PlayEmote
+121. [remote] (REMOTE FUNCTION) Workspace.Live.Gggggggugugigig.AimScript.RemoteFunction
+122. [admin] (LOCAL SCRIPT) Players.shortname_zen.PlayerGui.HDAdminInterface.MainFrame.Pages.Boost.Buy.Banner.Buttons.Unlock.UIStroke.UIGradient.LocalScript
+123. [admin] (LOCAL SCRIPT) Players.shortname_zen.PlayerGui.HDAdminInterface.LocalScripts.HideGUIs
+124. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Packages.Janitor
+125. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Packages.GoodSignal
+126. [ult] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Features.Themes.Default
+127. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Features.Themes.Classic
+128. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Features.Themes
+129. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Features.Overflow
+130. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Features.Gamepad
+131. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Widget
+132. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Selection
+133. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Notice
+134. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Menu
+135. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Indicator
+136. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Dropdown
+137. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Container
+138. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Caption
+139. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.VERSION
+140. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Utility
+141. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Types
+142. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Reference
+143. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Attribute
+144. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon
+145. [admin] (LOCAL SCRIPT) ReplicatedStorage.HDAdminHDClient.StarterKit.HDAdminInterface.MainFrame.Pages.Boost.Buy.Banner.Buttons.Unlock.UIStroke.UIGradient.LocalScript
+146. [admin] (LOCAL SCRIPT) ReplicatedStorage.HDAdminHDClient.StarterKit.HDAdminInterface.MainFrame.Pages.About.Soon.Info.LinkFrame.TextBox.LocalScript
+147. [admin] (LOCAL SCRIPT) ReplicatedStorage.HDAdminHDClient.StarterKit.HDAdminInterface.LocalScripts.HideGUIs
+148. [admin] (LOCAL SCRIPT) ReplicatedStorage.HDAdminHDClient.StarterKit.HDAdminStarterCharacter
+149. [admin] (SCRIPT) ReplicatedStorage.HDAdminHDClient.StarterKit.HDAdminStartup
+150. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.VerifyUtil
+151. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.VERSION
+152. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.TextChatUtility
+153. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.Signal
+154. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.SharedCoreFunctions
+155. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.SharedAPI
+156. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.MainFramework.Warnings
+157. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.MainFramework.Reference
+158. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.MainFramework.MainVariables
+159. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.MainFramework
+160. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.Events
+161. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.Emotes
+162. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.Demojify
+163. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.CoreNotices
+164. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.BundleUtility
+165. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.CustomClientCommands
+166. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.Notices
+167. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.Messages
+168. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.InputHandler
+169. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.TopbarIcons
+170. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.ScreenAdapter
+171. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.RedNotices
+172. [settings] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageSettings
+173. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageModeration
+174. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageCommands
+175. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageBooster
+176. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageAbout.Updates
+177. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageAbout.Credits
+178. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageAbout
+179. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs
+180. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.FlyCommand
+181. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.CmdBar
+182. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.ClientNetwork
+183. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.ClientCoreFunctions
+184. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.ClientCommands
+185. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.ClientAPI
+186. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.ChatHandler
+187. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminSetup
+188. [zone] (MODULE SCRIPT) ReplicatedStorage.Zone
+189. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.Solvers.Bone
+190. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.Solvers.Vector3
+191. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.Solvers.LinkAttachments
+192. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.Solvers.Attachment
+193. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.GoodSignal
+194. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.VisualizerCache
+195. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.HitboxCaster
+196. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4
+197. [health] (SCRIPT) Workspace.Live.Natality_day2015.Health
+198. [admin] (LOCAL SCRIPT) Workspace.Live.Natality_day2015.HDAdminStarterCharacter
+199. [combat] (MODULE SCRIPT) Workspace.Live.Natality_day2015.Combat.Modules.LockOn
+200. [combat] (MODULE SCRIPT) Workspace.Live.Natality_day2015.Combat.Modules.CameraShake
+201. [combat] (MODULE SCRIPT) Workspace.Live.Natality_day2015.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+202. [combat] (MODULE SCRIPT) Workspace.Live.Natality_day2015.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+203. [combat] (MODULE SCRIPT) Workspace.Live.Natality_day2015.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+204. [combat] (MODULE SCRIPT) Workspace.Live.Natality_day2015.Combat.Modules.SmoothShiftLock.Constants
+205. [combat] (MODULE SCRIPT) Workspace.Live.Natality_day2015.Combat.Modules.SmoothShiftLock
+206. [combat] (LOCAL SCRIPT) Workspace.Live.Natality_day2015.Combat
+207. [ragdoll] (SCRIPT) Workspace.Live.Natality_day2015.Ragdoll
+208. [health] (SCRIPT) DHprO102.Health
+209. [admin] (LOCAL SCRIPT) DHprO102.HDAdminStarterCharacter
+210. [combat] (MODULE SCRIPT) DHprO102.Combat.Modules.LockOn
+211. [combat] (MODULE SCRIPT) DHprO102.Combat.Modules.CameraShake
+212. [combat] (MODULE SCRIPT) DHprO102.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+213. [combat] (MODULE SCRIPT) DHprO102.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+214. [combat] (MODULE SCRIPT) DHprO102.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+215. [combat] (MODULE SCRIPT) DHprO102.Combat.Modules.SmoothShiftLock.Constants
+216. [combat] (MODULE SCRIPT) DHprO102.Combat.Modules.SmoothShiftLock
+217. [combat] (LOCAL SCRIPT) DHprO102.Combat
+218. [ragdoll] (SCRIPT) DHprO102.Ragdoll
+219. [health] (SCRIPT) Workspace.Live.Finniehartlboy126.Health
+220. [admin] (LOCAL SCRIPT) Workspace.Live.Finniehartlboy126.HDAdminStarterCharacter
+221. [combat] (MODULE SCRIPT) Workspace.Live.Finniehartlboy126.Combat.Modules.LockOn
+222. [combat] (MODULE SCRIPT) Workspace.Live.Finniehartlboy126.Combat.Modules.CameraShake
+223. [combat] (MODULE SCRIPT) Workspace.Live.Finniehartlboy126.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+224. [combat] (MODULE SCRIPT) Workspace.Live.Finniehartlboy126.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+225. [combat] (MODULE SCRIPT) Workspace.Live.Finniehartlboy126.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+226. [combat] (MODULE SCRIPT) Workspace.Live.Finniehartlboy126.Combat.Modules.SmoothShiftLock.Constants
+227. [combat] (MODULE SCRIPT) Workspace.Live.Finniehartlboy126.Combat.Modules.SmoothShiftLock
+228. [combat] (LOCAL SCRIPT) Workspace.Live.Finniehartlboy126.Combat
+229. [ragdoll] (SCRIPT) Workspace.Live.Finniehartlboy126.Ragdoll
+230. [health] (SCRIPT) Workspace.Live.samw5555ssss.Health
+231. [admin] (LOCAL SCRIPT) Workspace.Live.samw5555ssss.HDAdminStarterCharacter
+232. [combat] (MODULE SCRIPT) Workspace.Live.samw5555ssss.Combat.Modules.LockOn
+233. [combat] (MODULE SCRIPT) Workspace.Live.samw5555ssss.Combat.Modules.CameraShake
+234. [combat] (MODULE SCRIPT) Workspace.Live.samw5555ssss.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+235. [combat] (MODULE SCRIPT) Workspace.Live.samw5555ssss.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+236. [combat] (MODULE SCRIPT) Workspace.Live.samw5555ssss.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+237. [combat] (MODULE SCRIPT) Workspace.Live.samw5555ssss.Combat.Modules.SmoothShiftLock.Constants
+238. [combat] (MODULE SCRIPT) Workspace.Live.samw5555ssss.Combat.Modules.SmoothShiftLock
+239. [combat] (LOCAL SCRIPT) Workspace.Live.samw5555ssss.Combat
+240. [ragdoll] (SCRIPT) Workspace.Live.samw5555ssss.Ragdoll
+241. [health] (SCRIPT) Workspace.Live.Foodisgood1717.Health
+242. [admin] (LOCAL SCRIPT) Workspace.Live.Foodisgood1717.HDAdminStarterCharacter
+243. [combat] (MODULE SCRIPT) Workspace.Live.Foodisgood1717.Combat.Modules.LockOn
+244. [combat] (MODULE SCRIPT) Workspace.Live.Foodisgood1717.Combat.Modules.CameraShake
+245. [combat] (MODULE SCRIPT) Workspace.Live.Foodisgood1717.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+246. [combat] (MODULE SCRIPT) Workspace.Live.Foodisgood1717.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+247. [combat] (MODULE SCRIPT) Workspace.Live.Foodisgood1717.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+248. [combat] (MODULE SCRIPT) Workspace.Live.Foodisgood1717.Combat.Modules.SmoothShiftLock.Constants
+249. [combat] (MODULE SCRIPT) Workspace.Live.Foodisgood1717.Combat.Modules.SmoothShiftLock
+250. [combat] (LOCAL SCRIPT) Workspace.Live.Foodisgood1717.Combat
+251. [ragdoll] (SCRIPT) Workspace.Live.Foodisgood1717.Ragdoll
+252. [health] (SCRIPT) Workspace.Live.hacker191839.Health
+253. [admin] (LOCAL SCRIPT) Workspace.Live.hacker191839.HDAdminStarterCharacter
+254. [combat] (MODULE SCRIPT) Workspace.Live.hacker191839.Combat.Modules.LockOn
+255. [combat] (MODULE SCRIPT) Workspace.Live.hacker191839.Combat.Modules.CameraShake
+256. [combat] (MODULE SCRIPT) Workspace.Live.hacker191839.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+257. [combat] (MODULE SCRIPT) Workspace.Live.hacker191839.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+258. [combat] (MODULE SCRIPT) Workspace.Live.hacker191839.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+259. [combat] (MODULE SCRIPT) Workspace.Live.hacker191839.Combat.Modules.SmoothShiftLock.Constants
+260. [combat] (MODULE SCRIPT) Workspace.Live.hacker191839.Combat.Modules.SmoothShiftLock
+261. [combat] (LOCAL SCRIPT) Workspace.Live.hacker191839.Combat
+262. [ragdoll] (SCRIPT) Workspace.Live.hacker191839.Ragdoll
+263. [money] (LOCAL SCRIPT) Workspace.Live.bigboymoney662.Animate
+264. [health] (SCRIPT) Workspace.Live.bigboymoney662.Health
+265. [admin] (LOCAL SCRIPT) Workspace.Live.bigboymoney662.HDAdminStarterCharacter
+266. [money] (SCRIPT) Workspace.Live.bigboymoney662.LocalScript.Script
+267. [money] (LOCAL SCRIPT) Workspace.Live.bigboymoney662.LocalScript
+268. [money] (MODULE SCRIPT) Workspace.Live.bigboymoney662.FlyLoader.Fly
+269. [money] (LOCAL SCRIPT) Workspace.Live.bigboymoney662.FlyLoader
+270. [combat] (MODULE SCRIPT) Workspace.Live.bigboymoney662.Combat.Modules.LockOn
+271. [combat] (MODULE SCRIPT) Workspace.Live.bigboymoney662.Combat.Modules.CameraShake
+272. [combat] (MODULE SCRIPT) Workspace.Live.bigboymoney662.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+273. [combat] (MODULE SCRIPT) Workspace.Live.bigboymoney662.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+274. [combat] (MODULE SCRIPT) Workspace.Live.bigboymoney662.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+275. [combat] (MODULE SCRIPT) Workspace.Live.bigboymoney662.Combat.Modules.SmoothShiftLock.Constants
+276. [combat] (MODULE SCRIPT) Workspace.Live.bigboymoney662.Combat.Modules.SmoothShiftLock
+277. [combat] (LOCAL SCRIPT) Workspace.Live.bigboymoney662.Combat
+278. [money] (LOCAL SCRIPT) Workspace.Live.bigboymoney662.CameraBobble
+279. [ragdoll] (SCRIPT) Workspace.Live.bigboymoney662.Ragdoll
+280. [money] (LOCAL SCRIPT) Workspace.Live.bigboymoney662.AimScript.LocalScript
+281. [money] (SCRIPT) Workspace.Live.bigboymoney662.AimScript
+282. [health] (SCRIPT) Workspace.Live.Nikinecole.Health
+283. [admin] (LOCAL SCRIPT) Workspace.Live.Nikinecole.HDAdminStarterCharacter
+284. [combat] (MODULE SCRIPT) Workspace.Live.Nikinecole.Combat.Modules.LockOn
+285. [combat] (MODULE SCRIPT) Workspace.Live.Nikinecole.Combat.Modules.CameraShake
+286. [combat] (MODULE SCRIPT) Workspace.Live.Nikinecole.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+287. [combat] (MODULE SCRIPT) Workspace.Live.Nikinecole.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+288. [combat] (MODULE SCRIPT) Workspace.Live.Nikinecole.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+289. [combat] (MODULE SCRIPT) Workspace.Live.Nikinecole.Combat.Modules.SmoothShiftLock.Constants
+290. [combat] (MODULE SCRIPT) Workspace.Live.Nikinecole.Combat.Modules.SmoothShiftLock
+291. [combat] (LOCAL SCRIPT) Workspace.Live.Nikinecole.Combat
+292. [ragdoll] (SCRIPT) Workspace.Live.Nikinecole.Ragdoll
+293. [health] (SCRIPT) Dante_13y.Health
+294. [admin] (LOCAL SCRIPT) Dante_13y.HDAdminStarterCharacter
+295. [combat] (MODULE SCRIPT) Dante_13y.Combat.Modules.LockOn
+296. [combat] (MODULE SCRIPT) Dante_13y.Combat.Modules.CameraShake
+297. [combat] (MODULE SCRIPT) Dante_13y.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+298. [combat] (MODULE SCRIPT) Dante_13y.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+299. [combat] (MODULE SCRIPT) Dante_13y.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+300. [combat] (MODULE SCRIPT) Dante_13y.Combat.Modules.SmoothShiftLock.Constants
+301. [combat] (MODULE SCRIPT) Dante_13y.Combat.Modules.SmoothShiftLock
+302. [combat] (LOCAL SCRIPT) Dante_13y.Combat
+303. [ragdoll] (SCRIPT) Dante_13y.Ragdoll
+304. [health] (SCRIPT) Workspace.Live.eliaslopez10.Health
+305. [admin] (LOCAL SCRIPT) Workspace.Live.eliaslopez10.HDAdminStarterCharacter
+306. [combat] (MODULE SCRIPT) Workspace.Live.eliaslopez10.Combat.Modules.LockOn
+307. [combat] (MODULE SCRIPT) Workspace.Live.eliaslopez10.Combat.Modules.CameraShake
+308. [combat] (MODULE SCRIPT) Workspace.Live.eliaslopez10.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+309. [combat] (MODULE SCRIPT) Workspace.Live.eliaslopez10.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+310. [combat] (MODULE SCRIPT) Workspace.Live.eliaslopez10.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+311. [combat] (MODULE SCRIPT) Workspace.Live.eliaslopez10.Combat.Modules.SmoothShiftLock.Constants
+312. [combat] (MODULE SCRIPT) Workspace.Live.eliaslopez10.Combat.Modules.SmoothShiftLock
+313. [combat] (LOCAL SCRIPT) Workspace.Live.eliaslopez10.Combat
+314. [ragdoll] (SCRIPT) Workspace.Live.eliaslopez10.Ragdoll
+315. [health] (SCRIPT) Workspace.Live.shortname_zen.Health
+316. [admin] (LOCAL SCRIPT) Workspace.Live.shortname_zen.HDAdminStarterCharacter
+317. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.LockOn
+318. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.CameraShake
+319. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+320. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+321. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+322. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.SmoothShiftLock.Constants
+323. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.SmoothShiftLock
+324. [combat] (LOCAL SCRIPT) Workspace.Live.shortname_zen.Combat
+325. [ragdoll] (SCRIPT) Workspace.Live.shortname_zen.Ragdoll
+326. [health] (SCRIPT) Workspace.Live.la_potaxie088.Health
+327. [admin] (LOCAL SCRIPT) Workspace.Live.la_potaxie088.HDAdminStarterCharacter
+328. [combat] (MODULE SCRIPT) Workspace.Live.la_potaxie088.Combat.Modules.LockOn
+329. [combat] (MODULE SCRIPT) Workspace.Live.la_potaxie088.Combat.Modules.CameraShake
+330. [combat] (MODULE SCRIPT) Workspace.Live.la_potaxie088.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+331. [combat] (MODULE SCRIPT) Workspace.Live.la_potaxie088.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+332. [combat] (MODULE SCRIPT) Workspace.Live.la_potaxie088.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+333. [combat] (MODULE SCRIPT) Workspace.Live.la_potaxie088.Combat.Modules.SmoothShiftLock.Constants
+334. [combat] (MODULE SCRIPT) Workspace.Live.la_potaxie088.Combat.Modules.SmoothShiftLock
+335. [combat] (LOCAL SCRIPT) Workspace.Live.la_potaxie088.Combat
+336. [ragdoll] (SCRIPT) Workspace.Live.la_potaxie088.Ragdoll
+337. [roll] (LOCAL SCRIPT) Workspace.Live.Eggroll830.Animate
+338. [health] (SCRIPT) Workspace.Live.Eggroll830.Health
+339. [admin] (LOCAL SCRIPT) Workspace.Live.Eggroll830.HDAdminStarterCharacter
+340. [roll] (SCRIPT) Workspace.Live.Eggroll830.LocalScript.Script
+341. [roll] (LOCAL SCRIPT) Workspace.Live.Eggroll830.LocalScript
+342. [roll] (MODULE SCRIPT) Workspace.Live.Eggroll830.FlyLoader.Fly
+343. [roll] (LOCAL SCRIPT) Workspace.Live.Eggroll830.FlyLoader
+344. [combat] (MODULE SCRIPT) Workspace.Live.Eggroll830.Combat.Modules.LockOn
+345. [combat] (MODULE SCRIPT) Workspace.Live.Eggroll830.Combat.Modules.CameraShake
+346. [combat] (MODULE SCRIPT) Workspace.Live.Eggroll830.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+347. [combat] (MODULE SCRIPT) Workspace.Live.Eggroll830.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+348. [combat] (MODULE SCRIPT) Workspace.Live.Eggroll830.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+349. [combat] (MODULE SCRIPT) Workspace.Live.Eggroll830.Combat.Modules.SmoothShiftLock.Constants
+350. [combat] (MODULE SCRIPT) Workspace.Live.Eggroll830.Combat.Modules.SmoothShiftLock
+351. [combat] (LOCAL SCRIPT) Workspace.Live.Eggroll830.Combat
+352. [roll] (LOCAL SCRIPT) Workspace.Live.Eggroll830.CameraBobble
+353. [ragdoll] (SCRIPT) Workspace.Live.Eggroll830.Ragdoll
+354. [roll] (LOCAL SCRIPT) Workspace.Live.Eggroll830.AimScript.LocalScript
+355. [roll] (SCRIPT) Workspace.Live.Eggroll830.AimScript
+356. [health] (SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Health
+357. [admin] (LOCAL SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.HDAdminStarterCharacter
+358. [combat] (MODULE SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Combat.Modules.LockOn
+359. [combat] (MODULE SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Combat.Modules.CameraShake
+360. [combat] (MODULE SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+361. [combat] (MODULE SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+362. [combat] (MODULE SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+363. [combat] (MODULE SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Combat.Modules.SmoothShiftLock.Constants
+364. [combat] (MODULE SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Combat.Modules.SmoothShiftLock
+365. [combat] (LOCAL SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Combat
+366. [ragdoll] (SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Ragdoll
+367. [health] (SCRIPT) Workspace.Live.Maeryyaaa3.Health
+368. [admin] (LOCAL SCRIPT) Workspace.Live.Maeryyaaa3.HDAdminStarterCharacter
+369. [combat] (MODULE SCRIPT) Workspace.Live.Maeryyaaa3.Combat.Modules.LockOn
+370. [combat] (MODULE SCRIPT) Workspace.Live.Maeryyaaa3.Combat.Modules.CameraShake
+371. [combat] (MODULE SCRIPT) Workspace.Live.Maeryyaaa3.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+372. [combat] (MODULE SCRIPT) Workspace.Live.Maeryyaaa3.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+373. [combat] (MODULE SCRIPT) Workspace.Live.Maeryyaaa3.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+374. [combat] (MODULE SCRIPT) Workspace.Live.Maeryyaaa3.Combat.Modules.SmoothShiftLock.Constants
+375. [combat] (MODULE SCRIPT) Workspace.Live.Maeryyaaa3.Combat.Modules.SmoothShiftLock
+376. [combat] (LOCAL SCRIPT) Workspace.Live.Maeryyaaa3.Combat
+377. [ragdoll] (SCRIPT) Workspace.Live.Maeryyaaa3.Ragdoll
+378. [health] (SCRIPT) Workspace.Live.D3ltA811.Health
+379. [admin] (LOCAL SCRIPT) Workspace.Live.D3ltA811.HDAdminStarterCharacter
+380. [combat] (MODULE SCRIPT) Workspace.Live.D3ltA811.Combat.Modules.LockOn
+381. [combat] (MODULE SCRIPT) Workspace.Live.D3ltA811.Combat.Modules.CameraShake
+382. [combat] (MODULE SCRIPT) Workspace.Live.D3ltA811.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+383. [combat] (MODULE SCRIPT) Workspace.Live.D3ltA811.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+384. [combat] (MODULE SCRIPT) Workspace.Live.D3ltA811.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+385. [combat] (MODULE SCRIPT) Workspace.Live.D3ltA811.Combat.Modules.SmoothShiftLock.Constants
+386. [combat] (MODULE SCRIPT) Workspace.Live.D3ltA811.Combat.Modules.SmoothShiftLock
+387. [combat] (LOCAL SCRIPT) Workspace.Live.D3ltA811.Combat
+388. [ragdoll] (SCRIPT) Workspace.Live.D3ltA811.Ragdoll
+389. [health] (SCRIPT) Workspace.Live.Gggggggugugigig.Health
+390. [admin] (LOCAL SCRIPT) Workspace.Live.Gggggggugugigig.HDAdminStarterCharacter
+391. [combat] (MODULE SCRIPT) Workspace.Live.Gggggggugugigig.Combat.Modules.LockOn
+392. [combat] (MODULE SCRIPT) Workspace.Live.Gggggggugugigig.Combat.Modules.CameraShake
+393. [combat] (MODULE SCRIPT) Workspace.Live.Gggggggugugigig.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+394. [combat] (MODULE SCRIPT) Workspace.Live.Gggggggugugigig.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+395. [combat] (MODULE SCRIPT) Workspace.Live.Gggggggugugigig.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+396. [combat] (MODULE SCRIPT) Workspace.Live.Gggggggugugigig.Combat.Modules.SmoothShiftLock.Constants
+397. [combat] (MODULE SCRIPT) Workspace.Live.Gggggggugugigig.Combat.Modules.SmoothShiftLock
+398. [combat] (LOCAL SCRIPT) Workspace.Live.Gggggggugugigig.Combat
+399. [ragdoll] (SCRIPT) Workspace.Live.Gggggggugugigig.Ragdoll
+400. [ragdoll] (SCRIPT) Workspace.Live.R6_Animations.Ragdoll
+401. [map] (Folder) Workspace.Map
+402. [map] (Part) Workspace.Map.Baseplate
+403. [map] (Texture) Workspace.Map.Baseplate.Texture
+404. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle_Idle
+405. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe
+406. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart
+407. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Null
+408. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso
+409. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso.Null
+410. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm
+411. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+412. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso.Left Arm
+413. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle_Shoot
+414. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe
+415. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart
+416. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Null
+417. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso
+418. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Null
+419. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm
+420. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+421. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Left Arm
+422. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Head
+423. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle_Hold
+424. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe
+425. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart
+426. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Null
+427. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso
+428. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso.Null
+429. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm
+430. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+431. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso.Left Arm
+432. [gun] (KeyframeSequence) Workspace.Rig1.AnimSaves.Shotgun_Shoot
+433. [gun] (Keyframe) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe
+434. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart
+435. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Null
+436. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso
+437. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Left Arm
+438. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm
+439. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+440. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Head
+441. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Null
+442. [gun] (KeyframeSequence) Workspace.Rig1.AnimSaves.Shotgun_Hold
+443. [gun] (Keyframe) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe
+444. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart
+445. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Null
+446. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso
+447. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso.Null
+448. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso.Left Arm
+449. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm
+450. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+451. [gun] (KeyframeSequence) Workspace.Rig1.AnimSaves.Shotgun_Reload
+452. [gun] (Keyframe) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe
+453. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart
+454. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Null
+455. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso
+456. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Left Arm
+457. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm
+458. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+459. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand.Forestock
+460. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Null
+461. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand.Null
+462. [gun] (KeyframeMarker) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.Reload
+463. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm.Null
+464. [gun] (KeyframeSequence) Workspace.Rig1.AnimSaves.Shotgun_Idle
+465. [gun] (Keyframe) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe
+466. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart
+467. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Null
+468. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Torso
+469. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Torso.Null
+470. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Torso.Left Arm
+471. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm
+472. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle2_Idle
+473. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe
+474. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart
+475. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Null
+476. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Torso
+477. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Torso.Null
+478. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Torso.Left Arm
+479. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm
+480. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle2_Shoot
+481. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe
+482. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart
+483. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Null
+484. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso
+485. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Null
+486. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Left Arm
+487. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm
+488. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+489. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Head
+490. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle2_Hold
+491. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe
+492. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart
+493. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Null
+494. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso
+495. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso.Null
+496. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso.Left Arm
+497. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm
+498. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+499. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle3_Hold
+500. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle3_Hold.Keyframe
 ----------------------------------------
 Notes:
 - Remote objects are listed by name and path only; they are not called.
@@ -662,159 +812,64 @@ SHORTNAME HUB - UNIVERSAL INSTANCE INSPECTION
 Mode: READ-ONLY / GAME-INDEPENDENT
 Roots: Workspace, ReplicatedStorage, ReplicatedFirst, StarterGui, StarterPlayer, Lighting, SoundService
 ----------------------------------------
-Objects inspected: 687
+Objects inspected: 25000
 Unique instance classes: 23
 
 INSTANCE CLASS COUNTS
-UnreliableRemoteEvent: 1
-RemoteEvent: 5
-ModuleScript: 110
-LocalScript: 2
-Folder: 4
-InputContext: 4
-RemoteFunction: 1
-BloomEffect: 1
-Sound: 439
-StarterPlayerScripts: 1
-Script: 4
-Terrain: 1
-SoundGroup: 2
-AudioDeviceOutput: 1
-StarterCharacterScripts: 1
-StringValue: 1
-InputAction: 30
-Sky: 1
-DepthOfFieldEffect: 1
-Atmosphere: 1
-SunRaysEffect: 1
+KeyframeSequence: 128
+Humanoid: 29
+Part: 1
+Folder: 248
+ObjectValue: 25
+AudioListener: 1
+Animator: 28
+Pose: 16943
+Texture: 1
+Script: 26
+BodyPartDescription: 18
+Weld: 8
+Vector3Value: 25
+Animation: 25
+BlurEffect: 1
+StringValue: 240
 Camera: 1
-InputBinding: 74
+KeyframeMarker: 126
+Model: 35
+HumanoidDescription: 3
+IntValue: 4057
+Wire: 1
+Keyframe: 3030
 
 REMOTE / BINDABLE INVENTORY (NEVER INVOKED)
-[RemoteFunction] ReplicatedStorage.Overburn.Remotes.Call
-[RemoteEvent] ReplicatedStorage.Overburn.Remotes.Burn
-[RemoteEvent] ReplicatedStorage.Overburn.Remotes.Coins
-[RemoteEvent] ReplicatedStorage.Overburn.Remotes.Burned
-[RemoteEvent] ReplicatedStorage.Overburn.Remotes.Push
-[RemoteEvent] ReplicatedStorage.Overburn.Remotes.Ability
+No client-visible remote or bindable instances found.
 
 SCRIPT / MODULE INVENTORY (SOURCE NOT READ)
-[ModuleScript] ReplicatedStorage.Overburn.World
-[ModuleScript] ReplicatedStorage.Overburn.Config
-[ModuleScript] StarterPlayer.PlayerModule
-[ModuleScript] StarterPlayer.PlayerModule.Types
-[ModuleScript] StarterPlayer.PlayerModule.Types.PlayerModuleInternalData
-[ModuleScript] StarterPlayer.PlayerModule.Types.EngineInterfaceData
-[ModuleScript] StarterPlayer.PlayerModule.Types.ControlModuleData
-[ModuleScript] StarterPlayer.PlayerModule.InputSampler
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.VRCamera
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.VRCameraTeleportDetector
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.ZoomController
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.ZoomController.Popper
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.VRBaseCamera
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.Poppercam
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.VehicleCamera
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.VehicleCamera.VehicleCameraCore
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.VehicleCamera.VehicleCameraConfig
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.ClassicCamera
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.BaseCamera
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.CameraToggleStateController
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.CameraUI
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.VRVehicleCamera
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.CameraUtils
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.MouseLockController
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.OrbitalCamera
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.BaseOcclusion
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.LegacyCamera
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.TransparencyController
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.CameraInput
-[ModuleScript] StarterPlayer.PlayerModule.CameraModule.Invisicam
-[ModuleScript] StarterPlayer.PlayerModule.CommonUtils
-[ModuleScript] StarterPlayer.PlayerModule.CommonUtils.EventBus
-[ModuleScript] StarterPlayer.PlayerModule.CommonUtils.FlagUtil
-[ModuleScript] StarterPlayer.PlayerModule.CommonUtils.CharacterUtil
-[ModuleScript] StarterPlayer.PlayerModule.CommonUtils.ConnectionUtil
-[ModuleScript] StarterPlayer.PlayerModule.CommonUtils.PlayerModuleEventBus
-[ModuleScript] StarterPlayer.PlayerModule.CommonUtils.VRFirstPersonState
-[ModuleScript] StarterPlayer.PlayerModule.CommonUtils.CameraWrapper
-[ModuleScript] StarterPlayer.PlayerModule.EngineInterface
-[ModuleScript] StarterPlayer.PlayerModule.PlayerModuleInternal
-[ModuleScript] StarterPlayer.PlayerModule.ServerAuthority
-[Script] StarterPlayer.PlayerModule.ServerAuthority.ServerAuthorityClient
-[Script] StarterPlayer.PlayerModule.ServerAuthority.ServerAuthorityServer
-[Script] StarterPlayer.PlayerModule.InputSetup
-[ModuleScript] StarterPlayer.PlayerModule.ControlModule
-[ModuleScript] StarterPlayer.PlayerModule.ControlModule.DynamicThumbstick
-[ModuleScript] StarterPlayer.PlayerModule.ControlModule.AbilitiesKeybindBar
-[ModuleScript] StarterPlayer.PlayerModule.ControlModule.ClickToMoveDisplay
-[ModuleScript] StarterPlayer.PlayerModule.ControlModule.InputReplication
-[ModuleScript] StarterPlayer.PlayerModule.ControlModule.VehicleController
-[ModuleScript] StarterPlayer.PlayerModule.ControlModule.ClickToMoveController
-[ModuleScript] StarterPlayer.PlayerModule.ControlModule.TouchJump
-[ModuleScript] StarterPlayer.PlayerModule.ControlModule.AbilitiesOverflowMenu
-[ModuleScript] StarterPlayer.PlayerModule.ControlModule.InputSlots
-[ModuleScript] StarterPlayer.PlayerModule.ControlModule.ClassicThumbstick
-[ModuleScript] StarterPlayer.PlayerModule.ControlModule.ActionController
-[ModuleScript] StarterPlayer.PlayerModule.ControlModule.TouchAbilities
-[ModuleScript] StarterPlayer.PlayerModule.ControlModule.AvatarAbilitiesInterface
-[ModuleScript] StarterPlayer.PlayerModule.ControlModule.AbilityButton
-[Script] StarterPlayer.PlayerModule.PlayerScriptsLoader
-[LocalScript] StarterPlayer.StarterPlayerScripts.Overburn
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Art
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Engine
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.UI
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Sfx
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Cursor
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Menus
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Hud
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Tree
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Store
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Inventory
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.IconData
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.LikeBar
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Extras
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Music
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Reveal
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Admin
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Loading
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Touch
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.AbilityIcons
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Pad
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.CursorArt
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Events
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Trails
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Bubbles
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Held
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Spin
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.CodeChest
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Melt
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Dragon
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.DragonArt
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Juice
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.DragonPics
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Luck
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.ThunderCoin
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.GolemArt
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Golem
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.DemonPack
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.PowerPack
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Worlds
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Gather
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Donate
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Together
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.ZoomIntro
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Critters
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Milestones
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Magnet
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.GoblinArt
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Goblins
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.GoblinRig
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.FlameFx
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Smiley
-[ModuleScript] StarterPlayer.StarterPlayerScripts.Overburn.Drink
-[LocalScript] StarterPlayer.StarterPlayerScripts.RbxCharacterSounds
-[ModuleScript] StarterPlayer.StarterPlayerScripts.RbxCharacterSounds.AtomicBinding
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.DHprO102's_Rat.AIScript
+[Script] Workspace.Live.R6_Animations.Ragdoll
 
 VISIBLE UI INVENTORY
 
@@ -829,128 +884,190 @@ Safety / coverage:
 SHORTNAME HUB - UNIVERSAL GAME DISCOVERY REPORT
 Mode: PASSIVE / READ-ONLY
 Game: Ugc
-PlaceId: 80334177393114
-UniverseId: 10776973448
+PlaceId: 130960021905304
+UniverseId: 10372466625
 Player: shortname_zen
-Objects inspected: 2794
+Objects inspected: 10113
 Scan limit: 18000
-RemoteEvents / RemoteFunctions / UnreliableRemoteEvents: 7
-BindableEvents / BindableFunctions: 0
-Relevant modules: 115
+RemoteEvents / RemoteFunctions / UnreliableRemoteEvents: 85
+BindableEvents / BindableFunctions: 7
+Relevant modules: 140
 System matches: 250
-Value objects: 0
+Value objects: 350
 Visible UI text entries: 220
 Interactable prompts: 0
 ----------------------------------------
 REMOTE INVENTORY (NAMES / PATHS ONLY)
-1. [RemoteFunction] ReplicatedStorage.Overburn.Remotes.Call | Attributes=none
-2. [RemoteEvent] ReplicatedStorage.Overburn.Remotes.Burn | Attributes=none
-3. [RemoteEvent] ReplicatedStorage.Overburn.Remotes.Coins | Attributes=none
-4. [RemoteEvent] ReplicatedStorage.Overburn.Remotes.Burned | Attributes=none
-5. [RemoteEvent] ReplicatedStorage.Overburn.Remotes.Push | Attributes=none
-6. [RemoteEvent] ReplicatedStorage.Overburn.Remotes.Ability | Attributes=none
-7. [UnreliableRemoteEvent] ReplicatedStorage.Overburn.Remotes.State | Attributes=none
+1. [RemoteEvent] ReplicatedStorage.Packet.RemoteEvent | Attributes={A=0}
+2. [RemoteEvent] ReplicatedStorage.Flying.Events.BindFly | Attributes=none
+3. [UnreliableRemoteEvent] ReplicatedStorage.Flying.Events.SpawnVFX | Attributes=none
+4. [UnreliableRemoteEvent] ReplicatedStorage.Flying.Events.Whiz | Attributes=none
+5. [RemoteEvent] ReplicatedStorage.ArmAimRemote | Attributes=none
+6. [RemoteEvent] ReplicatedStorage.BindFly | Attributes=none
+7. [RemoteEvent] ReplicatedStorage.FlyFX | Attributes=none
+8. [RemoteEvent] ReplicatedStorage.Replicate | Attributes=none
+9. [RemoteEvent] ReplicatedStorage.UpdateClanInfo | Attributes=none
+10. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.UpdateSavedVersion | Attributes=none
+11. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.ActivateClientCommand | Attributes=none
+12. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.AddEmoteDetail | Attributes=none
+13. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.BecomeControlled | Attributes=none
+14. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.BindAudioEmitter | Attributes=none
+15. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.BulkPurchaseFinished | Attributes=none
+16. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.ChangeMainVariable | Attributes=none
+17. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.ChangeSetting | Attributes=none
+18. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.ChangeStat | Attributes=none
+19. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.ChartsHttpNotice | Attributes=none
+20. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.CheckOffer | Attributes=none
+21. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.Clear | Attributes=none
+22. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.CreateAlert | Attributes=none
+23. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.CreateBanMenu | Attributes=none
+24. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.CreateCommandMenu | Attributes=none
+25. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.CreateEmotesMenu | Attributes=none
+26. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.CreateLog | Attributes=none
+27. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.CreateMenu | Attributes=none
+28. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.CreatePollMenu | Attributes=none
+29. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.DeactivateClientCommand | Attributes=none
+30. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.Error | Attributes=none
+31. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.ExecuteAlert | Attributes=none
+32. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.ExecuteBroadcast | Attributes=none
+33. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.ExecuteClientCommand | Attributes=none
+34. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.ExecutePoll | Attributes=none
+35. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.FadeInIcon | Attributes=none
+36. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.FavoriteUGC | Attributes=none
+37. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.ForceBubbleChat | Attributes=none
+38. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.ForceChat | Attributes=none
+39. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.GetAnimationId | Attributes=none
+40. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.GetEmotes | Attributes=none
+41. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.GetLocalDate | Attributes=none
+42. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.GetPing | Attributes=none
+43. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.GlobalAnnouncement | Attributes=none
+44. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.Hint | Attributes=none
+45. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.InsertStat | Attributes=none
+46. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.JoinGroup | Attributes=none
+47. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.Message | Attributes=none
+48. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.Notice | Attributes=none
+49. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.PlaySoundInstance | Attributes=none
+50. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.PromptGamepass | Attributes=none
+51. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.PurchaseAccessory | Attributes=none
+52. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.RankChanged | Attributes=none
+53. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.RemovePermRank | Attributes=none
+54. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.RemoveStat | Attributes=none
+55. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.ReplicateEffect | Attributes=none
+56. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.ReplicationEffectClientCommand | Attributes=none
+57. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.ReplyToPrivateMessage | Attributes=none
+58. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.RequestCommand | Attributes=none
+59. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.RequestCommandModification | Attributes=none
+60. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.RequestCommandSilent | Attributes=none
+61. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.RestoreDefaultSettings | Attributes=none
+62. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.RetrieveAlertData | Attributes=none
+63. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.RetrieveBanland | Attributes=none
+64. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.RetrieveBroadcastData | Attributes=none
+65. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.RetrieveData | Attributes=none
+66. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.RetrieveGamepasses | Attributes=none
+67. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.RetrieveOfferStartTime | Attributes=none
+68. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.RetrievePollData | Attributes=none
+69. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.RetrieveRanksInfo | Attributes=none
+70. [RemoteFunction] ReplicatedStorage.HDAdminHDClient.Signals.RetrieveServerRanks | Attributes=none
+71. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.SetCameraSubject | Attributes=none
+72. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.SetCoreGuiEnabled | Attributes=none
+73. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.SetResetButtonCallbackEnabled | Attributes=none
+74. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.ShowBannedUser | Attributes=none
+75. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.ShowCommands | Attributes=none
+76. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.ShowPage | Attributes=none
+77. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.ShowWarning | Attributes=none
+78. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.SystemMessage | Attributes=none
+79. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.UndoCommand | Attributes=none
+80. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.UpdateBanland | Attributes=none
+81. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.UpdateIceBlock | Attributes=none
+82. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.UpdatePageBoostStatus | Attributes=none
+83. [RemoteEvent] ReplicatedStorage.HDAdminHDClient.Signals.ViewPlayer | Attributes=none
+84. [RemoteFunction] Workspace.Live.shortname_zen.AimScript.RemoteFunction | Attributes=none
+85. [RemoteFunction] StarterPlayer.StarterCharacterScripts.AimScript.RemoteFunction | Attributes=none
 
 BINDABLE INVENTORY (NO FUNCTIONS INVOKED)
-No client-visible bindables found.
+1. [BindableFunction] ReplicatedStorage.GetUI | Attributes=none
+2. [BindableEvent] ReplicatedStorage.Laser | Attributes=none
+3. [BindableEvent] ReplicatedStorage.HDAdminHDClient.Signals.EndDisco | Attributes=none
+4. [BindableEvent] ReplicatedStorage.HDAdminHDClient.Signals.Initialized | Attributes=none
+5. [BindableEvent] ReplicatedStorage.HDAdminHDClient.Signals.PlayerChatted | Attributes=none
+6. [BindableEvent] ReplicatedStorage.HDAdminHDClient.Signals.PlayerChattedIgnoreCommands | Attributes=none
+7. [BindableFunction] Workspace.Live.shortname_zen.Animate.PlayEmote | Attributes=none
 
 RELEVANT MODULE INVENTORY (SOURCE NOT READ)
-1. [ModuleScript] term=replicate | ReplicatedStorage.Overburn.World
-2. [ModuleScript] term=config | ReplicatedStorage.Overburn.Config
-3. [ModuleScript] term=tree | Players.shortname_zen.PlayerScripts.Overburn.Tree
-4. [ModuleScript] term=ore | Players.shortname_zen.PlayerScripts.Overburn.Store
-5. [ModuleScript] term=inventory | Players.shortname_zen.PlayerScripts.Overburn.Inventory
-6. [ModuleScript] term=data | Players.shortname_zen.PlayerScripts.Overburn.IconData
-7. [ModuleScript] term=coin | Players.shortname_zen.PlayerScripts.Overburn.ThunderCoin
-8. [ModuleScript] term=star | StarterPlayer.PlayerModule
-9. [ModuleScript] term=star | StarterPlayer.PlayerModule.Types
-10. [ModuleScript] term=data | StarterPlayer.PlayerModule.Types.PlayerModuleInternalData
-11. [ModuleScript] term=data | StarterPlayer.PlayerModule.Types.EngineInterfaceData
-12. [ModuleScript] term=data | StarterPlayer.PlayerModule.Types.ControlModuleData
-13. [ModuleScript] term=star | StarterPlayer.PlayerModule.InputSampler
-14. [ModuleScript] term=star | StarterPlayer.PlayerModule.CameraModule
-15. [ModuleScript] term=star | StarterPlayer.PlayerModule.CameraModule.VRCamera
-16. [ModuleScript] term=teleport | StarterPlayer.PlayerModule.CameraModule.VRCameraTeleportDetector
-17. [ModuleScript] term=controller | StarterPlayer.PlayerModule.CameraModule.ZoomController
-18. [ModuleScript] term=star | StarterPlayer.PlayerModule.CameraModule.ZoomController.Popper
-19. [ModuleScript] term=star | StarterPlayer.PlayerModule.CameraModule.VRBaseCamera
-20. [ModuleScript] term=star | StarterPlayer.PlayerModule.CameraModule.Poppercam
-21. [ModuleScript] term=star | StarterPlayer.PlayerModule.CameraModule.VehicleCamera
-22. [ModuleScript] term=ore | StarterPlayer.PlayerModule.CameraModule.VehicleCamera.VehicleCameraCore
-23. [ModuleScript] term=config | StarterPlayer.PlayerModule.CameraModule.VehicleCamera.VehicleCameraConfig
-24. [ModuleScript] term=star | StarterPlayer.PlayerModule.CameraModule.ClassicCamera
-25. [ModuleScript] term=star | StarterPlayer.PlayerModule.CameraModule.BaseCamera
-26. [ModuleScript] term=controller | StarterPlayer.PlayerModule.CameraModule.CameraToggleStateController
-27. [ModuleScript] term=star | StarterPlayer.PlayerModule.CameraModule.CameraUI
-28. [ModuleScript] term=star | StarterPlayer.PlayerModule.CameraModule.VRVehicleCamera
-29. [ModuleScript] term=star | StarterPlayer.PlayerModule.CameraModule.CameraUtils
-30. [ModuleScript] term=controller | StarterPlayer.PlayerModule.CameraModule.MouseLockController
-31. [ModuleScript] term=star | StarterPlayer.PlayerModule.CameraModule.OrbitalCamera
-32. [ModuleScript] term=star | StarterPlayer.PlayerModule.CameraModule.BaseOcclusion
-33. [ModuleScript] term=star | StarterPlayer.PlayerModule.CameraModule.LegacyCamera
-34. [ModuleScript] term=controller | StarterPlayer.PlayerModule.CameraModule.TransparencyController
-35. [ModuleScript] term=star | StarterPlayer.PlayerModule.CameraModule.CameraInput
-36. [ModuleScript] term=star | StarterPlayer.PlayerModule.CameraModule.Invisicam
-37. [ModuleScript] term=star | StarterPlayer.PlayerModule.CommonUtils
-38. [ModuleScript] term=star | StarterPlayer.PlayerModule.CommonUtils.EventBus
-39. [ModuleScript] term=star | StarterPlayer.PlayerModule.CommonUtils.FlagUtil
-40. [ModuleScript] term=star | StarterPlayer.PlayerModule.CommonUtils.CharacterUtil
-41. [ModuleScript] term=star | StarterPlayer.PlayerModule.CommonUtils.ConnectionUtil
-42. [ModuleScript] term=star | StarterPlayer.PlayerModule.CommonUtils.PlayerModuleEventBus
-43. [ModuleScript] term=star | StarterPlayer.PlayerModule.CommonUtils.VRFirstPersonState
-44. [ModuleScript] term=star | StarterPlayer.PlayerModule.CommonUtils.CameraWrapper
-45. [ModuleScript] term=star | StarterPlayer.PlayerModule.EngineInterface
-46. [ModuleScript] term=star | StarterPlayer.PlayerModule.PlayerModuleInternal
-47. [ModuleScript] term=star | StarterPlayer.PlayerModule.ServerAuthority
-48. [ModuleScript] term=star | StarterPlayer.PlayerModule.ControlModule
-49. [ModuleScript] term=star | StarterPlayer.PlayerModule.ControlModule.DynamicThumbstick
-50. [ModuleScript] term=star | StarterPlayer.PlayerModule.ControlModule.AbilitiesKeybindBar
-51. [ModuleScript] term=star | StarterPlayer.PlayerModule.ControlModule.ClickToMoveDisplay
-52. [ModuleScript] term=star | StarterPlayer.PlayerModule.ControlModule.InputReplication
-53. [ModuleScript] term=controller | StarterPlayer.PlayerModule.ControlModule.VehicleController
-54. [ModuleScript] term=controller | StarterPlayer.PlayerModule.ControlModule.ClickToMoveController
-55. [ModuleScript] term=star | StarterPlayer.PlayerModule.ControlModule.TouchJump
-56. [ModuleScript] term=star | StarterPlayer.PlayerModule.ControlModule.AbilitiesOverflowMenu
-57. [ModuleScript] term=star | StarterPlayer.PlayerModule.ControlModule.InputSlots
-58. [ModuleScript] term=star | StarterPlayer.PlayerModule.ControlModule.ClassicThumbstick
-59. [ModuleScript] term=controller | StarterPlayer.PlayerModule.ControlModule.ActionController
-60. [ModuleScript] term=star | StarterPlayer.PlayerModule.ControlModule.TouchAbilities
-61. [ModuleScript] term=star | StarterPlayer.PlayerModule.ControlModule.AvatarAbilitiesInterface
-62. [ModuleScript] term=star | StarterPlayer.PlayerModule.ControlModule.AbilityButton
-63. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Art
-64. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Engine
-65. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.UI
-66. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Sfx
-67. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Cursor
-68. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Menus
-69. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Hud
-70. [ModuleScript] term=tree | StarterPlayer.StarterPlayerScripts.Overburn.Tree
-71. [ModuleScript] term=ore | StarterPlayer.StarterPlayerScripts.Overburn.Store
-72. [ModuleScript] term=inventory | StarterPlayer.StarterPlayerScripts.Overburn.Inventory
-73. [ModuleScript] term=data | StarterPlayer.StarterPlayerScripts.Overburn.IconData
-74. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.LikeBar
-75. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Extras
-76. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Music
-77. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Reveal
-78. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Admin
-79. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Loading
-80. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Touch
-81. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.AbilityIcons
-82. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Pad
-83. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.CursorArt
-84. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Events
-85. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Trails
-86. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Bubbles
-87. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Held
-88. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Spin
-89. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.CodeChest
-90. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Melt
-91. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Dragon
-92. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.DragonArt
-93. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Juice
-94. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.DragonPics
-95. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.Luck
-96. [ModuleScript] term=coin | StarterPlayer.StarterPlayerScripts.Overburn.ThunderCoin
-97. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Overburn.GolemArt
-98. [ModuleScrip
+1. [ModuleScript] term=replicate | ReplicatedStorage.Grabs
+2. [ModuleScript] term=replicate | ReplicatedStorage.Packet
+3. [ModuleScript] term=replicate | ReplicatedStorage.Packet.Signal
+4. [ModuleScript] term=replicate | ReplicatedStorage.Packet.Task
+5. [ModuleScript] term=replicate | ReplicatedStorage.Packet.Types
+6. [ModuleScript] term=replicate | ReplicatedStorage.Packet.Types.Characters
+7. [ModuleScript] term=replicate | ReplicatedStorage.Packet.Types.Static1
+8. [ModuleScript] term=replicate | ReplicatedStorage.Packet.Types.Static2
+9. [ModuleScript] term=replicate | ReplicatedStorage.Packet.Types.Static3
+10. [ModuleScript] term=replicate | ReplicatedStorage.Packet.Types.Enums
+11. [ModuleScript] term=profile | ReplicatedStorage.ProfileService
+12. [ModuleScript] term=replicate | ReplicatedStorage.RaycastHitboxV4
+13. [ModuleScript] term=replicate | ReplicatedStorage.RaycastHitboxV4.HitboxCaster
+14. [ModuleScript] term=replicate | ReplicatedStorage.RaycastHitboxV4.VisualizerCache
+15. [ModuleScript] term=replicate | ReplicatedStorage.RaycastHitboxV4.GoodSignal
+16. [ModuleScript] term=replicate | ReplicatedStorage.RaycastHitboxV4.Solvers.Attachment
+17. [ModuleScript] term=replicate | ReplicatedStorage.RaycastHitboxV4.Solvers.LinkAttachments
+18. [ModuleScript] term=replicate | ReplicatedStorage.RaycastHitboxV4.Solvers.Vector3
+19. [ModuleScript] term=replicate | ReplicatedStorage.RaycastHitboxV4.Solvers.Bone
+20. [ModuleScript] term=replicate | ReplicatedStorage.Styles
+21. [ModuleScript] term=replicate | ReplicatedStorage.Zone
+22. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminSetup
+23. [ModuleScript] term=config | ReplicatedStorage.Flying.Config
+24. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.ChatHandler
+25. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.ClientAPI
+26. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.ClientCommands
+27. [ModuleScript] term=ore | ReplicatedStorage.HDAdminHDClient.Modules.ClientCoreFunctions
+28. [ModuleScript] term=network | ReplicatedStorage.HDAdminHDClient.Modules.ClientNetwork
+29. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.CmdBar
+30. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.FlyCommand
+31. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.GUIs
+32. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageAbout
+33. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageAbout.Credits
+34. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageAbout.Updates
+35. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageBooster
+36. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageCommands
+37. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageModeration
+38. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageSettings
+39. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.GUIs.RedNotices
+40. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.GUIs.ScreenAdapter
+41. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.GUIs.TopbarIcons
+42. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.InputHandler
+43. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.Messages
+44. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.Notices
+45. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.Modules.CustomClientCommands
+46. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.SharedModules.BundleUtility
+47. [ModuleScript] term=ore | ReplicatedStorage.HDAdminHDClient.SharedModules.CoreNotices
+48. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.SharedModules.Demojify
+49. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.SharedModules.Emotes
+50. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.SharedModules.Events
+51. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.SharedModules.MainFramework
+52. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.SharedModules.MainFramework.MainVariables
+53. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.SharedModules.MainFramework.Reference
+54. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.SharedModules.MainFramework.Warnings
+55. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.SharedModules.SharedAPI
+56. [ModuleScript] term=ore | ReplicatedStorage.HDAdminHDClient.SharedModules.SharedCoreFunctions
+57. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.SharedModules.Signal
+58. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.SharedModules.TextChatUtility
+59. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.SharedModules.VERSION
+60. [ModuleScript] term=replicate | ReplicatedStorage.HDAdminHDClient.SharedModules.VerifyUtil
+61. [ModuleScript] term=replicate | Players.shortname_zen.PlayerScripts.Replicate.CameraShake
+62. [ModuleScript] term=replicate | Players.shortname_zen.PlayerScripts.Replicate.Bezier
+63. [ModuleScript] term=replicate | Players.shortname_zen.PlayerScripts.Replicate.bld
+64. [ModuleScript] term=replicate | Players.shortname_zen.PlayerScripts.Replicate.Crater
+65. [ModuleScript] term=replicate | Players.shortname_zen.PlayerScripts.Replicate.Laser
+66. [ModuleScript] term=replicate | Players.shortname_zen.PlayerScripts.Replicate.Camera
+67. [ModuleScript] term=replicate | Players.shortname_zen.PlayerScripts.Replicate.Camera.CameraShaker
+68. [ModuleScript] term=replicate | Players.shortname_zen.PlayerScripts.Replicate.Camera.CameraShaker.CameraShakeInstance
+69. [ModuleScript] term=replicate | Players.shortname_zen.PlayerScripts.Replicate.Camera.CameraShaker.CameraShakePresets
+70. [ModuleScript] term=controller | Players.shortname_zen.PlayerScripts.PlayerModule.ControlModule.BaseCharacterController
+71. [ModuleScript] term=controller | Players.shortname_zen.PlayerScripts.PlayerModule.ControlModule.VehicleController
+72. [ModuleScript] term=controller | Players.shortname_zen.PlayerScripts.PlayerModule.ControlModule.ClickToMoveController
+73. [ModuleScript] term=controller | Players.shortname_zen.PlayerScripts.PlayerModule.CameraModule.ZoomController
+74. [ModuleScript] term=controller | Players.shortname_zen.PlayerScripts.PlayerModule.CameraModule.ZoomController.Popper
+75. [ModuleScript] term=controller | Players.shortname_zen.PlayerScripts.PlayerModule.CameraModule.TransparencyController
+76. [ModuleScript] term=config | Players.shortname_zen.PlayerScripts
 [REPORT TRUNCATED — SIZE SAFETY LIMIT]
