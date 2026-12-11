@@ -1,42 +1,24 @@
 SHORTNAME HUB — OBSERVER CONSOLE
 
-Captured: 2026-12-05 22:56:22 UTC
+Captured: 2026-12-11 05:15:25 UTC
 
-Game: Ugc | PlaceId: 76911729991355 | UniverseId: 9965411707
+Game: Ugc | PlaceId: 80334177393114 | UniverseId: 10776973448
 
 Player: shortname_zen
 
 ========== REMOTE CALLS ==========
 SHORTNAME HUB REMOTE OBSERVATION
-Place: 76911729991355 | Ugc
+Place: 80334177393114 | Ugc
 Scope: outgoing calls made by this client only
-Total captured: 9 | Stored: 9 | Dropped: 0
+Total captured: 0 | Stored: 0 | Dropped: 0
 
-[16:55:49] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
-Args: {"1":"UpgradeUpgradeMax","3":"FasterDarkMagic","2":"DarkMagic"}
-[16:55:47] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
-Args: {"1":"UpgradeUpgradeMax","3":"MoreSpookyOof","2":"DarkMagic"}
-[16:55:46] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
-Args: {"1":"UpgradeUpgradeMax","3":"MoreDarkMagic","2":"DarkMagic"}
-[16:55:42] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
-Args: {"1":"DepositWitchPot","2":"WerewolfHair"}
-[16:55:42] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
-Args: {"1":"DepositWitchPot","2":"SpiderLegs"}
-[16:55:39] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
-Args: {"1":"UpgradeItemGenerator","3":"true","2":"Eyeballs"}
-[16:55:37] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
-Args: {"1":"UpgradeItemGenerator","3":"true","2":"WerewolfHair"}
-[16:55:36] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
-Args: {"1":"UpgradeItemGenerator","3":"true","2":"SpiderLegs"}
-[16:55:33] CLIENT RemoteEvent.FireServer | ReplicatedStorage.__Net.MainRemote
-Args: {"1":"UpgradeItemGenerator","3":"true","2":"SpiderLegs"}
 
 ========== LIVE CHANGES ==========
 SHORTNAME HUB - UNIVERSAL LIVE CHANGE OBSERVATION
 Mode: PASSIVE / READ-ONLY
 Game: Ugc
-PlaceId: 76911729991355
-UniverseId: 9965411707
+PlaceId: 80334177393114
+UniverseId: 10776973448
 Player: shortname_zen
 Watched properties: 0
 Recorded changes: 0
