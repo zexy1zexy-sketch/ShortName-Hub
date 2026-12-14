@@ -1622,6 +1622,8 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
  local CodeFolder = MakeFolder("AUTO USE CODES", GamePage)
  Label(CodeFolder, "Automatically submits the current active codes through the game's Shop > Codes interface.", 10, 30, Grey).TextWrapped = true
  local CodesToRedeem = {
+ "XMASPART1ISHERE",
+ "MINIONSAREBACK",
  "WINTERISCOMING",
  "BLESSINGSTONES",
  "ARIGATOGOZAIMASU",
