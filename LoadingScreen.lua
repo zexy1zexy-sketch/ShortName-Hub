@@ -35,18 +35,18 @@ function LoadingScreen.Start()
     local Background = Instance.new("Frame")
     Background.Size = UDim2.fromScale(1, 1)
     Background.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-    Background.BackgroundTransparency = 0.22
+    Background.BackgroundTransparency = 0.16
     Background.BorderSizePixel = 0
     Background.Parent = ScreenGui
 
     local Card = Instance.new("Frame")
     Card.AnchorPoint = Vector2.new(0.5, 0.5)
     Card.Position = UDim2.fromScale(0.5, 0.5)
-    Card.Size = UDim2.fromOffset(360, 142)
+    Card.Size = UDim2.fromOffset(360, 150)
     Card.BackgroundColor3 = Color3.fromRGB(20, 19, 29)
     Card.BorderSizePixel = 0
     Card.Parent = Background
-    Instance.new("UICorner", Card).CornerRadius = UDim.new(0, 3)
+    Instance.new("UICorner", Card).CornerRadius = UDim.new(0, 10)
     local CardStroke = Instance.new("UIStroke")
     CardStroke.Color = Color3.fromRGB(142, 77, 230)
     CardStroke.Transparency = 0
@@ -77,22 +77,22 @@ function LoadingScreen.Start()
     Subtitle.Parent = Card
 
     local Track = Instance.new("Frame")
-    Track.Position = UDim2.fromOffset(20, 94)
+    Track.Position = UDim2.fromOffset(20, 98)
     Track.Size = UDim2.new(1, -40, 0, 5)
     Track.BackgroundColor3 = Color3.fromRGB(27, 26, 38)
     Track.BorderSizePixel = 0
     Track.Parent = Card
-    Instance.new("UICorner", Track).CornerRadius = UDim.new(0, 2)
+    Instance.new("UICorner", Track).CornerRadius = UDim.new(0, 4)
 
     local Fill = Instance.new("Frame")
     Fill.Size = UDim2.fromScale(0, 1)
     Fill.BackgroundColor3 = Purple
     Fill.BorderSizePixel = 0
     Fill.Parent = Track
-    Instance.new("UICorner", Fill).CornerRadius = UDim.new(0, 2)
+    Instance.new("UICorner", Fill).CornerRadius = UDim.new(0, 4)
 
     local Percentage = Instance.new("TextLabel")
-    Percentage.Position = UDim2.fromOffset(20, 106)
+    Percentage.Position = UDim2.fromOffset(20, 110)
     Percentage.Size = UDim2.new(1, -40, 0, 18)
     Percentage.BackgroundTransparency = 1
     Percentage.Text = "0%"
