@@ -4,12 +4,12 @@
 local Theme = {}
 
 Theme.Base = {
-    Dark = Color3.fromRGB(12, 12, 17),
-    Panel = Color3.fromRGB(23, 23, 31),
-    Button = Color3.fromRGB(31, 31, 42),
-    Border = Color3.fromRGB(54, 48, 70),
-    Text = Color3.fromRGB(240, 240, 248),
-    Muted = Color3.fromRGB(155, 155, 175),
+    Dark = Color3.fromRGB(12, 11, 18),
+    Panel = Color3.fromRGB(20, 19, 29),
+    Button = Color3.fromRGB(27, 26, 38),
+    Border = Color3.fromRGB(66, 43, 91),
+    Text = Color3.fromRGB(235, 232, 244),
+    Muted = Color3.fromRGB(151, 147, 166),
 }
 
 function Theme.Build(accent)
