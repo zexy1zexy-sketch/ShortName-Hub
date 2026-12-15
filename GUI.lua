@@ -37,6 +37,10 @@ local function BuildUpdatesPage(page, config, accent, buttonDark, border, white,
  label(page, "CHANGELOG - v" .. currentVersion, 12, 25, accent.Light).Font = Enum.Font.GothamBold
  local updateItems = {
  {
+ "v1.5.0 - PULSE-inspired full interface redesign | Dec 14",
+ "Rebuilt the main navigation as a compact horizontal, horizontally scrollable tab strip. Applied the dark charcoal and purple visual system across the hub, feature panels, settings, key verification, loading screen, and startup diagnostics. Updated rounded control styling, active-tab indicators, and responsive content sizing while preserving existing modules and permissions.",
+ },
+ {
  "v1.4.4 - Noob Incremental event and capsule tools | Dec 3",
  "Added a read-only capsule odds viewer using the game's Capsules data, event navigation for Halloween and Thanksgiving destinations, and corrected the third Halloween house teleport label and route.",
  },
