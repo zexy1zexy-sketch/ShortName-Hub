@@ -1,6 +1,6 @@
 SHORTNAME HUB — OBSERVER CONSOLE
 
-Captured: 2026-12-11 20:54:22 UTC
+Captured: 2026-12-15 05:41:15 UTC
 
 Game: Ugc | PlaceId: 130960021905304 | UniverseId: 10372466625
 
@@ -10,248 +10,248 @@ Player: shortname_zen
 SHORTNAME HUB REMOTE OBSERVATION
 Place: 130960021905304 | Ugc
 Scope: outgoing calls made by this client only
-Total captured: 494 | Stored: 120 | Dropped: 374
+Total captured: 537 | Stored: 120 | Dropped: 417
 
-[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.30677746009880286"}
-[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.30685411517689404"}
-[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.30690604285978473"}
-[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.2552062178629274"}
-[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.2551814856293124"}
-[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.25514825290414384"}
-[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.25505539375785286"}
-[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.2549317698459679"}
-[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.2547383036449168"}
-[14:54:22] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.25457006803790544"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.2543157115085839"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.2541869383816022"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.25400025271026927"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.25394526175732024"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.2538867616051508"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.2538708127703594"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.25388700791971913"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.2540192811175649"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.2541298201650184"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.25429147769039967"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.25456640345994813"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.2547868078655222"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3357625781869552"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.33581658629017996"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.33588521056213594"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.335948122850226"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560146045865"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3358677228960865"}
-[14:54:21] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.33564509592768205"}
-[14:54:20] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3354076525288331"}
-[14:54:20] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.33495652317153674"}
-[14:54:20] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3346264341518274"}
-[14:54:20] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.33436263629909313"}
-[14:54:20] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3342473565628161"}
-[14:54:20] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3341835666397916"}
-[14:54:20] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3341900969972587"}
-[14:54:20] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3343629833441301"}
-[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.33459892055606005"}
-[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.33471591826287184"}
-[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3349857757909949"}
-[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.33529999990161824"}
-[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3355009484277426"}
-[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3357030157841318"}
-[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.33582574030687984"}
-[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.33594038895205175"}
-[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359259629202489"}
-[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.33584673152457684"}
-[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3357491946881345"}
-[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.33553607720321105"}
-[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.335238837587048"}
-[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3350130090798729"}
-[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3347302435519282"}
-[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.33451104919439645"}
-[14:54:19] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3342691565093409"}
-[14:54:18] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3341724934587959"}
-[14:54:18] CLIENT RemoteFunction.InvokeServer | Players.shortname_zen.ClanRemote
+[23:41:13] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3901513727819911"}
+[23:41:13] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.39018688377928484"}
+[23:41:13] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.39024137580091595"}
+[23:41:13] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.4063052407772701"}
+[23:41:13] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.4063861241952658"}
+[23:41:13] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.40645276672002806"}
+[23:41:13] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.40654303242827605"}
+[23:41:13] CLIENT RemoteFunction.InvokeServer | Players.shortname_zen.ClanRemote
 Args: {"1":"GetStatus"}
-[14:54:18] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.33425006971648835"}
-[14:54:18] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3344799083541514"}
-[14:54:18] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3346572610505741"}
-[14:54:18] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.33501736390551495"}
-[14:54:18] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3353301397053058"}
-[14:54:18] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.335450165540805"}
-[14:54:18] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3356525765190741"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.33582574030687984"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.33592466868462384"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:17] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:16] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:16] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:16] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:16] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:16] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:16] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.3359560461716476"}
-[14:54:16] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.15066760194003612"}
-[14:54:16] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.15066760194003612"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.15066760194003612"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.15066760194003612"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.15066760194003612"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.15066760194003612"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.15066760194003612"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.15066760194003612"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.15066760194003612"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.15066760194003612"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.15066760194003612"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.15066760194003612"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.15066760194003612"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.16076923772139048"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.1805560434460666"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.2252058598923293"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.2556066989933468"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.27269848844195765"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.2860374399580182"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.29313908233048747"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.09096119985970771"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.09089832542954297"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0908548656729143"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.09077580212583092"}
-[14:54:15] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.09067666675811036"}
-[14:54:14] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0906267889361928"}
-[14:54:14] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.09055109358251866"}
-[14:54:14] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.0905218270464195"}
-[14:54:14] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.1593165403186379"}
-[14:54:14] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
-Args: {"1":"-0.1649876378665577"}
+[23:41:13] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.4066126322152184"}
+[23:41:13] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.4066560155153367"}
+[23:41:13] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.40669589512026844"}
+[23:41:13] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.40671912879416844"}
+[23:41:13] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.40674690567035726"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.4067514486490213"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.4067465487224104"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.4067213353562932"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.4085063533533453"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.4114122152550191"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.4132815477648038"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.415557085973599"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.4201685413346784"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.4230736610934403"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.4253921384083581"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.4276464354306116"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.42803490626458107"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.42467261718788063"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.40953797332137154"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3910651888525684"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.32875786004116764"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3135951833525223"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.06607714553115329"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.06607153044177362"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.06606342888697007"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.06605823194718878"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.06605074268222706"}
+[23:41:12] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.06604385076969288"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.06603719033282908"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.066028946926244"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.06602751329077487"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.06602389186845026"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.06602203262309883"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.06602017337797597"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.06601959096388811"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.06601962083127667"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.06602077072578169"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.0660230854487517"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.06602646046481377"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.06603132885214165"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.06603672738777495"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.08552865346375957"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.09641607359326825"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.1265027313875094"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.1555716007701508"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.1880608066324416"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.20848788294928292"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.22339325083845232"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.23122209690284826"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.24070179382320384"}
+[23:41:11] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.25133575352346027"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.26336593875409225"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.27030290427105075"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.277372433232043"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.29200205645767424"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3032248188122332"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3257514678334742"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3457835094760112"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.3874501224211469"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.43365683295522184"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.44453767884919515"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.4513909349239091"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.1932537283963303"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19325485199875297"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19325345508767022"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19324615167833553"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19323953154916326"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19323125639975783"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19321305111823037"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19318915203975082"}
+[23:41:10] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19316687771333174"}
+[23:41:09] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19314250816267456"}
+[23:41:09] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19309958463222723"}
+[23:41:09] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19307011382115596"}
+[23:41:09] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19305430806199095"}
+[23:41:09] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.1930242909189407"}
+[23:41:09] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19300242725337183"}
+[23:41:09] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19297515853473396"}
+[23:41:09] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19295621020111067"}
+[23:41:09] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.1929341798148769"}
+[23:41:09] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19291509498766982"}
+[23:41:09] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.1928923663721966"}
+[23:41:09] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19287185452861957"}
+[23:41:09] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19285413637014998"}
+[23:41:09] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19284051757022055"}
+[23:41:09] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19282910027644873"}
+[23:41:09] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19282170637770468"}
+[23:41:09] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19281891279245655"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19282108389390334"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19282620040934462"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19283310847242674"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.1928483669744539"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.1928654778064273"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19287662189277982"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19289837874162422"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19292248902127085"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19295034959289648"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19297991081210364"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19301061093391875"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19303954999089423"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.1930686410442232"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19309914431489253"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.1931263681441532"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.1931413542179848"}
+[23:41:08] CLIENT RemoteFunction.InvokeServer | Players.shortname_zen.ClanRemote
+Args: {"1":"GetStatus"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19316797092954152"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19319048819874984"}
+[23:41:08] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19320504931775714"}
+[23:41:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.1932166648386794"}
+[23:41:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19322718715689138"}
+[23:41:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19323622148779313"}
+[23:41:07] CLIENT RemoteEvent.FireServer | ReplicatedStorage.ArmAimRemote
+Args: {"1":"-0.19325155711126757"}
 
 ========== LIVE CHANGES ==========
 SHORTNAME HUB - UNIVERSAL LIVE CHANGE OBSERVATION
@@ -261,34 +261,11 @@ PlaceId: 130960021905304
 UniverseId: 10372466625
 Player: shortname_zen
 Watched properties: 350
-Recorded changes: 24
-Status: RUNNING
+Recorded changes: 0
+Status: STOPPED
 ----------------------------------------
 RECENT CHANGES (OLDEST FIRST)
-1. 14:53:57 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:47 -> 20:12:46
-2. 14:53:58 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:46 -> 20:12:45
-3. 14:53:59 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:45 -> 20:12:44
-4. 14:54:00 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:44 -> 20:12:43
-5. 14:54:01 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:43 -> 20:12:42
-6. 14:54:03 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:42 -> 20:12:40
-7. 14:54:04 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:40 -> 20:12:39
-8. 14:54:05 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:39 -> 20:12:38
-9. 14:54:06 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:38 -> 20:12:37
-10. 14:54:07 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:37 -> 20:12:36
-11. 14:54:08 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:36 -> 20:12:35
-12. 14:54:09 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:35 -> 20:12:34
-13. 14:54:10 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:34 -> 20:12:33
-14. 14:54:11 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:33 -> 20:12:32
-15. 14:54:12 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:32 -> 20:12:31
-16. 14:54:13 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:31 -> 20:12:30
-17. 14:54:14 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:30 -> 20:12:29
-18. 14:54:15 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:29 -> 20:12:28
-19. 14:54:16 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:28 -> 20:12:27
-20. 14:54:17 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:27 -> 20:12:26
-21. 14:54:18 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:26 -> 20:12:25
-22. 14:54:19 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:25 -> 20:12:24
-23. 14:54:21 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:24 -> 20:12:22
-24. 14:54:22 [TextLabel] Players.shortname_zen.PlayerGui.ScreenGui.Menus.REWARDS.List.28.CoreCell.Title | Text: 20:12:22 -> 20:12:21
+No changes captured yet.
 
 Privacy/safety: TextBox, chat, message, input, password, token, secret, and email paths are excluded.
 This observer does not inspect server-only objects, script source, remote traffic, or remote arguments.
@@ -296,9 +273,9 @@ This observer does not inspect server-only objects, script source, remote traffi
 ========== OBJECT SCAN ==========
 SHORTNAME HUB - UNIVERSAL GAME OBJECT SCAN REPORT
 Results: 500
-Objects inspected: 41767
-Remote objects found: 121
-Script/module objects found: 279
+Objects inspected: 39834
+Remote objects found: 99
+Script/module objects found: 142
 Scan limit: 50000
 ----------------------------------------
 1. [admin] (REMOTE EVENT) ReplicatedStorage.HDAdminHDClient.Signals.ViewPlayer
@@ -388,419 +365,419 @@ Scan limit: 50000
 85. [remote] (BINDABLE FUNCTION) ReplicatedStorage.GetUI
 86. [remote] (REMOTE EVENT) ReplicatedStorage.Flying.Events.BindFly
 87. [remote] (REMOTE EVENT) ReplicatedStorage.Packet.RemoteEvent
-88. [remote] (BINDABLE FUNCTION) Workspace.Live.Natality_day2015.Animate.PlayEmote
-89. [remote] (REMOTE FUNCTION) Workspace.Live.Natality_day2015.AimScript.RemoteFunction
-90. [remote] (BINDABLE FUNCTION) DHprO102.Animate.PlayEmote
-91. [remote] (REMOTE FUNCTION) DHprO102.AimScript.RemoteFunction
-92. [remote] (BINDABLE FUNCTION) Workspace.Live.Finniehartlboy126.Animate.PlayEmote
-93. [remote] (REMOTE FUNCTION) Workspace.Live.Finniehartlboy126.AimScript.RemoteFunction
-94. [remote] (BINDABLE FUNCTION) Workspace.Live.samw5555ssss.Animate.PlayEmote
-95. [remote] (REMOTE FUNCTION) Workspace.Live.samw5555ssss.AimScript.RemoteFunction
-96. [remote] (BINDABLE FUNCTION) Workspace.Live.Foodisgood1717.Animate.PlayEmote
-97. [remote] (REMOTE FUNCTION) Workspace.Live.Foodisgood1717.AimScript.RemoteFunction
-98. [remote] (BINDABLE FUNCTION) Workspace.Live.hacker191839.Animate.PlayEmote
-99. [remote] (REMOTE FUNCTION) Workspace.Live.hacker191839.AimScript.RemoteFunction
-100. [money] (BINDABLE FUNCTION) Workspace.Live.bigboymoney662.Animate.PlayEmote
-101. [money] (REMOTE FUNCTION) Workspace.Live.bigboymoney662.AimScript.RemoteFunction
-102. [remote] (BINDABLE FUNCTION) Workspace.Live.Nikinecole.Animate.PlayEmote
-103. [remote] (REMOTE FUNCTION) Workspace.Live.Nikinecole.AimScript.RemoteFunction
-104. [remote] (BINDABLE FUNCTION) Dante_13y.Animate.PlayEmote
-105. [remote] (REMOTE FUNCTION) Dante_13y.AimScript.RemoteFunction
-106. [remote] (BINDABLE FUNCTION) Workspace.Live.eliaslopez10.Animate.PlayEmote
-107. [remote] (REMOTE FUNCTION) Workspace.Live.eliaslopez10.AimScript.RemoteFunction
-108. [remote] (BINDABLE FUNCTION) Workspace.Live.shortname_zen.Animate.PlayEmote
-109. [remote] (REMOTE FUNCTION) Workspace.Live.shortname_zen.AimScript.RemoteFunction
-110. [remote] (BINDABLE FUNCTION) Workspace.Live.la_potaxie088.Animate.PlayEmote
-111. [remote] (REMOTE FUNCTION) Workspace.Live.la_potaxie088.AimScript.RemoteFunction
-112. [roll] (BINDABLE FUNCTION) Workspace.Live.Eggroll830.Animate.PlayEmote
-113. [roll] (REMOTE FUNCTION) Workspace.Live.Eggroll830.AimScript.RemoteFunction
-114. [remote] (BINDABLE FUNCTION) Workspace.Live.TECHNOBLANDNEVERDIES.Animate.PlayEmote
-115. [remote] (REMOTE FUNCTION) Workspace.Live.TECHNOBLANDNEVERDIES.AimScript.RemoteFunction
-116. [remote] (BINDABLE FUNCTION) Workspace.Live.Maeryyaaa3.Animate.PlayEmote
-117. [remote] (REMOTE FUNCTION) Workspace.Live.Maeryyaaa3.AimScript.RemoteFunction
-118. [remote] (BINDABLE FUNCTION) Workspace.Live.D3ltA811.Animate.PlayEmote
-119. [remote] (REMOTE FUNCTION) Workspace.Live.D3ltA811.AimScript.RemoteFunction
-120. [remote] (BINDABLE FUNCTION) Workspace.Live.Gggggggugugigig.Animate.PlayEmote
-121. [remote] (REMOTE FUNCTION) Workspace.Live.Gggggggugugigig.AimScript.RemoteFunction
-122. [admin] (LOCAL SCRIPT) Players.shortname_zen.PlayerGui.HDAdminInterface.MainFrame.Pages.Boost.Buy.Banner.Buttons.Unlock.UIStroke.UIGradient.LocalScript
-123. [admin] (LOCAL SCRIPT) Players.shortname_zen.PlayerGui.HDAdminInterface.LocalScripts.HideGUIs
-124. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Packages.Janitor
-125. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Packages.GoodSignal
-126. [ult] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Features.Themes.Default
-127. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Features.Themes.Classic
-128. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Features.Themes
-129. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Features.Overflow
-130. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Features.Gamepad
-131. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Widget
-132. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Selection
-133. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Notice
-134. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Menu
-135. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Indicator
-136. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Dropdown
-137. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Container
-138. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Caption
-139. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.VERSION
-140. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Utility
-141. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Types
-142. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Reference
-143. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Attribute
-144. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon
-145. [admin] (LOCAL SCRIPT) ReplicatedStorage.HDAdminHDClient.StarterKit.HDAdminInterface.MainFrame.Pages.Boost.Buy.Banner.Buttons.Unlock.UIStroke.UIGradient.LocalScript
-146. [admin] (LOCAL SCRIPT) ReplicatedStorage.HDAdminHDClient.StarterKit.HDAdminInterface.MainFrame.Pages.About.Soon.Info.LinkFrame.TextBox.LocalScript
-147. [admin] (LOCAL SCRIPT) ReplicatedStorage.HDAdminHDClient.StarterKit.HDAdminInterface.LocalScripts.HideGUIs
-148. [admin] (LOCAL SCRIPT) ReplicatedStorage.HDAdminHDClient.StarterKit.HDAdminStarterCharacter
-149. [admin] (SCRIPT) ReplicatedStorage.HDAdminHDClient.StarterKit.HDAdminStartup
-150. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.VerifyUtil
-151. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.VERSION
-152. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.TextChatUtility
-153. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.Signal
-154. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.SharedCoreFunctions
-155. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.SharedAPI
-156. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.MainFramework.Warnings
-157. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.MainFramework.Reference
-158. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.MainFramework.MainVariables
-159. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.MainFramework
-160. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.Events
-161. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.Emotes
-162. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.Demojify
-163. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.CoreNotices
-164. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.BundleUtility
-165. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.CustomClientCommands
-166. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.Notices
-167. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.Messages
-168. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.InputHandler
-169. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.TopbarIcons
-170. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.ScreenAdapter
-171. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.RedNotices
-172. [settings] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageSettings
-173. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageModeration
-174. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageCommands
-175. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageBooster
-176. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageAbout.Updates
-177. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageAbout.Credits
-178. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageAbout
-179. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs
-180. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.FlyCommand
-181. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.CmdBar
-182. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.ClientNetwork
-183. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.ClientCoreFunctions
-184. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.ClientCommands
-185. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.ClientAPI
-186. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.ChatHandler
-187. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminSetup
-188. [zone] (MODULE SCRIPT) ReplicatedStorage.Zone
-189. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.Solvers.Bone
-190. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.Solvers.Vector3
-191. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.Solvers.LinkAttachments
-192. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.Solvers.Attachment
-193. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.GoodSignal
-194. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.VisualizerCache
-195. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.HitboxCaster
-196. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4
-197. [health] (SCRIPT) Workspace.Live.Natality_day2015.Health
-198. [admin] (LOCAL SCRIPT) Workspace.Live.Natality_day2015.HDAdminStarterCharacter
-199. [combat] (MODULE SCRIPT) Workspace.Live.Natality_day2015.Combat.Modules.LockOn
-200. [combat] (MODULE SCRIPT) Workspace.Live.Natality_day2015.Combat.Modules.CameraShake
-201. [combat] (MODULE SCRIPT) Workspace.Live.Natality_day2015.Combat.Modules.SmoothShiftLock.Dependencies.Signal
-202. [combat] (MODULE SCRIPT) Workspace.Live.Natality_day2015.Combat.Modules.SmoothShiftLock.Dependencies.Spring
-203. [combat] (MODULE SCRIPT) Workspace.Live.Natality_day2015.Combat.Modules.SmoothShiftLock.Dependencies.Maid
-204. [combat] (MODULE SCRIPT) Workspace.Live.Natality_day2015.Combat.Modules.SmoothShiftLock.Constants
-205. [combat] (MODULE SCRIPT) Workspace.Live.Natality_day2015.Combat.Modules.SmoothShiftLock
-206. [combat] (LOCAL SCRIPT) Workspace.Live.Natality_day2015.Combat
-207. [ragdoll] (SCRIPT) Workspace.Live.Natality_day2015.Ragdoll
-208. [health] (SCRIPT) DHprO102.Health
-209. [admin] (LOCAL SCRIPT) DHprO102.HDAdminStarterCharacter
-210. [combat] (MODULE SCRIPT) DHprO102.Combat.Modules.LockOn
-211. [combat] (MODULE SCRIPT) DHprO102.Combat.Modules.CameraShake
-212. [combat] (MODULE SCRIPT) DHprO102.Combat.Modules.SmoothShiftLock.Dependencies.Signal
-213. [combat] (MODULE SCRIPT) DHprO102.Combat.Modules.SmoothShiftLock.Dependencies.Spring
-214. [combat] (MODULE SCRIPT) DHprO102.Combat.Modules.SmoothShiftLock.Dependencies.Maid
-215. [combat] (MODULE SCRIPT) DHprO102.Combat.Modules.SmoothShiftLock.Constants
-216. [combat] (MODULE SCRIPT) DHprO102.Combat.Modules.SmoothShiftLock
-217. [combat] (LOCAL SCRIPT) DHprO102.Combat
-218. [ragdoll] (SCRIPT) DHprO102.Ragdoll
-219. [health] (SCRIPT) Workspace.Live.Finniehartlboy126.Health
-220. [admin] (LOCAL SCRIPT) Workspace.Live.Finniehartlboy126.HDAdminStarterCharacter
-221. [combat] (MODULE SCRIPT) Workspace.Live.Finniehartlboy126.Combat.Modules.LockOn
-222. [combat] (MODULE SCRIPT) Workspace.Live.Finniehartlboy126.Combat.Modules.CameraShake
-223. [combat] (MODULE SCRIPT) Workspace.Live.Finniehartlboy126.Combat.Modules.SmoothShiftLock.Dependencies.Signal
-224. [combat] (MODULE SCRIPT) Workspace.Live.Finniehartlboy126.Combat.Modules.SmoothShiftLock.Dependencies.Spring
-225. [combat] (MODULE SCRIPT) Workspace.Live.Finniehartlboy126.Combat.Modules.SmoothShiftLock.Dependencies.Maid
-226. [combat] (MODULE SCRIPT) Workspace.Live.Finniehartlboy126.Combat.Modules.SmoothShiftLock.Constants
-227. [combat] (MODULE SCRIPT) Workspace.Live.Finniehartlboy126.Combat.Modules.SmoothShiftLock
-228. [combat] (LOCAL SCRIPT) Workspace.Live.Finniehartlboy126.Combat
-229. [ragdoll] (SCRIPT) Workspace.Live.Finniehartlboy126.Ragdoll
-230. [health] (SCRIPT) Workspace.Live.samw5555ssss.Health
-231. [admin] (LOCAL SCRIPT) Workspace.Live.samw5555ssss.HDAdminStarterCharacter
-232. [combat] (MODULE SCRIPT) Workspace.Live.samw5555ssss.Combat.Modules.LockOn
-233. [combat] (MODULE SCRIPT) Workspace.Live.samw5555ssss.Combat.Modules.CameraShake
-234. [combat] (MODULE SCRIPT) Workspace.Live.samw5555ssss.Combat.Modules.SmoothShiftLock.Dependencies.Signal
-235. [combat] (MODULE SCRIPT) Workspace.Live.samw5555ssss.Combat.Modules.SmoothShiftLock.Dependencies.Spring
-236. [combat] (MODULE SCRIPT) Workspace.Live.samw5555ssss.Combat.Modules.SmoothShiftLock.Dependencies.Maid
-237. [combat] (MODULE SCRIPT) Workspace.Live.samw5555ssss.Combat.Modules.SmoothShiftLock.Constants
-238. [combat] (MODULE SCRIPT) Workspace.Live.samw5555ssss.Combat.Modules.SmoothShiftLock
-239. [combat] (LOCAL SCRIPT) Workspace.Live.samw5555ssss.Combat
-240. [ragdoll] (SCRIPT) Workspace.Live.samw5555ssss.Ragdoll
-241. [health] (SCRIPT) Workspace.Live.Foodisgood1717.Health
-242. [admin] (LOCAL SCRIPT) Workspace.Live.Foodisgood1717.HDAdminStarterCharacter
-243. [combat] (MODULE SCRIPT) Workspace.Live.Foodisgood1717.Combat.Modules.LockOn
-244. [combat] (MODULE SCRIPT) Workspace.Live.Foodisgood1717.Combat.Modules.CameraShake
-245. [combat] (MODULE SCRIPT) Workspace.Live.Foodisgood1717.Combat.Modules.SmoothShiftLock.Dependencies.Signal
-246. [combat] (MODULE SCRIPT) Workspace.Live.Foodisgood1717.Combat.Modules.SmoothShiftLock.Dependencies.Spring
-247. [combat] (MODULE SCRIPT) Workspace.Live.Foodisgood1717.Combat.Modules.SmoothShiftLock.Dependencies.Maid
-248. [combat] (MODULE SCRIPT) Workspace.Live.Foodisgood1717.Combat.Modules.SmoothShiftLock.Constants
-249. [combat] (MODULE SCRIPT) Workspace.Live.Foodisgood1717.Combat.Modules.SmoothShiftLock
-250. [combat] (LOCAL SCRIPT) Workspace.Live.Foodisgood1717.Combat
-251. [ragdoll] (SCRIPT) Workspace.Live.Foodisgood1717.Ragdoll
-252. [health] (SCRIPT) Workspace.Live.hacker191839.Health
-253. [admin] (LOCAL SCRIPT) Workspace.Live.hacker191839.HDAdminStarterCharacter
-254. [combat] (MODULE SCRIPT) Workspace.Live.hacker191839.Combat.Modules.LockOn
-255. [combat] (MODULE SCRIPT) Workspace.Live.hacker191839.Combat.Modules.CameraShake
-256. [combat] (MODULE SCRIPT) Workspace.Live.hacker191839.Combat.Modules.SmoothShiftLock.Dependencies.Signal
-257. [combat] (MODULE SCRIPT) Workspace.Live.hacker191839.Combat.Modules.SmoothShiftLock.Dependencies.Spring
-258. [combat] (MODULE SCRIPT) Workspace.Live.hacker191839.Combat.Modules.SmoothShiftLock.Dependencies.Maid
-259. [combat] (MODULE SCRIPT) Workspace.Live.hacker191839.Combat.Modules.SmoothShiftLock.Constants
-260. [combat] (MODULE SCRIPT) Workspace.Live.hacker191839.Combat.Modules.SmoothShiftLock
-261. [combat] (LOCAL SCRIPT) Workspace.Live.hacker191839.Combat
-262. [ragdoll] (SCRIPT) Workspace.Live.hacker191839.Ragdoll
-263. [money] (LOCAL SCRIPT) Workspace.Live.bigboymoney662.Animate
-264. [health] (SCRIPT) Workspace.Live.bigboymoney662.Health
-265. [admin] (LOCAL SCRIPT) Workspace.Live.bigboymoney662.HDAdminStarterCharacter
-266. [money] (SCRIPT) Workspace.Live.bigboymoney662.LocalScript.Script
-267. [money] (LOCAL SCRIPT) Workspace.Live.bigboymoney662.LocalScript
-268. [money] (MODULE SCRIPT) Workspace.Live.bigboymoney662.FlyLoader.Fly
-269. [money] (LOCAL SCRIPT) Workspace.Live.bigboymoney662.FlyLoader
-270. [combat] (MODULE SCRIPT) Workspace.Live.bigboymoney662.Combat.Modules.LockOn
-271. [combat] (MODULE SCRIPT) Workspace.Live.bigboymoney662.Combat.Modules.CameraShake
-272. [combat] (MODULE SCRIPT) Workspace.Live.bigboymoney662.Combat.Modules.SmoothShiftLock.Dependencies.Signal
-273. [combat] (MODULE SCRIPT) Workspace.Live.bigboymoney662.Combat.Modules.SmoothShiftLock.Dependencies.Spring
-274. [combat] (MODULE SCRIPT) Workspace.Live.bigboymoney662.Combat.Modules.SmoothShiftLock.Dependencies.Maid
-275. [combat] (MODULE SCRIPT) Workspace.Live.bigboymoney662.Combat.Modules.SmoothShiftLock.Constants
-276. [combat] (MODULE SCRIPT) Workspace.Live.bigboymoney662.Combat.Modules.SmoothShiftLock
-277. [combat] (LOCAL SCRIPT) Workspace.Live.bigboymoney662.Combat
-278. [money] (LOCAL SCRIPT) Workspace.Live.bigboymoney662.CameraBobble
-279. [ragdoll] (SCRIPT) Workspace.Live.bigboymoney662.Ragdoll
-280. [money] (LOCAL SCRIPT) Workspace.Live.bigboymoney662.AimScript.LocalScript
-281. [money] (SCRIPT) Workspace.Live.bigboymoney662.AimScript
-282. [health] (SCRIPT) Workspace.Live.Nikinecole.Health
-283. [admin] (LOCAL SCRIPT) Workspace.Live.Nikinecole.HDAdminStarterCharacter
-284. [combat] (MODULE SCRIPT) Workspace.Live.Nikinecole.Combat.Modules.LockOn
-285. [combat] (MODULE SCRIPT) Workspace.Live.Nikinecole.Combat.Modules.CameraShake
-286. [combat] (MODULE SCRIPT) Workspace.Live.Nikinecole.Combat.Modules.SmoothShiftLock.Dependencies.Signal
-287. [combat] (MODULE SCRIPT) Workspace.Live.Nikinecole.Combat.Modules.SmoothShiftLock.Dependencies.Spring
-288. [combat] (MODULE SCRIPT) Workspace.Live.Nikinecole.Combat.Modules.SmoothShiftLock.Dependencies.Maid
-289. [combat] (MODULE SCRIPT) Workspace.Live.Nikinecole.Combat.Modules.SmoothShiftLock.Constants
-290. [combat] (MODULE SCRIPT) Workspace.Live.Nikinecole.Combat.Modules.SmoothShiftLock
-291. [combat] (LOCAL SCRIPT) Workspace.Live.Nikinecole.Combat
-292. [ragdoll] (SCRIPT) Workspace.Live.Nikinecole.Ragdoll
-293. [health] (SCRIPT) Dante_13y.Health
-294. [admin] (LOCAL SCRIPT) Dante_13y.HDAdminStarterCharacter
-295. [combat] (MODULE SCRIPT) Dante_13y.Combat.Modules.LockOn
-296. [combat] (MODULE SCRIPT) Dante_13y.Combat.Modules.CameraShake
-297. [combat] (MODULE SCRIPT) Dante_13y.Combat.Modules.SmoothShiftLock.Dependencies.Signal
-298. [combat] (MODULE SCRIPT) Dante_13y.Combat.Modules.SmoothShiftLock.Dependencies.Spring
-299. [combat] (MODULE SCRIPT) Dante_13y.Combat.Modules.SmoothShiftLock.Dependencies.Maid
-300. [combat] (MODULE SCRIPT) Dante_13y.Combat.Modules.SmoothShiftLock.Constants
-301. [combat] (MODULE SCRIPT) Dante_13y.Combat.Modules.SmoothShiftLock
-302. [combat] (LOCAL SCRIPT) Dante_13y.Combat
-303. [ragdoll] (SCRIPT) Dante_13y.Ragdoll
-304. [health] (SCRIPT) Workspace.Live.eliaslopez10.Health
-305. [admin] (LOCAL SCRIPT) Workspace.Live.eliaslopez10.HDAdminStarterCharacter
-306. [combat] (MODULE SCRIPT) Workspace.Live.eliaslopez10.Combat.Modules.LockOn
-307. [combat] (MODULE SCRIPT) Workspace.Live.eliaslopez10.Combat.Modules.CameraShake
-308. [combat] (MODULE SCRIPT) Workspace.Live.eliaslopez10.Combat.Modules.SmoothShiftLock.Dependencies.Signal
-309. [combat] (MODULE SCRIPT) Workspace.Live.eliaslopez10.Combat.Modules.SmoothShiftLock.Dependencies.Spring
-310. [combat] (MODULE SCRIPT) Workspace.Live.eliaslopez10.Combat.Modules.SmoothShiftLock.Dependencies.Maid
-311. [combat] (MODULE SCRIPT) Workspace.Live.eliaslopez10.Combat.Modules.SmoothShiftLock.Constants
-312. [combat] (MODULE SCRIPT) Workspace.Live.eliaslopez10.Combat.Modules.SmoothShiftLock
-313. [combat] (LOCAL SCRIPT) Workspace.Live.eliaslopez10.Combat
-314. [ragdoll] (SCRIPT) Workspace.Live.eliaslopez10.Ragdoll
-315. [health] (SCRIPT) Workspace.Live.shortname_zen.Health
-316. [admin] (LOCAL SCRIPT) Workspace.Live.shortname_zen.HDAdminStarterCharacter
-317. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.LockOn
-318. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.CameraShake
-319. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.SmoothShiftLock.Dependencies.Signal
-320. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.SmoothShiftLock.Dependencies.Spring
-321. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.SmoothShiftLock.Dependencies.Maid
-322. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.SmoothShiftLock.Constants
-323. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.SmoothShiftLock
-324. [combat] (LOCAL SCRIPT) Workspace.Live.shortname_zen.Combat
-325. [ragdoll] (SCRIPT) Workspace.Live.shortname_zen.Ragdoll
-326. [health] (SCRIPT) Workspace.Live.la_potaxie088.Health
-327. [admin] (LOCAL SCRIPT) Workspace.Live.la_potaxie088.HDAdminStarterCharacter
-328. [combat] (MODULE SCRIPT) Workspace.Live.la_potaxie088.Combat.Modules.LockOn
-329. [combat] (MODULE SCRIPT) Workspace.Live.la_potaxie088.Combat.Modules.CameraShake
-330. [combat] (MODULE SCRIPT) Workspace.Live.la_potaxie088.Combat.Modules.SmoothShiftLock.Dependencies.Signal
-331. [combat] (MODULE SCRIPT) Workspace.Live.la_potaxie088.Combat.Modules.SmoothShiftLock.Dependencies.Spring
-332. [combat] (MODULE SCRIPT) Workspace.Live.la_potaxie088.Combat.Modules.SmoothShiftLock.Dependencies.Maid
-333. [combat] (MODULE SCRIPT) Workspace.Live.la_potaxie088.Combat.Modules.SmoothShiftLock.Constants
-334. [combat] (MODULE SCRIPT) Workspace.Live.la_potaxie088.Combat.Modules.SmoothShiftLock
-335. [combat] (LOCAL SCRIPT) Workspace.Live.la_potaxie088.Combat
-336. [ragdoll] (SCRIPT) Workspace.Live.la_potaxie088.Ragdoll
-337. [roll] (LOCAL SCRIPT) Workspace.Live.Eggroll830.Animate
-338. [health] (SCRIPT) Workspace.Live.Eggroll830.Health
-339. [admin] (LOCAL SCRIPT) Workspace.Live.Eggroll830.HDAdminStarterCharacter
-340. [roll] (SCRIPT) Workspace.Live.Eggroll830.LocalScript.Script
-341. [roll] (LOCAL SCRIPT) Workspace.Live.Eggroll830.LocalScript
-342. [roll] (MODULE SCRIPT) Workspace.Live.Eggroll830.FlyLoader.Fly
-343. [roll] (LOCAL SCRIPT) Workspace.Live.Eggroll830.FlyLoader
-344. [combat] (MODULE SCRIPT) Workspace.Live.Eggroll830.Combat.Modules.LockOn
-345. [combat] (MODULE SCRIPT) Workspace.Live.Eggroll830.Combat.Modules.CameraShake
-346. [combat] (MODULE SCRIPT) Workspace.Live.Eggroll830.Combat.Modules.SmoothShiftLock.Dependencies.Signal
-347. [combat] (MODULE SCRIPT) Workspace.Live.Eggroll830.Combat.Modules.SmoothShiftLock.Dependencies.Spring
-348. [combat] (MODULE SCRIPT) Workspace.Live.Eggroll830.Combat.Modules.SmoothShiftLock.Dependencies.Maid
-349. [combat] (MODULE SCRIPT) Workspace.Live.Eggroll830.Combat.Modules.SmoothShiftLock.Constants
-350. [combat] (MODULE SCRIPT) Workspace.Live.Eggroll830.Combat.Modules.SmoothShiftLock
-351. [combat] (LOCAL SCRIPT) Workspace.Live.Eggroll830.Combat
-352. [roll] (LOCAL SCRIPT) Workspace.Live.Eggroll830.CameraBobble
-353. [ragdoll] (SCRIPT) Workspace.Live.Eggroll830.Ragdoll
-354. [roll] (LOCAL SCRIPT) Workspace.Live.Eggroll830.AimScript.LocalScript
-355. [roll] (SCRIPT) Workspace.Live.Eggroll830.AimScript
-356. [health] (SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Health
-357. [admin] (LOCAL SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.HDAdminStarterCharacter
-358. [combat] (MODULE SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Combat.Modules.LockOn
-359. [combat] (MODULE SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Combat.Modules.CameraShake
-360. [combat] (MODULE SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Combat.Modules.SmoothShiftLock.Dependencies.Signal
-361. [combat] (MODULE SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Combat.Modules.SmoothShiftLock.Dependencies.Spring
-362. [combat] (MODULE SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Combat.Modules.SmoothShiftLock.Dependencies.Maid
-363. [combat] (MODULE SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Combat.Modules.SmoothShiftLock.Constants
-364. [combat] (MODULE SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Combat.Modules.SmoothShiftLock
-365. [combat] (LOCAL SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Combat
-366. [ragdoll] (SCRIPT) Workspace.Live.TECHNOBLANDNEVERDIES.Ragdoll
-367. [health] (SCRIPT) Workspace.Live.Maeryyaaa3.Health
-368. [admin] (LOCAL SCRIPT) Workspace.Live.Maeryyaaa3.HDAdminStarterCharacter
-369. [combat] (MODULE SCRIPT) Workspace.Live.Maeryyaaa3.Combat.Modules.LockOn
-370. [combat] (MODULE SCRIPT) Workspace.Live.Maeryyaaa3.Combat.Modules.CameraShake
-371. [combat] (MODULE SCRIPT) Workspace.Live.Maeryyaaa3.Combat.Modules.SmoothShiftLock.Dependencies.Signal
-372. [combat] (MODULE SCRIPT) Workspace.Live.Maeryyaaa3.Combat.Modules.SmoothShiftLock.Dependencies.Spring
-373. [combat] (MODULE SCRIPT) Workspace.Live.Maeryyaaa3.Combat.Modules.SmoothShiftLock.Dependencies.Maid
-374. [combat] (MODULE SCRIPT) Workspace.Live.Maeryyaaa3.Combat.Modules.SmoothShiftLock.Constants
-375. [combat] (MODULE SCRIPT) Workspace.Live.Maeryyaaa3.Combat.Modules.SmoothShiftLock
-376. [combat] (LOCAL SCRIPT) Workspace.Live.Maeryyaaa3.Combat
-377. [ragdoll] (SCRIPT) Workspace.Live.Maeryyaaa3.Ragdoll
-378. [health] (SCRIPT) Workspace.Live.D3ltA811.Health
-379. [admin] (LOCAL SCRIPT) Workspace.Live.D3ltA811.HDAdminStarterCharacter
-380. [combat] (MODULE SCRIPT) Workspace.Live.D3ltA811.Combat.Modules.LockOn
-381. [combat] (MODULE SCRIPT) Workspace.Live.D3ltA811.Combat.Modules.CameraShake
-382. [combat] (MODULE SCRIPT) Workspace.Live.D3ltA811.Combat.Modules.SmoothShiftLock.Dependencies.Signal
-383. [combat] (MODULE SCRIPT) Workspace.Live.D3ltA811.Combat.Modules.SmoothShiftLock.Dependencies.Spring
-384. [combat] (MODULE SCRIPT) Workspace.Live.D3ltA811.Combat.Modules.SmoothShiftLock.Dependencies.Maid
-385. [combat] (MODULE SCRIPT) Workspace.Live.D3ltA811.Combat.Modules.SmoothShiftLock.Constants
-386. [combat] (MODULE SCRIPT) Workspace.Live.D3ltA811.Combat.Modules.SmoothShiftLock
-387. [combat] (LOCAL SCRIPT) Workspace.Live.D3ltA811.Combat
-388. [ragdoll] (SCRIPT) Workspace.Live.D3ltA811.Ragdoll
-389. [health] (SCRIPT) Workspace.Live.Gggggggugugigig.Health
-390. [admin] (LOCAL SCRIPT) Workspace.Live.Gggggggugugigig.HDAdminStarterCharacter
-391. [combat] (MODULE SCRIPT) Workspace.Live.Gggggggugugigig.Combat.Modules.LockOn
-392. [combat] (MODULE SCRIPT) Workspace.Live.Gggggggugugigig.Combat.Modules.CameraShake
-393. [combat] (MODULE SCRIPT) Workspace.Live.Gggggggugugigig.Combat.Modules.SmoothShiftLock.Dependencies.Signal
-394. [combat] (MODULE SCRIPT) Workspace.Live.Gggggggugugigig.Combat.Modules.SmoothShiftLock.Dependencies.Spring
-395. [combat] (MODULE SCRIPT) Workspace.Live.Gggggggugugigig.Combat.Modules.SmoothShiftLock.Dependencies.Maid
-396. [combat] (MODULE SCRIPT) Workspace.Live.Gggggggugugigig.Combat.Modules.SmoothShiftLock.Constants
-397. [combat] (MODULE SCRIPT) Workspace.Live.Gggggggugugigig.Combat.Modules.SmoothShiftLock
-398. [combat] (LOCAL SCRIPT) Workspace.Live.Gggggggugugigig.Combat
-399. [ragdoll] (SCRIPT) Workspace.Live.Gggggggugugigig.Ragdoll
-400. [ragdoll] (SCRIPT) Workspace.Live.R6_Animations.Ragdoll
-401. [map] (Folder) Workspace.Map
-402. [map] (Part) Workspace.Map.Baseplate
-403. [map] (Texture) Workspace.Map.Baseplate.Texture
-404. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle_Idle
-405. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe
-406. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart
-407. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Null
-408. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso
-409. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso.Null
-410. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm
-411. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-412. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso.Left Arm
-413. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle_Shoot
-414. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe
-415. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart
-416. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Null
-417. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso
-418. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Null
-419. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm
-420. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-421. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Left Arm
-422. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Head
-423. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle_Hold
-424. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe
-425. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart
-426. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Null
-427. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso
-428. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso.Null
-429. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm
-430. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-431. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso.Left Arm
-432. [gun] (KeyframeSequence) Workspace.Rig1.AnimSaves.Shotgun_Shoot
-433. [gun] (Keyframe) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe
-434. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart
-435. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Null
-436. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso
-437. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Left Arm
-438. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm
-439. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-440. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Head
-441. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Null
-442. [gun] (KeyframeSequence) Workspace.Rig1.AnimSaves.Shotgun_Hold
-443. [gun] (Keyframe) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe
-444. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart
-445. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Null
-446. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso
-447. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso.Null
-448. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso.Left Arm
-449. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm
-450. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-451. [gun] (KeyframeSequence) Workspace.Rig1.AnimSaves.Shotgun_Reload
-452. [gun] (Keyframe) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe
-453. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart
-454. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Null
-455. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso
-456. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Left Arm
-457. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm
-458. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-459. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand.Forestock
-460. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Null
-461. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand.Null
-462. [gun] (KeyframeMarker) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.Reload
-463. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm.Null
-464. [gun] (KeyframeSequence) Workspace.Rig1.AnimSaves.Shotgun_Idle
-465. [gun] (Keyframe) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe
-466. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart
-467. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Null
-468. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Torso
-469. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Torso.Null
-470. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Torso.Left Arm
-471. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm
-472. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle2_Idle
-473. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe
-474. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart
-475. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Null
-476. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Torso
-477. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Torso.Null
-478. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Torso.Left Arm
-479. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm
-480. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle2_Shoot
-481. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe
-482. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart
-483. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Null
-484. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso
-485. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Null
-486. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Left Arm
-487. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm
-488. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-489. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Head
-490. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle2_Hold
-491. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe
-492. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart
-493. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Null
-494. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso
-495. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso.Null
-496. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso.Left Arm
-497. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm
-498. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
-499. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle3_Hold
-500. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle3_Hold.Keyframe
+88. [remote] (BINDABLE FUNCTION) Workspace.Live.KKsRepK.Animate.PlayEmote
+89. [remote] (REMOTE FUNCTION) Workspace.Live.KKsRepK.AimScript.RemoteFunction
+90. [remote] (BINDABLE FUNCTION) Workspace.Live.sqrzn.Animate.PlayEmote
+91. [remote] (REMOTE FUNCTION) Workspace.Live.sqrzn.AimScript.RemoteFunction
+92. [remote] (BINDABLE FUNCTION) Workspace.Live.trytoguesswhoo.Animate.PlayEmote
+93. [remote] (REMOTE FUNCTION) Workspace.Live.trytoguesswhoo.AimScript.RemoteFunction
+94. [remote] (BINDABLE FUNCTION) Workspace.Live.21kdrxppingracks.Animate.PlayEmote
+95. [remote] (REMOTE FUNCTION) Workspace.Live.21kdrxppingracks.AimScript.RemoteFunction
+96. [remote] (BINDABLE FUNCTION) Yosiempre263.Animate.PlayEmote
+97. [remote] (REMOTE FUNCTION) Yosiempre263.AimScript.RemoteFunction
+98. [remote] (BINDABLE FUNCTION) Workspace.Live.shortname_zen.Animate.PlayEmote
+99. [remote] (REMOTE FUNCTION) Workspace.Live.shortname_zen.AimScript.RemoteFunction
+100. [admin] (LOCAL SCRIPT) Players.shortname_zen.PlayerGui.HDAdminInterface.MainFrame.Pages.Boost.Buy.Banner.Buttons.Unlock.UIStroke.UIGradient.LocalScript
+101. [admin] (LOCAL SCRIPT) Players.shortname_zen.PlayerGui.HDAdminInterface.LocalScripts.HideGUIs
+102. [admin] (LOCAL SCRIPT) ReplicatedStorage.HDAdminHDClient.StarterKit.HDAdminInterface.MainFrame.Pages.Boost.Buy.Banner.Buttons.Unlock.UIStroke.UIGradient.LocalScript
+103. [admin] (LOCAL SCRIPT) ReplicatedStorage.HDAdminHDClient.StarterKit.HDAdminInterface.MainFrame.Pages.About.Soon.Info.LinkFrame.TextBox.LocalScript
+104. [admin] (LOCAL SCRIPT) ReplicatedStorage.HDAdminHDClient.StarterKit.HDAdminInterface.LocalScripts.HideGUIs
+105. [admin] (LOCAL SCRIPT) ReplicatedStorage.HDAdminHDClient.StarterKit.HDAdminStarterCharacter
+106. [admin] (SCRIPT) ReplicatedStorage.HDAdminHDClient.StarterKit.HDAdminStartup
+107. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.VerifyUtil
+108. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.VERSION
+109. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.TextChatUtility
+110. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.Signal
+111. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.SharedCoreFunctions
+112. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.SharedAPI
+113. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.MainFramework.Warnings
+114. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.MainFramework.Reference
+115. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.MainFramework.MainVariables
+116. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.MainFramework
+117. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.Events
+118. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.Emotes
+119. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.Demojify
+120. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.CoreNotices
+121. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.SharedModules.BundleUtility
+122. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.CustomClientCommands
+123. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.Notices
+124. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.Messages
+125. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.InputHandler
+126. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.TopbarIcons
+127. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.ScreenAdapter
+128. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.RedNotices
+129. [settings] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageSettings
+130. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageModeration
+131. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageCommands
+132. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageBooster
+133. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageAbout.Updates
+134. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageAbout.Credits
+135. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs.PageAbout
+136. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.GUIs
+137. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.FlyCommand
+138. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.CmdBar
+139. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.ClientNetwork
+140. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.ClientCoreFunctions
+141. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.ClientCommands
+142. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.ClientAPI
+143. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Modules.ChatHandler
+144. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Packages.Janitor
+145. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Packages.GoodSignal
+146. [ult] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Features.Themes.Default
+147. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Features.Themes.Classic
+148. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Features.Themes
+149. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Features.Overflow
+150. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Features.Gamepad
+151. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Widget
+152. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Selection
+153. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Notice
+154. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Menu
+155. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Indicator
+156. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Dropdown
+157. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Container
+158. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Elements.Caption
+159. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.VERSION
+160. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Utility
+161. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Types
+162. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Reference
+163. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon.Attribute
+164. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminHDClient.Assets.Icon
+165. [admin] (MODULE SCRIPT) ReplicatedStorage.HDAdminSetup
+166. [zone] (MODULE SCRIPT) ReplicatedStorage.Zone
+167. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.Solvers.Bone
+168. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.Solvers.Vector3
+169. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.Solvers.LinkAttachments
+170. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.Solvers.Attachment
+171. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.GoodSignal
+172. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.VisualizerCache
+173. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4.HitboxCaster
+174. [hit] (MODULE SCRIPT) ReplicatedStorage.RaycastHitboxV4
+175. [health] (SCRIPT) Workspace.Live.KKsRepK.Health
+176. [admin] (LOCAL SCRIPT) Workspace.Live.KKsRepK.HDAdminStarterCharacter
+177. [combat] (MODULE SCRIPT) Workspace.Live.KKsRepK.Combat.Modules.LockOn
+178. [combat] (MODULE SCRIPT) Workspace.Live.KKsRepK.Combat.Modules.CameraShake
+179. [combat] (MODULE SCRIPT) Workspace.Live.KKsRepK.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+180. [combat] (MODULE SCRIPT) Workspace.Live.KKsRepK.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+181. [combat] (MODULE SCRIPT) Workspace.Live.KKsRepK.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+182. [combat] (MODULE SCRIPT) Workspace.Live.KKsRepK.Combat.Modules.SmoothShiftLock.Constants
+183. [combat] (MODULE SCRIPT) Workspace.Live.KKsRepK.Combat.Modules.SmoothShiftLock
+184. [combat] (LOCAL SCRIPT) Workspace.Live.KKsRepK.Combat
+185. [ragdoll] (SCRIPT) Workspace.Live.KKsRepK.Ragdoll
+186. [health] (SCRIPT) Workspace.Live.sqrzn.Health
+187. [admin] (LOCAL SCRIPT) Workspace.Live.sqrzn.HDAdminStarterCharacter
+188. [combat] (MODULE SCRIPT) Workspace.Live.sqrzn.Combat.Modules.LockOn
+189. [combat] (MODULE SCRIPT) Workspace.Live.sqrzn.Combat.Modules.CameraShake
+190. [combat] (MODULE SCRIPT) Workspace.Live.sqrzn.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+191. [combat] (MODULE SCRIPT) Workspace.Live.sqrzn.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+192. [combat] (MODULE SCRIPT) Workspace.Live.sqrzn.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+193. [combat] (MODULE SCRIPT) Workspace.Live.sqrzn.Combat.Modules.SmoothShiftLock.Constants
+194. [combat] (MODULE SCRIPT) Workspace.Live.sqrzn.Combat.Modules.SmoothShiftLock
+195. [combat] (LOCAL SCRIPT) Workspace.Live.sqrzn.Combat
+196. [ragdoll] (SCRIPT) Workspace.Live.sqrzn.Ragdoll
+197. [health] (SCRIPT) Workspace.Live.trytoguesswhoo.Health
+198. [admin] (LOCAL SCRIPT) Workspace.Live.trytoguesswhoo.HDAdminStarterCharacter
+199. [combat] (MODULE SCRIPT) Workspace.Live.trytoguesswhoo.Combat.Modules.LockOn
+200. [combat] (MODULE SCRIPT) Workspace.Live.trytoguesswhoo.Combat.Modules.CameraShake
+201. [combat] (MODULE SCRIPT) Workspace.Live.trytoguesswhoo.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+202. [combat] (MODULE SCRIPT) Workspace.Live.trytoguesswhoo.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+203. [combat] (MODULE SCRIPT) Workspace.Live.trytoguesswhoo.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+204. [combat] (MODULE SCRIPT) Workspace.Live.trytoguesswhoo.Combat.Modules.SmoothShiftLock.Constants
+205. [combat] (MODULE SCRIPT) Workspace.Live.trytoguesswhoo.Combat.Modules.SmoothShiftLock
+206. [combat] (LOCAL SCRIPT) Workspace.Live.trytoguesswhoo.Combat
+207. [ragdoll] (SCRIPT) Workspace.Live.trytoguesswhoo.Ragdoll
+208. [health] (SCRIPT) Workspace.Live.21kdrxppingracks.Health
+209. [admin] (LOCAL SCRIPT) Workspace.Live.21kdrxppingracks.HDAdminStarterCharacter
+210. [combat] (MODULE SCRIPT) Workspace.Live.21kdrxppingracks.Combat.Modules.LockOn
+211. [combat] (MODULE SCRIPT) Workspace.Live.21kdrxppingracks.Combat.Modules.CameraShake
+212. [combat] (MODULE SCRIPT) Workspace.Live.21kdrxppingracks.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+213. [combat] (MODULE SCRIPT) Workspace.Live.21kdrxppingracks.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+214. [combat] (MODULE SCRIPT) Workspace.Live.21kdrxppingracks.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+215. [combat] (MODULE SCRIPT) Workspace.Live.21kdrxppingracks.Combat.Modules.SmoothShiftLock.Constants
+216. [combat] (MODULE SCRIPT) Workspace.Live.21kdrxppingracks.Combat.Modules.SmoothShiftLock
+217. [combat] (LOCAL SCRIPT) Workspace.Live.21kdrxppingracks.Combat
+218. [ragdoll] (SCRIPT) Workspace.Live.21kdrxppingracks.Ragdoll
+219. [health] (SCRIPT) Yosiempre263.Health
+220. [admin] (LOCAL SCRIPT) Yosiempre263.HDAdminStarterCharacter
+221. [combat] (MODULE SCRIPT) Yosiempre263.Combat.Modules.LockOn
+222. [combat] (MODULE SCRIPT) Yosiempre263.Combat.Modules.CameraShake
+223. [combat] (MODULE SCRIPT) Yosiempre263.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+224. [combat] (MODULE SCRIPT) Yosiempre263.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+225. [combat] (MODULE SCRIPT) Yosiempre263.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+226. [combat] (MODULE SCRIPT) Yosiempre263.Combat.Modules.SmoothShiftLock.Constants
+227. [combat] (MODULE SCRIPT) Yosiempre263.Combat.Modules.SmoothShiftLock
+228. [combat] (LOCAL SCRIPT) Yosiempre263.Combat
+229. [ragdoll] (SCRIPT) Yosiempre263.Ragdoll
+230. [health] (SCRIPT) Workspace.Live.shortname_zen.Health
+231. [admin] (LOCAL SCRIPT) Workspace.Live.shortname_zen.HDAdminStarterCharacter
+232. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.LockOn
+233. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.CameraShake
+234. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.SmoothShiftLock.Dependencies.Signal
+235. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.SmoothShiftLock.Dependencies.Spring
+236. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.SmoothShiftLock.Dependencies.Maid
+237. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.SmoothShiftLock.Constants
+238. [combat] (MODULE SCRIPT) Workspace.Live.shortname_zen.Combat.Modules.SmoothShiftLock
+239. [combat] (LOCAL SCRIPT) Workspace.Live.shortname_zen.Combat
+240. [ragdoll] (SCRIPT) Workspace.Live.shortname_zen.Ragdoll
+241. [ragdoll] (SCRIPT) Workspace.Live.R6_Animations.Ragdoll
+242. [map] (Folder) Workspace.Map
+243. [map] (Part) Workspace.Map.Baseplate
+244. [map] (Texture) Workspace.Map.Baseplate.Texture
+245. [map] (Part) Workspace.Map.Gradient Part
+246. [safezone] (Decal) Workspace.Map.Gradient Part.SAFEZONEGRADIENT
+247. [map] (Weld) Workspace.Map.Gradient Part.Weld
+248. [spawn] (SpawnLocation) Workspace.Map.SpawnLocation
+249. [spawn] (Weld) Workspace.Map.SpawnLocation.Weld
+250. [spawn] (Decal) Workspace.Map.SpawnLocation.Decal
+251. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle_Idle
+252. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe
+253. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart
+254. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Null
+255. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso
+256. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso.Null
+257. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm
+258. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+259. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Idle.Keyframe.HumanoidRootPart.Torso.Left Arm
+260. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle_Shoot
+261. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe
+262. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart
+263. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Null
+264. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso
+265. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Null
+266. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm
+267. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+268. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Left Arm
+269. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Shoot.Keyframe.HumanoidRootPart.Torso.Head
+270. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle_Hold
+271. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe
+272. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart
+273. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Null
+274. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso
+275. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso.Null
+276. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm
+277. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+278. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle_Hold.Keyframe.HumanoidRootPart.Torso.Left Arm
+279. [gun] (KeyframeSequence) Workspace.Rig1.AnimSaves.Shotgun_Shoot
+280. [gun] (Keyframe) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe
+281. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart
+282. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Null
+283. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso
+284. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Left Arm
+285. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm
+286. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+287. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Head
+288. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Shoot.Keyframe.HumanoidRootPart.Torso.Null
+289. [gun] (KeyframeSequence) Workspace.Rig1.AnimSaves.Shotgun_Hold
+290. [gun] (Keyframe) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe
+291. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart
+292. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Null
+293. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso
+294. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso.Null
+295. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso.Left Arm
+296. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm
+297. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+298. [gun] (KeyframeSequence) Workspace.Rig1.AnimSaves.Shotgun_Reload
+299. [gun] (Keyframe) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe
+300. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart
+301. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Null
+302. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso
+303. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Left Arm
+304. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm
+305. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+306. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand.Forestock
+307. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Null
+308. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand.Null
+309. [gun] (KeyframeMarker) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.Reload
+310. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Reload.Keyframe.HumanoidRootPart.Torso.Right Arm.Null
+311. [gun] (KeyframeSequence) Workspace.Rig1.AnimSaves.Shotgun_Idle
+312. [gun] (Keyframe) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe
+313. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart
+314. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Null
+315. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Torso
+316. [gun] (IntValue) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Torso.Null
+317. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Torso.Left Arm
+318. [gun] (Pose) Workspace.Rig1.AnimSaves.Shotgun_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm
+319. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle2_Idle
+320. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe
+321. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart
+322. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Null
+323. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Torso
+324. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Torso.Null
+325. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Torso.Left Arm
+326. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm
+327. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle2_Shoot
+328. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe
+329. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart
+330. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Null
+331. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso
+332. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Null
+333. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Left Arm
+334. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm
+335. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+336. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Shoot.Keyframe.HumanoidRootPart.Torso.Head
+337. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle2_Hold
+338. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe
+339. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart
+340. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Null
+341. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso
+342. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso.Null
+343. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso.Left Arm
+344. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm
+345. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle2_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+346. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle3_Hold
+347. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle3_Hold.Keyframe
+348. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Hold.Keyframe.HumanoidRootPart
+349. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle3_Hold.Keyframe.HumanoidRootPart.Null
+350. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Hold.Keyframe.HumanoidRootPart.Torso
+351. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle3_Hold.Keyframe.HumanoidRootPart.Torso.Null
+352. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Hold.Keyframe.HumanoidRootPart.Torso.Left Arm
+353. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm
+354. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Hold.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+355. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle3_Idle
+356. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle3_Idle.Keyframe
+357. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Idle.Keyframe.HumanoidRootPart
+358. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle3_Idle.Keyframe.HumanoidRootPart.Null
+359. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Idle.Keyframe.HumanoidRootPart.Torso
+360. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle3_Idle.Keyframe.HumanoidRootPart.Torso.Null
+361. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Idle.Keyframe.HumanoidRootPart.Torso.Left Arm
+362. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm
+363. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Idle.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+364. [rifle] (KeyframeSequence) Workspace.Rig1.AnimSaves.Rifle3_Shoot
+365. [rifle] (Keyframe) Workspace.Rig1.AnimSaves.Rifle3_Shoot.Keyframe
+366. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Shoot.Keyframe.HumanoidRootPart
+367. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle3_Shoot.Keyframe.HumanoidRootPart.Null
+368. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Shoot.Keyframe.HumanoidRootPart.Torso
+369. [rifle] (IntValue) Workspace.Rig1.AnimSaves.Rifle3_Shoot.Keyframe.HumanoidRootPart.Torso.Null
+370. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Shoot.Keyframe.HumanoidRootPart.Torso.Left Arm
+371. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm
+372. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Shoot.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+373. [rifle] (Pose) Workspace.Rig1.AnimSaves.Rifle3_Shoot.Keyframe.HumanoidRootPart.Torso.Head
+374. [bomb] (KeyframeSequence) Workspace.Rig1.AnimSaves.NeckPowerbombGrab
+375. [bomb] (Keyframe) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe
+376. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.HumanoidRootPart
+377. [bomb] (IntValue) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.HumanoidRootPart.Null
+378. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.HumanoidRootPart.Torso
+379. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.HumanoidRootPart.Torso.Left Arm
+380. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.HumanoidRootPart.Torso.Left Leg
+381. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.HumanoidRootPart.Torso.Head
+382. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.HumanoidRootPart.Torso.Right Arm
+383. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.HumanoidRootPart.Torso.Right Leg
+384. [bomb] (IntValue) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.HumanoidRootPart.Torso.Null
+385. [bomb] (KeyframeMarker) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.Start
+386. [bomb] (KeyframeMarker) Workspace.Rig1.AnimSaves.NeckPowerbombGrab.Keyframe.End
+387. [bomb] (KeyframeSequence) Workspace.Rig1.AnimSaves.NeckPowerbomb
+388. [bomb] (Keyframe) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe
+389. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart
+390. [bomb] (IntValue) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Null
+391. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso
+392. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso.Left Arm
+393. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso.Left Leg
+394. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso.Head
+395. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso.Right Arm
+396. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso.Right Leg
+397. [bomb] (Pose) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.HumanoidRootPart
+398. [bomb] (IntValue) Workspace.Rig1.AnimSaves.NeckPowerbomb.Keyframe.HumanoidRootPart.Torso.Null
+399. [combo] (KeyframeSequence) Workspace.Rig1.AnimSaves.BlindEyeCombo
+400. [combo] (Keyframe) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe
+401. [combo] (Pose) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart
+402. [combo] (IntValue) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Null
+403. [combo] (Pose) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Torso
+404. [combo] (Pose) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Torso.Head
+405. [combo] (Pose) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Torso.Right Arm
+406. [combo] (Pose) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Torso.Right Arm.Hand
+407. [combo] (Pose) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Torso.Left Leg
+408. [combo] (Pose) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Torso.Left Arm
+409. [combo] (Pose) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Torso.Right Leg
+410. [combo] (Pose) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.HumanoidRootPart
+411. [combo] (IntValue) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Torso.Null
+412. [combo] (IntValue) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.HumanoidRootPart.Torso.Right Arm.Null
+413. [combo] (KeyframeMarker) Workspace.Rig1.AnimSaves.BlindEyeCombo.Keyframe.Stab
+414. [block] (KeyframeSequence) Workspace.Rig1.AnimSaves.BlindmanBlock
+415. [block] (Keyframe) Workspace.Rig1.AnimSaves.BlindmanBlock.Keyframe
+416. [block] (Pose) Workspace.Rig1.AnimSaves.BlindmanBlock.Keyframe.HumanoidRootPart
+417. [block] (IntValue) Workspace.Rig1.AnimSaves.BlindmanBlock.Keyframe.HumanoidRootPart.Null
+418. [block] (Pose) Workspace.Rig1.AnimSaves.BlindmanBlock.Keyframe.HumanoidRootPart.Torso
+419. [block] (Pose) Workspace.Rig1.AnimSaves.BlindmanBlock.Keyframe.HumanoidRootPart.Torso.Head
+420. [block] (Pose) Workspace.Rig1.AnimSaves.BlindmanBlock.Keyframe.HumanoidRootPart.Torso.Right Arm
+421. [dodge] (KeyframeSequence) Workspace.Rig1.AnimSaves.Dodge
+422. [dodge] (Keyframe) Workspace.Rig1.AnimSaves.Dodge.Keyframe
+423. [dodge] (Pose) Workspace.Rig1.AnimSaves.Dodge.Keyframe.HumanoidRootPart
+424. [dodge] (IntValue) Workspace.Rig1.AnimSaves.Dodge.Keyframe.HumanoidRootPart.Null
+425. [dodge] (Pose) Workspace.Rig1.AnimSaves.Dodge.Keyframe.HumanoidRootPart.Torso
+426. [dodge] (Pose) Workspace.Rig1.AnimSaves.Dodge.Keyframe.HumanoidRootPart.Torso.Head
+427. [dodge] (Pose) Workspace.Rig1.AnimSaves.Dodge.Keyframe.HumanoidRootPart.Torso.Left Leg
+428. [dodge] (Pose) Workspace.Rig1.AnimSaves.Dodge.Keyframe.HumanoidRootPart.Torso.Right Arm
+429. [dodge] (Pose) Workspace.Rig1.AnimSaves.Dodge.Keyframe.HumanoidRootPart.Torso.Left Arm
+430. [dodge] (Pose) Workspace.Rig1.AnimSaves.Dodge.Keyframe.HumanoidRootPart.Torso.Right Leg
+431. [dodge] (IntValue) Workspace.Rig1.AnimSaves.Dodge.Keyframe.HumanoidRootPart.Torso.Null
+432. [hit] (KeyframeSequence) Workspace.Rig1.AnimSaves.Hit1
+433. [hit] (Keyframe) Workspace.Rig1.AnimSaves.Hit1.Keyframe
+434. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart
+435. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Null
+436. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso
+437. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Head
+438. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Head.Ease
+439. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Head.Ease.Type
+440. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Head.Ease.Params
+441. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Head.Ease.Params.Direction
+442. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Ease
+443. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Ease.Type
+444. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Ease.Params
+445. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Ease.Params.Direction
+446. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit1.Keyframe.Null
+447. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Null
+448. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit1.Keyframe.HumanoidRootPart.Torso.Head.Null
+449. [hit] (KeyframeSequence) Workspace.Rig1.AnimSaves.Hit2
+450. [hit] (Keyframe) Workspace.Rig1.AnimSaves.Hit2.Keyframe
+451. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart
+452. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Null
+453. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso
+454. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Head
+455. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Head.Ease
+456. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Head.Ease.Type
+457. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Head.Ease.Params
+458. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Head.Ease.Params.Direction
+459. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Ease
+460. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Ease.Type
+461. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Ease.Params
+462. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Ease.Params.Direction
+463. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit2.Keyframe.Null
+464. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Null
+465. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit2.Keyframe.HumanoidRootPart.Torso.Head.Null
+466. [hit] (KeyframeSequence) Workspace.Rig1.AnimSaves.Hit3
+467. [hit] (Keyframe) Workspace.Rig1.AnimSaves.Hit3.Keyframe
+468. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit3.Keyframe.HumanoidRootPart
+469. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit3.Keyframe.HumanoidRootPart.Null
+470. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit3.Keyframe.HumanoidRootPart.Torso
+471. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit3.Keyframe.HumanoidRootPart.Torso.Head
+472. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit3.Keyframe.HumanoidRootPart.Torso.Right Arm
+473. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit3.Keyframe.HumanoidRootPart.Torso.Left Arm
+474. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit3.Keyframe.HumanoidRootPart.Torso.Null
+475. [hit] (KeyframeSequence) Workspace.Rig1.AnimSaves.Hit4
+476. [hit] (Keyframe) Workspace.Rig1.AnimSaves.Hit4.Keyframe
+477. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart
+478. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Null
+479. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso
+480. [hit] (Pose) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Head
+481. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Head.Ease
+482. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Head.Ease.Type
+483. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Head.Ease.Params
+484. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Head.Ease.Params.Direction
+485. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Ease
+486. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Ease.Type
+487. [hit] (Folder) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Ease.Params
+488. [hit] (StringValue) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Ease.Params.Direction
+489. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit4.Keyframe.Null
+490. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Null
+491. [hit] (IntValue) Workspace.Rig1.AnimSaves.Hit4.Keyframe.HumanoidRootPart.Torso.Head.Null
+492. [block] (KeyframeSequence) Workspace.Rig1.AnimSaves.HunterBlock
+493. [block] (Keyframe) Workspace.Rig1.AnimSaves.HunterBlock.Keyframe
+494. [block] (Pose) Workspace.Rig1.AnimSaves.HunterBlock.Keyframe.HumanoidRootPart
+495. [block] (IntValue) Workspace.Rig1.AnimSaves.HunterBlock.Keyframe.HumanoidRootPart.Null
+496. [block] (Pose) Workspace.Rig1.AnimSaves.HunterBlock.Keyframe.HumanoidRootPart.Torso
+497. [block] (Pose) Workspace.Rig1.AnimSaves.HunterBlock.Keyframe.HumanoidRootPart.Torso.Right Arm
+498. [block] (Pose) Workspace.Rig1.AnimSaves.HunterBlock.Keyframe.HumanoidRootPart.Torso.Left Arm
+499. [dodge] (KeyframeSequence) Workspace.Rig1.AnimSaves.LeftBlindmanDodge
+500. [dodge] (Keyframe) Workspace.Rig1.AnimSaves.LeftBlindmanDodge.Keyframe
 ----------------------------------------
 Notes:
 - Remote objects are listed by name and path only; they are not called.
@@ -813,62 +790,36 @@ Mode: READ-ONLY / GAME-INDEPENDENT
 Roots: Workspace, ReplicatedStorage, ReplicatedFirst, StarterGui, StarterPlayer, Lighting, SoundService
 ----------------------------------------
 Objects inspected: 25000
-Unique instance classes: 23
+Unique instance classes: 22
 
 INSTANCE CLASS COUNTS
 KeyframeSequence: 128
-Humanoid: 29
-Part: 1
+Humanoid: 3
+Part: 5
 Folder: 248
-ObjectValue: 25
-AudioListener: 1
-Animator: 28
-Pose: 16943
-Texture: 1
-Script: 26
-BodyPartDescription: 18
 Weld: 8
-Vector3Value: 25
-Animation: 25
-BlurEffect: 1
-StringValue: 240
-Camera: 1
-KeyframeMarker: 126
-Model: 35
-HumanoidDescription: 3
-IntValue: 4057
 Wire: 1
-Keyframe: 3030
+Pose: 17072
+Texture: 1
+Script: 1
+BodyPartDescription: 18
+StringValue: 240
+KeyframeMarker: 127
+SpawnLocation: 1
+BlurEffect: 1
+IntValue: 4071
+Camera: 1
+AudioListener: 1
+Model: 7
+HumanoidDescription: 3
+Decal: 16
+Animator: 3
+Keyframe: 3044
 
 REMOTE / BINDABLE INVENTORY (NEVER INVOKED)
 No client-visible remote or bindable instances found.
 
 SCRIPT / MODULE INVENTORY (SOURCE NOT READ)
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
-[Script] Workspace.DHprO102's_Rat.AIScript
 [Script] Workspace.Live.R6_Animations.Ragdoll
 
 VISIBLE UI INVENTORY
@@ -887,7 +838,7 @@ Game: Ugc
 PlaceId: 130960021905304
 UniverseId: 10372466625
 Player: shortname_zen
-Objects inspected: 10113
+Objects inspected: 10109
 Scan limit: 18000
 RemoteEvents / RemoteFunctions / UnreliableRemoteEvents: 85
 BindableEvents / BindableFunctions: 7
@@ -1069,5 +1020,39 @@ RELEVANT MODULE INVENTORY (SOURCE NOT READ)
 73. [ModuleScript] term=controller | Players.shortname_zen.PlayerScripts.PlayerModule.CameraModule.ZoomController
 74. [ModuleScript] term=controller | Players.shortname_zen.PlayerScripts.PlayerModule.CameraModule.ZoomController.Popper
 75. [ModuleScript] term=controller | Players.shortname_zen.PlayerScripts.PlayerModule.CameraModule.TransparencyController
-76. [ModuleScript] term=config | Players.shortname_zen.PlayerScripts
+76. [ModuleScript] term=config | Players.shortname_zen.PlayerScripts.PlayerModule.CameraModule.VehicleCamera.VehicleCameraConfig
+77. [ModuleScript] term=ore | Players.shortname_zen.PlayerScripts.PlayerModule.CameraModule.VehicleCamera.VehicleCameraCore
+78. [ModuleScript] term=controller | Players.shortname_zen.PlayerScripts.PlayerModule.CameraModule.CameraToggleStateController
+79. [ModuleScript] term=teleport | Players.shortname_zen.PlayerScripts.PlayerModule.CameraModule.VRCameraTeleportDetector
+80. [ModuleScript] term=controller | Players.shortname_zen.PlayerScripts.PlayerModule.CameraModule.MouseLockController
+81. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Interface.CameraShake
+82. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Replicate.CameraShake
+83. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Replicate.Bezier
+84. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Replicate.bld
+85. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Replicate.Crater
+86. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Replicate.Laser
+87. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Replicate.Camera
+88. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Replicate.Camera.CameraShaker
+89. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Replicate.Camera.CameraShaker.CameraShakeInstance
+90. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.Replicate.Camera.CameraShaker.CameraShakePresets
+91. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.PlayerModule
+92. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule
+93. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.AvatarAbilitiesInterface
+94. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.PathDisplay
+95. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.VRNavigation
+96. [ModuleScript] term=controller | StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.BaseCharacterController
+97. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.Gamepad
+98. [ModuleScript] term=controller | StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.VehicleController
+99. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.ClickToMoveDisplay
+100. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.TouchJump
+101. [ModuleScript] term=controller | StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.ClickToMoveController
+102. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.DynamicThumbstick
+103. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.TouchThumbstick
+104. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.PlayerModule.ControlModule.Keyboard
+105. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule
+106. [ModuleScript] term=controller | StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.ZoomController
+107. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.ZoomController.Popper
+108. [ModuleScript] term=controller | StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.TransparencyController
+109. [ModuleScript] term=star | StarterPlayer.StarterPlayerScripts.PlayerModule.CameraModule.OrbitalCamera
+110. [ModuleScript] term=star | StarterPlay
 [REPORT TRUNCATED — SIZE SAFETY LIMIT]
