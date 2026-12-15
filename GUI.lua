@@ -4879,7 +4879,7 @@ end, Color3.fromRGB(45, 115, 75))
  HeaderActions.Parent = Header
  HeaderActions.ZIndex = 9
  -- Updates is a header control, not a sidebar navigation item.
- GUI.UpdatesNav.Parent = HeaderActions
+ GUI.UpdatesNav.Parent = Sidebar
 
  local HeaderActionLayout = Instance.new("UIListLayout")
  HeaderActionLayout.FillDirection = Enum.FillDirection.Horizontal
@@ -4894,8 +4894,7 @@ end, Color3.fromRGB(45, 115, 75))
  local gap = compact and 3 or 5
  local controls = {
  { GUI.GlobalSearchButton, compact and "SR" or "SEARCH", compact and 22 or 54 },
-  { GUI.UpdatesNav, compact and "UP" or "UPDATES", compact and 22 or 58 },
- { GUI.SidebarToggle, compact and "MN" or "MENU", compact and 22 or 44 },
+  { GUI.SidebarToggle, compact and "MN" or "MENU", compact and 22 or 44 },
  { GUI.QuickMenuButton, compact and "MR" or "MORE", compact and 22 or 48 },
  { GearButton, compact and "ST" or "SET", compact and 22 or 42 },
  }
