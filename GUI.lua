@@ -259,9 +259,9 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
  math.max(300, math.min(900, math.floor(Viewport.X * 0.90)))
  local WindowHeight = math.max(340, math.min(680, math.floor(Viewport.Y * 0.82)))
  -- Xeno-inspired monochrome theme: near-black surfaces, quiet borders, white text.
- local Purple = Color3.fromRGB(205, 205, 205); local Dark = Color3.fromRGB(8, 8, 8)
- local Panel = Color3.fromRGB(12, 12, 12); local ButtonDark = Color3.fromRGB(24, 24, 24); local White = Color3.fromRGB(242, 242, 242)
- local Grey = Color3.fromRGB(158, 158, 158); local PurpleLight = Color3.fromRGB(225, 225, 225); local Border = Color3.fromRGB(48, 48, 48)
+ local Purple = Color3.fromRGB(142, 77, 230); local Dark = Color3.fromRGB(12, 11, 18)
+ local Panel = Color3.fromRGB(20, 19, 29); local ButtonDark = Color3.fromRGB(27, 26, 38); local White = Color3.fromRGB(235, 232, 244)
+ local Grey = Color3.fromRGB(151, 147, 166); local PurpleLight = Color3.fromRGB(190, 145, 255); local Border = Color3.fromRGB(66, 43, 91)
  local FastTween = TweenInfo.new(0.16, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
 
  local function Tween(obj, properties, info)
@@ -298,7 +298,7 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
  end
 
  local function Corner(obj, radius)
- local c = Instance.new("UICorner"); c.CornerRadius = UDim.new(0, math.min(radius or 8, 3)); c.Parent = obj
+ local c = Instance.new("UICorner"); c.CornerRadius = UDim.new(0, math.min(radius or 9, 10)); c.Parent = obj
  end
 
  local function Stroke(obj, color, thickness)
@@ -570,25 +570,25 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
  local SidebarWidth, Sidebar, SidebarSearch, PlayerAdminUI, GameNav, PlayerToolsNav, DetectionNav, SoonNav, IsNoobIncrementalExperience
  do -- section scope: keeps Luau local-register usage below the 200-local limit
  -- SIDEBAR
- SidebarWidth = math.min(166, WindowWidth * 0.28); Sidebar = Instance.new("ScrollingFrame"); Sidebar.Name = "Sidebar"
- Sidebar.Position = UDim2.fromOffset(14, 62); Sidebar.Size = UDim2.new(0, SidebarWidth, 1, -76)
+ SidebarWidth = 0; Sidebar = Instance.new("ScrollingFrame"); Sidebar.Name = "PulseNavigation"
+ Sidebar.Position = UDim2.fromOffset(14, 58); Sidebar.Size = UDim2.new(1, -28, 0, 48)
  Sidebar.BackgroundColor3 = Panel; Sidebar.BackgroundTransparency = 1; Sidebar.BorderSizePixel = 0
  Sidebar.CanvasSize = UDim2.fromOffset(0, 0); Sidebar.AutomaticCanvasSize = Enum.AutomaticSize.None
- Sidebar.ScrollingDirection = Enum.ScrollingDirection.Y; Sidebar.ScrollingEnabled = true
- Sidebar.ScrollBarThickness = 4; Sidebar.ScrollBarImageColor3 = Purple; Sidebar.Active = true
+ Sidebar.ScrollingDirection = Enum.ScrollingDirection.X; Sidebar.ScrollingEnabled = true
+ Sidebar.ScrollBarThickness = 2; Sidebar.ScrollBarImageColor3 = Purple; Sidebar.Active = true
  Sidebar.ClipsDescendants = true; Sidebar.Parent = Frame
- local SideLayout = Instance.new("UIListLayout"); SideLayout.Padding = UDim.new(0, 3)
- SideLayout.SortOrder = Enum.SortOrder.LayoutOrder; SideLayout.Parent = Sidebar
+ local SideLayout = Instance.new("UIListLayout"); SideLayout.FillDirection = Enum.FillDirection.Horizontal; SideLayout.Padding = UDim.new(0, 6)
+ SideLayout.SortOrder = Enum.SortOrder.LayoutOrder; SideLayout.VerticalAlignment = Enum.VerticalAlignment.Center; SideLayout.Parent = Sidebar
  local SidePadding = Instance.new("UIPadding")
- SidePadding.PaddingTop = UDim.new(0, 9); SidePadding.PaddingLeft = UDim.new(0, 8); SidePadding.PaddingRight = UDim.new(0, 8)
- SidePadding.PaddingBottom = UDim.new(0, 9); SidePadding.Parent = Sidebar
+ SidePadding.PaddingTop = UDim.new(0, 5); SidePadding.PaddingLeft = UDim.new(0, 7); SidePadding.PaddingRight = UDim.new(0, 7)
+ SidePadding.PaddingBottom = UDim.new(0, 5); SidePadding.Parent = Sidebar
  SideLayout:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(function()
- Sidebar.CanvasSize = UDim2.fromOffset(0, SideLayout.AbsoluteContentSize.Y + 18)
+ Sidebar.CanvasSize = UDim2.fromOffset(SideLayout.AbsoluteContentSize.X + 18, 0)
  end)
 
  SidebarSearch = Instance.new("TextBox")
  SidebarSearch.Name = "SidebarSearch"; SidebarSearch.LayoutOrder = 0
- SidebarSearch.Size = UDim2.new(1, 0, 0, 34); SidebarSearch.BackgroundColor3 = ButtonDark
+ SidebarSearch.Size = UDim2.fromOffset(116, 36); SidebarSearch.BackgroundColor3 = ButtonDark
  SidebarSearch.BackgroundTransparency = 0.08; SidebarSearch.BorderSizePixel = 0
  SidebarSearch.Text = ""; SidebarSearch.PlaceholderText = "Search tabs..."
  SidebarSearch.PlaceholderColor3 = Grey; SidebarSearch.TextColor3 = White
@@ -598,10 +598,10 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
 
  local function MakeNav(text, order)
  local b = Instance.new("TextButton"); b.Name = text; b.LayoutOrder = order
- b.Size = UDim2.new(1, 0, 0, 38); b.BackgroundColor3 = ButtonDark; b.BackgroundTransparency = 1; b.TextColor3 = Grey
+ b.Size = UDim2.fromOffset(116, 36); b.BackgroundColor3 = ButtonDark; b.BackgroundTransparency = 1; b.TextColor3 = Grey
  b.Text = text; b:SetAttribute("SNHFullText", text); b:SetAttribute("SNHShortText", text:match("^([^%s]+)") or "-"); b.TextSize = WindowWidth < 380 and 11 or 12; b.Font = Enum.Font.GothamMedium
- b.TextXAlignment = Enum.TextXAlignment.Left
- b.Parent = Sidebar; Corner(b, 2)
+ b.TextXAlignment = Enum.TextXAlignment.Center
+ b.Parent = Sidebar; Corner(b, 8)
  local navStroke = Stroke(b, Border, 1)
  navStroke.Transparency = 1
  return b
@@ -673,8 +673,7 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
  local CurrentAccent, FloatingTabsEnabled, FloatingTabWindow, RestoreFloatingPage, SelectPage
  do -- section scope: keeps Luau local-register usage below the 200-local limit
  -- CONTENT AREA
- Content = Instance.new("Frame"); Content.Position = UDim2.new(0, SidebarWidth + 20, 0, 58); Content.Size = UDim2.new(1, -SidebarWidth - 30,
- 1, -68)
+ Content = Instance.new("Frame"); Content.Position = UDim2.fromOffset(14, 112); Content.Size = UDim2.new(1, -28, 1, -126)
  Content.BackgroundColor3 = Panel; Content.BackgroundTransparency = 0.18; Content.BorderSizePixel = 0; Content.Parent = Frame
  Corner(Content, 2); Content.BackgroundColor3 = Panel; Stroke(Content, Border, 1)
 
@@ -694,22 +693,10 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
  Stroke(GUI.SidebarToggle, Border, 1)
  GUI.SidebarToggle.Activated:Connect(function()
  GUI.SidebarCollapsed = not GUI.SidebarCollapsed
- SidebarWidth = GUI.SidebarCollapsed and 58 or math.min(166, WindowWidth * 0.28)
- Sidebar.Size = UDim2.new(0, SidebarWidth, 1, -76)
- SidebarSearch.Visible = not GUI.SidebarCollapsed
- if GUI.SidebarCollapsed then
- SidebarSearch.Text = ""
- end
- Content.Position = UDim2.new(0, SidebarWidth + 20, 0, 58)
- Content.Size = UDim2.new(1, -SidebarWidth - 30, 1, -68)
- for _, nav in pairs({ PlayerAdminUI.Nav, PlayerToolsNav, GameNav, GUI.GuessSlapperNav, DetectionNav, SoonNav }) do
- if nav then
- nav.Text = GUI.SidebarCollapsed and (nav:GetAttribute("SNHShortText") or "-") or (nav:GetAttribute("SNHFullText") or nav.Name)
- nav.TextXAlignment = GUI.SidebarCollapsed and Enum.TextXAlignment.Center or Enum.TextXAlignment.Left
- nav.TextSize = GUI.SidebarCollapsed and 16 or (WindowWidth < 380 and 11 or 12)
- end
- end
- GUI.SidebarToggle.Text = GUI.SidebarCollapsed and "+" or "-"
+ Sidebar.Visible = not GUI.SidebarCollapsed
+ Content.Position = UDim2.fromOffset(14, GUI.SidebarCollapsed and 58 or 112)
+ Content.Size = UDim2.new(1, -28, 1, GUI.SidebarCollapsed and -72 or -126)
+ GUI.SidebarToggle.Text = GUI.SidebarCollapsed and "SHOW" or "MENU"
  end)
 
  local function MakePage(name)
@@ -833,12 +820,12 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
  end
  end
 
- CurrentPage = page; local activeColor = Color3.fromRGB(38, 38, 38)
+ CurrentPage = page; local activeColor = CurrentAccent.Active
 
  local function StyleNav(button, active)
  Tween(button, { BackgroundColor3 = active and activeColor or ButtonDark, BackgroundTransparency = active and 0.08 or 1 }); local outline = button:FindFirstChildOfClass("UIStroke")
  if outline then
- Tween(outline, { Color = Border, Transparency = 1, Thickness = 1 })
+ Tween(outline, { Color = active and CurrentAccent.Light or Border, Transparency = active and 0.12 or 0.48, Thickness = active and 1.25 or 1 })
  end
  if ThemeModule and type(ThemeModule.ApplyGlow) == "function" then
  ThemeModule.ApplyGlow(button, CurrentAccent.Color, active)
@@ -1152,10 +1139,10 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
  end
 
  -- Always derive theme surfaces from the original palette, never the last selected accent.
- local AccentBaseDark = Color3.fromRGB(12, 12, 17)
- local AccentBasePanel = Color3.fromRGB(23, 23, 31)
- local AccentBaseButton = Color3.fromRGB(31, 31, 42)
- local AccentBaseBorder = Color3.fromRGB(54, 48, 70)
+ local AccentBaseDark = Color3.fromRGB(12, 11, 18)
+ local AccentBasePanel = Color3.fromRGB(20, 19, 29)
+ local AccentBaseButton = Color3.fromRGB(27, 26, 38)
+ local AccentBaseBorder = Color3.fromRGB(66, 43, 91)
 
  function ApplyAccent(preset)
  local oldAccent = CurrentAccent
@@ -5017,10 +5004,10 @@ end, Color3.fromRGB(45, 115, 75))
  WindowHeight = math.max(340, math.min(680, math.floor(newViewport.Y * 0.82)))
  Frame.Size = UDim2.fromOffset(WindowWidth, WindowHeight)
  Frame.Position = UDim2.new(0.5, -WindowWidth / 2, 0.5, -WindowHeight / 2)
- SidebarWidth = GUI.SidebarCollapsed and 58 or math.min(166, WindowWidth * 0.28)
- Sidebar.Size = UDim2.new(0, SidebarWidth, 1, -76)
- Content.Position = UDim2.new(0, SidebarWidth + 20, 0, 58)
- Content.Size = UDim2.new(1, -SidebarWidth - 30, 1, -68)
+ Sidebar.Size = UDim2.new(1, -28, 0, 48)
+ Sidebar.Position = UDim2.fromOffset(14, 58)
+ Content.Position = UDim2.fromOffset(14, GUI.SidebarCollapsed and 58 or 112)
+ Content.Size = UDim2.new(1, -28, 1, GUI.SidebarCollapsed and -72 or -126)
  LayoutHeaderControls()
  end)
  ScreenGui.Destroying:Connect(function()
