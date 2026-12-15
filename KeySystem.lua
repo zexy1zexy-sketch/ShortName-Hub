@@ -112,7 +112,7 @@ function KeySystem.Start()
 
     local function Corner(object, radius)
         local corner = Instance.new("UICorner")
-        corner.CornerRadius = UDim.new(0, math.min(radius or 8, 3))
+        corner.CornerRadius = UDim.new(0, math.min(radius or 9, 10))
         corner.Parent = object
         return corner
     end
@@ -166,7 +166,7 @@ function KeySystem.Start()
     Window.BorderSizePixel = 0
     Window.Parent = Background
 
-    Corner(Window, 3)
+    Corner(Window, 10)
     Stroke(Window, Border, 1)
     Window.BackgroundColor3 = Dark
 
@@ -183,7 +183,7 @@ function KeySystem.Start()
     Header.BorderSizePixel = 0
     Header.Parent = Window
 
-    Corner(Header, 3)
+    Corner(Header, 10)
     Header.BackgroundColor3 = Color3.fromRGB(12, 11, 18)
 
     local HeaderCover = Instance.new("Frame")
@@ -251,7 +251,7 @@ function KeySystem.Start()
     InputContainer.BorderSizePixel = 0
     InputContainer.Parent = Content
 
-    Corner(InputContainer, 3)
+    Corner(InputContainer, 8)
     local InputStroke = Stroke(InputContainer, Border, 1)
 
     local KeyBox = Instance.new("TextBox")
@@ -327,7 +327,7 @@ function KeySystem.Start()
         button.AutoButtonColor = false
         button.Parent = Content
 
-        Corner(button, 3)
+        Corner(button, 8)
         local outline = Stroke(button, lightColor or Border, 1)
         Gradient(button, color, color:Lerp(Color3.new(0, 0, 0), 0.15), 90)
 
