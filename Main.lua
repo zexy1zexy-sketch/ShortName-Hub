@@ -205,14 +205,6 @@ local function BuildDiagnosticConsole()
         local fullSize = UDim2.fromOffset(440, 300)
         local fullPosition = frame.Position
 
-        local frameCorner = Instance.new("UICorner")
-        frameCorner.CornerRadius = UDim.new(0, 10)
-        frameCorner.Parent = frame
-
-        local minimizeCorner = Instance.new("UICorner")
-        minimizeCorner.CornerRadius = UDim.new(0, 7)
-        minimizeCorner.Parent = minimize
-
         minimize.Activated:Connect(function()
             minimized = not minimized
             if minimized then
