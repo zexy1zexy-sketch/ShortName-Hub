@@ -83,6 +83,14 @@ local function BuildDiagnosticConsole()
         frame.BorderSizePixel = 0
         frame.Visible = false
         frame.Parent = gui
+        local frameCorner = Instance.new("UICorner")
+        frameCorner.CornerRadius = UDim.new(0, 10)
+        frameCorner.Parent = frame
+        local frameStroke = Instance.new("UIStroke")
+        frameStroke.Color = Color3.fromRGB(142, 77, 230)
+        frameStroke.Thickness = 1
+        frameStroke.Transparency = 0.12
+        frameStroke.Parent = frame
 
         local title = Instance.new("TextLabel")
         title.Size = UDim2.new(1, -16, 0, 28)
@@ -106,6 +114,9 @@ local function BuildDiagnosticConsole()
         minimize.TextSize = 16
         minimize.Font = Enum.Font.GothamBold
         minimize.Parent = frame
+        local minimizeCorner = Instance.new("UICorner")
+        minimizeCorner.CornerRadius = UDim.new(0, 7)
+        minimizeCorner.Parent = minimize
 
         local close = Instance.new("TextButton")
         close.Size = UDim2.fromOffset(28, 22)
@@ -116,6 +127,9 @@ local function BuildDiagnosticConsole()
         close.TextSize = 12
         close.Font = Enum.Font.GothamBold
         close.Parent = frame
+        local closeCorner = Instance.new("UICorner")
+        closeCorner.CornerRadius = UDim.new(0, 7)
+        closeCorner.Parent = close
 
         local output = Instance.new("TextBox")
         output.Size = UDim2.new(1, -16, 1, -104)
@@ -133,6 +147,14 @@ local function BuildDiagnosticConsole()
         output.ClearTextOnFocus = false
         output.TextEditable = false
         output.Parent = frame
+        local outputCorner = Instance.new("UICorner")
+        outputCorner.CornerRadius = UDim.new(0, 8)
+        outputCorner.Parent = output
+        local outputStroke = Instance.new("UIStroke")
+        outputStroke.Color = Color3.fromRGB(66, 43, 91)
+        outputStroke.Thickness = 1
+        outputStroke.Transparency = 0.25
+        outputStroke.Parent = output
 
         local keyBox = Instance.new("TextBox")
         keyBox.Size = UDim2.new(1, -150, 0, 26)
@@ -145,6 +167,9 @@ local function BuildDiagnosticConsole()
         keyBox.Font = Enum.Font.Gotham
         keyBox.ClearTextOnFocus = false
         keyBox.Parent = frame
+        local keyBoxCorner = Instance.new("UICorner")
+        keyBoxCorner.CornerRadius = UDim.new(0, 7)
+        keyBoxCorner.Parent = keyBox
 
         local upload = Instance.new("TextButton")
         upload.Size = UDim2.fromOffset(132, 26)
@@ -155,6 +180,9 @@ local function BuildDiagnosticConsole()
         upload.TextSize = 10
         upload.Font = Enum.Font.GothamBold
         upload.Parent = frame
+        local uploadCorner = Instance.new("UICorner")
+        uploadCorner.CornerRadius = UDim.new(0, 7)
+        uploadCorner.Parent = upload
 
         local status = Instance.new("TextLabel")
         status.Size = UDim2.new(1, -16, 0, 22)
@@ -178,11 +206,11 @@ local function BuildDiagnosticConsole()
         local fullPosition = frame.Position
 
         local frameCorner = Instance.new("UICorner")
-        frameCorner.CornerRadius = UDim.new(1, 0)
+        frameCorner.CornerRadius = UDim.new(0, 10)
         frameCorner.Parent = frame
 
         local minimizeCorner = Instance.new("UICorner")
-        minimizeCorner.CornerRadius = UDim.new(1, 0)
+        minimizeCorner.CornerRadius = UDim.new(0, 7)
         minimizeCorner.Parent = minimize
 
         minimize.Activated:Connect(function()
