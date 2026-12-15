@@ -1,5 +1,5 @@
 -- ShortName Hub loader for the private GitHub repository.
--- Current release: v1.4.4
+-- Current release: v1.5.0
 
 -- EARLY DIAGNOSTIC CONSOLE: create this before fetching or executing any modules.
 local DiagnosticLines = {}
@@ -79,7 +79,7 @@ local function BuildDiagnosticConsole()
         local frame = Instance.new("Frame")
         frame.Size = UDim2.fromOffset(440, 300)
         frame.Position = UDim2.new(0.5, -220, 0.5, -150)
-        frame.BackgroundColor3 = Color3.fromRGB(18, 18, 24)
+        frame.BackgroundColor3 = Color3.fromRGB(20, 19, 29)
         frame.BorderSizePixel = 0
         frame.Visible = false
         frame.Parent = gui
@@ -89,7 +89,7 @@ local function BuildDiagnosticConsole()
         title.Position = UDim2.fromOffset(8, 5)
         title.BackgroundTransparency = 1
         title.Text = "SHORTNAME HUB  •  STARTUP CONSOLE"
-        title.TextColor3 = Color3.fromRGB(205, 175, 255)
+        title.TextColor3 = Color3.fromRGB(190, 145, 255)
         title.Font = Enum.Font.GothamBold
         title.TextSize = 13
         title.TextXAlignment = Enum.TextXAlignment.Left
@@ -100,7 +100,7 @@ local function BuildDiagnosticConsole()
         local minimize = Instance.new("TextButton")
         minimize.Size = UDim2.fromOffset(28, 22)
         minimize.Position = UDim2.new(1, -64, 0, 7)
-        minimize.BackgroundColor3 = Color3.fromRGB(48, 48, 62)
+        minimize.BackgroundColor3 = Color3.fromRGB(66, 43, 91)
         minimize.TextColor3 = Color3.new(1, 1, 1)
         minimize.Text = "—"
         minimize.TextSize = 16
@@ -120,8 +120,8 @@ local function BuildDiagnosticConsole()
         local output = Instance.new("TextBox")
         output.Size = UDim2.new(1, -16, 1, -104)
         output.Position = UDim2.fromOffset(8, 36)
-        output.BackgroundColor3 = Color3.fromRGB(9, 9, 13)
-        output.TextColor3 = Color3.fromRGB(225, 225, 235)
+        output.BackgroundColor3 = Color3.fromRGB(12, 11, 18)
+        output.TextColor3 = Color3.fromRGB(235, 232, 244)
         output.PlaceholderText = "Waiting for startup messages..."
         output.Text = ""
         output.TextSize = 11
@@ -137,8 +137,8 @@ local function BuildDiagnosticConsole()
         local keyBox = Instance.new("TextBox")
         keyBox.Size = UDim2.new(1, -150, 0, 26)
         keyBox.Position = UDim2.new(0, 8, 1, -60)
-        keyBox.BackgroundColor3 = Color3.fromRGB(34, 34, 44)
-        keyBox.TextColor3 = Color3.fromRGB(240, 240, 248)
+        keyBox.BackgroundColor3 = Color3.fromRGB(27, 26, 38)
+        keyBox.TextColor3 = Color3.fromRGB(235, 232, 244)
         keyBox.PlaceholderText = "Upload key (cached for this session)"
         keyBox.Text = tostring(GetSessionUploadKey().__SHORTNAME_UPLOAD_KEY or "")
         keyBox.TextSize = 11
@@ -149,7 +149,7 @@ local function BuildDiagnosticConsole()
         local upload = Instance.new("TextButton")
         upload.Size = UDim2.fromOffset(132, 26)
         upload.Position = UDim2.new(1, -140, 1, -60)
-        upload.BackgroundColor3 = Color3.fromRGB(112, 66, 190)
+        upload.BackgroundColor3 = Color3.fromRGB(142, 77, 230)
         upload.TextColor3 = Color3.new(1, 1, 1)
         upload.Text = "UPLOAD REPORT"
         upload.TextSize = 10
@@ -161,7 +161,7 @@ local function BuildDiagnosticConsole()
         status.Position = UDim2.new(0, 8, 1, -29)
         status.BackgroundTransparency = 1
         status.Text = "Console started before module loading."
-        status.TextColor3 = Color3.fromRGB(170, 170, 185)
+        status.TextColor3 = Color3.fromRGB(151, 147, 166)
         status.TextSize = 10
         status.Font = Enum.Font.Gotham
         status.TextXAlignment = Enum.TextXAlignment.Left
@@ -202,7 +202,7 @@ local function BuildDiagnosticConsole()
                 minimize.Size = UDim2.fromScale(1, 1)
                 minimize.Text = "+"
                 minimize.TextSize = 22
-                minimize.BackgroundColor3 = Color3.fromRGB(112, 66, 190)
+                minimize.BackgroundColor3 = Color3.fromRGB(142, 77, 230)
             else
                 frame.Size = fullSize
                 frame.Position = fullPosition
@@ -211,7 +211,7 @@ local function BuildDiagnosticConsole()
                 minimize.Size = UDim2.fromOffset(28, 22)
                 minimize.Text = "—"
                 minimize.TextSize = 16
-                minimize.BackgroundColor3 = Color3.fromRGB(48, 48, 62)
+                minimize.BackgroundColor3 = Color3.fromRGB(66, 43, 91)
                 title.Visible = true
                 close.Visible = true
                 output.Visible = true
@@ -322,7 +322,7 @@ pcall(BuildDiagnosticConsole)
 -- errors belong to the game and must not interrupt the Hub console.
 -- Refresh downloads fresh module source from the Cloudflare Worker and rebuilds the hub in-place.
 
-local BUILD_VERSION = "1.4.4"
+local BUILD_VERSION = "1.5.0"
 local CACHE_BUSTER = tostring(os.time()) .. "_" .. tostring(math.random(100000, 999999))
 local MODULE_ENDPOINT = "https://shortname-report-receive.ryft-amv.workers.dev/module?name="
 
