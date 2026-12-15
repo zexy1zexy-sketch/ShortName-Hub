@@ -720,7 +720,7 @@ function GUI.Create(Config, Controller, Scythe, ObjectScanner, InstanceInspector
  PlayerToolsPage = MakePage("PlayerTools")
  GamePage = MakePage("NoobIncremental")
  GUI.GuessSlapperPage = MakePage("GuessTheSlapper")
- DetectionPage = IsCreator and MakePage("Observer") or nil; SoonPage = MakePage("ComingSoon"); CurrentPage = nil; CurrentAccent = { Color = Purple, Light = PurpleLight, Active = Color3.fromRGB(38, 38, 38) }
+ DetectionPage = IsCreator and MakePage("Observer") or nil; SoonPage = MakePage("ComingSoon"); CurrentPage = nil; CurrentAccent = { Color = Purple, Light = PurpleLight, Active = Color3.fromRGB(55, 42, 77) }
 
  FloatingTabsEnabled = false
  FloatingTabWindow = Instance.new("Frame")
