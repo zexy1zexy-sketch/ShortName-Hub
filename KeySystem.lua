@@ -85,14 +85,14 @@ function KeySystem.Start()
     ScreenGui.DescendantAdded:Connect(RemoveTextStroke)
 
     -- MAIN GUI COLORS
-    local Purple = Color3.fromRGB(42, 42, 42)
-    local PurpleLight = Color3.fromRGB(215, 215, 215)
-    local Dark = Color3.fromRGB(8, 8, 8)
-    local Panel = Color3.fromRGB(12, 12, 12)
-    local ButtonDark = Color3.fromRGB(24, 24, 24)
+    local Purple = Color3.fromRGB(142, 77, 230)
+    local PurpleLight = Color3.fromRGB(190, 145, 255)
+    local Dark = Color3.fromRGB(12, 11, 18)
+    local Panel = Color3.fromRGB(20, 19, 29)
+    local ButtonDark = Color3.fromRGB(27, 26, 38)
     local White = Color3.fromRGB(242, 242, 242)
-    local Grey = Color3.fromRGB(158, 158, 158)
-    local Border = Color3.fromRGB(48, 48, 48)
+    local Grey = Color3.fromRGB(151, 147, 166)
+    local Border = Color3.fromRGB(66, 43, 91)
 
     local FastTween = TweenInfo.new(
         0.18,
@@ -184,7 +184,7 @@ function KeySystem.Start()
     Header.Parent = Window
 
     Corner(Header, 3)
-    Header.BackgroundColor3 = Color3.fromRGB(9, 9, 9)
+    Header.BackgroundColor3 = Color3.fromRGB(12, 11, 18)
 
     local HeaderCover = Instance.new("Frame")
     HeaderCover.Size = UDim2.new(1, 0, 0, 12)
@@ -387,7 +387,7 @@ function KeySystem.Start()
         "SHORTNAME HUB  •  ACCESS GATE",
         UDim2.new(1, 0, 0, 15),
         UDim2.fromOffset(0, 203),
-        Color3.fromRGB(105, 100, 120),
+        Color3.fromRGB(142, 77, 230),
         Enum.Font.GothamMedium
     )
     Footer.TextSize = 8
@@ -406,12 +406,12 @@ function KeySystem.Start()
         if KeyBox.Text == HUB_KEY then
             SetStatus(
                 "KEY ACCEPTED - ACCESS GRANTED",
-                Color3.fromRGB(220, 220, 220)
+                Color3.fromRGB(190, 145, 255)
             )
 
             VerifyButton.Text = "ACCESS GRANTED"
             Tween(VerifyButton, {
-                BackgroundColor3 = Color3.fromRGB(48, 48, 48)
+                BackgroundColor3 = Color3.fromRGB(66, 43, 91)
             })
 
             AccessGranted = true
@@ -420,7 +420,7 @@ function KeySystem.Start()
         else
             SetStatus(
                 "INVALID KEY - TRY AGAIN",
-                Color3.fromRGB(185, 185, 185)
+                Color3.fromRGB(151, 147, 166)
             )
 
             local originalPosition = Window.Position
@@ -465,7 +465,7 @@ function KeySystem.Start()
         if copied then
             SetStatus(
                 "DISCORD INVITE COPIED",
-                Color3.fromRGB(205, 205, 205)
+                Color3.fromRGB(190, 145, 255)
             )
         else
             SetStatus(
