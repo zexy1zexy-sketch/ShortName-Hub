@@ -27,10 +27,10 @@ function LoadingScreen.Start()
     end
     ScreenGui.DescendantAdded:Connect(RemoveTextStroke)
 
-    local Purple = Color3.fromRGB(48, 48, 48)
-    local Light = Color3.fromRGB(220, 220, 220)
+    local Purple = Color3.fromRGB(142, 77, 230)
+    local Light = Color3.fromRGB(190, 145, 255)
     local White = Color3.fromRGB(242, 242, 242)
-    local Grey = Color3.fromRGB(158, 158, 158)
+    local Grey = Color3.fromRGB(151, 147, 166)
 
     local Background = Instance.new("Frame")
     Background.Size = UDim2.fromScale(1, 1)
@@ -43,12 +43,12 @@ function LoadingScreen.Start()
     Card.AnchorPoint = Vector2.new(0.5, 0.5)
     Card.Position = UDim2.fromScale(0.5, 0.5)
     Card.Size = UDim2.fromOffset(360, 142)
-    Card.BackgroundColor3 = Color3.fromRGB(12, 12, 12)
+    Card.BackgroundColor3 = Color3.fromRGB(20, 19, 29)
     Card.BorderSizePixel = 0
     Card.Parent = Background
     Instance.new("UICorner", Card).CornerRadius = UDim.new(0, 3)
     local CardStroke = Instance.new("UIStroke")
-    CardStroke.Color = Color3.fromRGB(48, 48, 48)
+    CardStroke.Color = Color3.fromRGB(142, 77, 230)
     CardStroke.Transparency = 0
     CardStroke.Thickness = 1
     CardStroke.Parent = Card
@@ -79,7 +79,7 @@ function LoadingScreen.Start()
     local Track = Instance.new("Frame")
     Track.Position = UDim2.fromOffset(20, 94)
     Track.Size = UDim2.new(1, -40, 0, 5)
-    Track.BackgroundColor3 = Color3.fromRGB(32, 32, 32)
+    Track.BackgroundColor3 = Color3.fromRGB(27, 26, 38)
     Track.BorderSizePixel = 0
     Track.Parent = Card
     Instance.new("UICorner", Track).CornerRadius = UDim.new(0, 2)
@@ -137,8 +137,8 @@ function LoadingScreen.Start()
         Finished = true
         Subtitle.Text = "LOAD FAILED"
         Percentage.Text = tostring(message or "Please execute the loader again.")
-        Percentage.TextColor3 = Color3.fromRGB(190, 190, 190)
-        Fill.BackgroundColor3 = Color3.fromRGB(120, 120, 120)
+        Percentage.TextColor3 = Color3.fromRGB(190, 145, 255)
+        Fill.BackgroundColor3 = Color3.fromRGB(66, 43, 91)
         task.delay(3, function()
             if ScreenGui.Parent then ScreenGui:Destroy() end
         end)
